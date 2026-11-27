@@ -113,7 +113,9 @@
 
   function loadVol() {
     try {
-      const n = Number(localStorage.getItem(volKey()));
+      const raw = localStorage.getItem(volKey());
+      if (raw == null || raw === '') return DEFAULT_VOL;
+      const n = Number(raw);
       if (Number.isFinite(n)) return Math.min(1, Math.max(0, n));
     } catch (e) { /* ignore */ }
     return DEFAULT_VOL;
