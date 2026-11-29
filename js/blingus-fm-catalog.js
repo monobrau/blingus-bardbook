@@ -6,17 +6,23 @@ window.BlingusFMCatalog = (function () {
   'use strict';
 
   let catalogContainer = null;
-  let isInitialized = false;
+  let catalogLoaded = false;
 
   function init() {
-    if (isInitialized) return;
-    isInitialized = true;
-    
     // Check if we're on a Blingus site
     const isBlingus = document.body.classList.contains('book-blingus');
     if (!isBlingus) return;
     
-    createCatalogUI();
+    // Create UI if it doesn't exist
+    if (!catalogContainer || !catalogContainer.parentNode) {
+      createCatalogUI();
+    }
+    
+    // Show if on spells section
+    const currentSection = document.getElementById('sectionSelect')?.value;
+    if (currentSection === 'spells') {
+      show();
+    }
   }
 
   function createCatalogUI() {
@@ -24,7 +30,7 @@ window.BlingusFMCatalog = (function () {
     const content = document.getElementById('content');
     if (!content) return;
     
-    // Create Blingus FM catalog container (initially hidden)
+    // Create Blingus FM catalog container (initially hidden) as a sibling BEFORE #content
     catalogContainer = document.createElement('div');
     catalogContainer.id = 'blingusFMCatalog';
     catalogContainer.className = 'blingus-fm-catalog';
@@ -39,17 +45,22 @@ window.BlingusFMCatalog = (function () {
       </div>
     `;
     
-    // Insert at the beginning of content
-    content.insertBefore(catalogContainer, content.firstChild);
+    // Insert as sibling BEFORE #content so it won't be removed by clearElement(content)
+    content.parentNode.insertBefore(catalogContainer, content);
     
     // Load and render tracks
-    loadCatalog();
+    if (!catalogLoaded) {
+      loadCatalog();
+    }
   }
 
   async function loadCatalog() {
+    if (catalogLoaded) return;
+    
     try {
       const manifest = await window.BlingusFMPlayer.getManifest();
       renderCatalog(manifest);
+      catalogLoaded = true;
     } catch (e) {
       console.error('Failed to load Blingus FM catalog:', e);
       const list = document.getElementById('blingusFMCatalogList');
@@ -104,6 +115,11 @@ window.BlingusFMCatalog = (function () {
   }
 
   function show() {
+    // Ensure UI exists (idempotent)
+    if (!catalogContainer || !catalogContainer.parentNode) {
+      init();
+    }
+    
     if (catalogContainer) {
       catalogContainer.style.display = 'block';
     }

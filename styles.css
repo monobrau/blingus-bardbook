@@ -3917,6 +3917,7 @@ body.dark-mode .soundboard__pad {
   max-width: 1200px;
   margin: 0 auto;
   padding: 20px;
+  /* Mounted as sibling before #content, not inside it */
 }
 
 .blingus-fm-catalog__header {
