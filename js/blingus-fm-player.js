@@ -11,12 +11,14 @@ window.BlingusFMPlayer = (function () {
   let manifest = [];
   let currentTrack = null;
   let instrumentalAudio = null;
+  let instrumentalBackupsAudio = null;
   let vocalsAudio = null;
   let lyrics = [];
   let words = null;
   let currentLineIndex = -1;
   let isPlaying = false;
   let guideVocalVolume = 0; // 0-100, default 0 (true karaoke)
+  let backupSingersEnabled = true; // default ON when available
   let syncInterval = null;
   let isFullscreen = false;
 
@@ -26,6 +28,7 @@ window.BlingusFMPlayer = (function () {
   let playBtn, pauseBtn, stopBtn, rewindBtn, ffBtn;
   let seekBar, currentTimeLabel, totalTimeLabel;
   let guideVocalSlider, guideVocalLabel, fullscreenBtn;
+  let backupSingersToggle, backupSingersContainer;
   let missingAudioMessage;
 
   function toast(msg) {
@@ -173,6 +176,8 @@ window.BlingusFMPlayer = (function () {
     guideVocalSlider = document.getElementById('blingusFMGuideVocalSlider');
     guideVocalLabel = document.getElementById('blingusFMGuideVocalLabel');
     fullscreenBtn = document.getElementById('blingusFMFullscreenBtn');
+    backupSingersToggle = document.getElementById('blingusFMBackupSingersToggle');
+    backupSingersContainer = document.getElementById('blingusFMBackupSingersContainer');
     missingAudioMessage = document.getElementById('blingusFMMissingAudio');
     
     setupEventListeners();
@@ -218,6 +223,12 @@ window.BlingusFMPlayer = (function () {
               </label>
               <input type="range" id="blingusFMGuideVocalSlider" class="blingus-fm-guide-vocal-slider" min="0" max="100" value="0" step="1" aria-label="Guide vocal volume" />
             </div>
+            <div id="blingusFMBackupSingersContainer" class="blingus-fm-transport__backup-singers" hidden>
+              <label class="blingus-fm-backup-singers-label">
+                <input type="checkbox" id="blingusFMBackupSingersToggle" checked />
+                <span>Backup singers</span>
+              </label>
+            </div>
           </div>
           <div id="blingusFMLyricsContainer" class="blingus-fm-lyrics-container">
             <div id="blingusFMLyricsScroller" class="blingus-fm-lyrics-scroller"></div>
@@ -247,6 +258,10 @@ window.BlingusFMPlayer = (function () {
     seekBar.addEventListener('change', handleSeekBarChange);
     
     guideVocalSlider.addEventListener('input', handleGuideVocalChange);
+    
+    if (backupSingersToggle) {
+      backupSingersToggle.addEventListener('change', handleBackupSingersToggle);
+    }
     
     fullscreenBtn.addEventListener('click', toggleFullscreen);
     
@@ -287,14 +302,16 @@ window.BlingusFMPlayer = (function () {
   }
 
   function handleSeekBarInput(e) {
-    if (!instrumentalAudio) return;
-    const time = (e.target.value / 100) * instrumentalAudio.duration;
+    const activeInstrumental = getActiveInstrumental();
+    if (!activeInstrumental) return;
+    const time = (e.target.value / 100) * activeInstrumental.duration;
     updateCurrentTime(time);
   }
 
   function handleSeekBarChange(e) {
-    if (!instrumentalAudio) return;
-    const time = (e.target.value / 100) * instrumentalAudio.duration;
+    const activeInstrumental = getActiveInstrumental();
+    if (!activeInstrumental) return;
+    const time = (e.target.value / 100) * activeInstrumental.duration;
     seekTo(time);
   }
 
@@ -304,6 +321,88 @@ window.BlingusFMPlayer = (function () {
     
     if (vocalsAudio) {
       vocalsAudio.volume = guideVocalVolume / 100;
+    }
+    
+    // Update backup singers toggle state based on guide vocal
+    updateBackupSingersToggleState();
+  }
+
+  function handleBackupSingersToggle(e) {
+    backupSingersEnabled = e.target.checked;
+    
+    // Save preference to localStorage
+    try {
+      localStorage.setItem('blingusFM_backupSingersEnabled', backupSingersEnabled ? '1' : '0');
+    } catch (err) {
+      console.warn('Could not save backup singers preference:', err);
+    }
+    
+    // Switch instrumental track without interrupting playback
+    switchInstrumentalTrack();
+  }
+
+  function updateBackupSingersToggleState() {
+    if (!backupSingersContainer || !backupSingersToggle) return;
+    
+    // Disable toggle when guide vocal is active (> 0)
+    const shouldDisable = guideVocalVolume > 0;
+    backupSingersToggle.disabled = shouldDisable;
+    
+    if (shouldDisable) {
+      backupSingersContainer.classList.add('blingus-fm-backup-singers--disabled');
+      backupSingersContainer.title = 'Use dry instrumental with guide vocal to avoid doubling backups';
+    } else {
+      backupSingersContainer.classList.remove('blingus-fm-backup-singers--disabled');
+      backupSingersContainer.title = '';
+    }
+    
+    // Switch to dry instrumental when guide vocal is active
+    if (shouldDisable && instrumentalAudio && instrumentalBackupsAudio) {
+      switchInstrumentalTrack(true); // force dry
+    } else if (!shouldDisable && instrumentalAudio && instrumentalBackupsAudio) {
+      switchInstrumentalTrack(); // respect toggle
+    }
+  }
+
+  function switchInstrumentalTrack(forceDry = false) {
+    if (!instrumentalAudio || !instrumentalBackupsAudio) return;
+    
+    // Determine which track should be active
+    const useBackups = !forceDry && backupSingersEnabled && guideVocalVolume === 0;
+    const activeAudio = useBackups ? instrumentalBackupsAudio : instrumentalAudio;
+    const inactiveAudio = useBackups ? instrumentalAudio : instrumentalBackupsAudio;
+    
+    // If already on the correct track, nothing to do
+    if (!inactiveAudio.paused || activeAudio.paused === isPlaying) {
+      // Already correct
+      if (isPlaying && activeAudio.paused) {
+        // Need to start the correct one
+        const targetTime = inactiveAudio.currentTime;
+        activeAudio.currentTime = targetTime;
+        inactiveAudio.pause();
+        activeAudio.play().catch(e => console.error('Failed to switch track:', e));
+      } else if (!isPlaying) {
+        // Both should be paused
+        inactiveAudio.pause();
+      }
+      return;
+    }
+    
+    // Store current state
+    const wasPlaying = isPlaying;
+    const currentTime = inactiveAudio.currentTime;
+    
+    // Pause the inactive track
+    inactiveAudio.pause();
+    
+    // Sync and play/pause the active track
+    activeAudio.currentTime = currentTime;
+    
+    if (wasPlaying) {
+      activeAudio.play().catch(e => {
+        console.error('Failed to play switched track:', e);
+        toast('Failed to switch track');
+      });
     }
   }
 
@@ -349,6 +448,39 @@ window.BlingusFMPlayer = (function () {
     instrumentalAudio = new Audio(trackPath + 'instrumental.mp3');
     vocalsAudio = new Audio(trackPath + 'vocals.mp3');
     
+    // Initialize backup singers track if available
+    if (track.instrumentalWithBackups) {
+      instrumentalBackupsAudio = new Audio(trackPath + track.instrumentalWithBackups);
+      instrumentalBackupsAudio.volume = 1.0;
+      instrumentalBackupsAudio.addEventListener('ended', handlePlaybackEnded);
+      instrumentalBackupsAudio.addEventListener('timeupdate', syncPlayback);
+      
+      // Load saved preference
+      try {
+        const saved = localStorage.getItem('blingusFM_backupSingersEnabled');
+        if (saved !== null) {
+          backupSingersEnabled = saved === '1';
+        }
+      } catch (err) {
+        console.warn('Could not load backup singers preference:', err);
+      }
+      
+      // Show backup singers control
+      if (backupSingersContainer) {
+        backupSingersContainer.hidden = false;
+        if (backupSingersToggle) {
+          backupSingersToggle.checked = backupSingersEnabled;
+        }
+      }
+      
+      instrumentalBackupsAudio.load();
+    } else {
+      instrumentalBackupsAudio = null;
+      if (backupSingersContainer) {
+        backupSingersContainer.hidden = true;
+      }
+    }
+    
     instrumentalAudio.volume = 1.0;
     vocalsAudio.volume = guideVocalVolume / 100;
     
@@ -360,10 +492,13 @@ window.BlingusFMPlayer = (function () {
     instrumentalAudio.addEventListener('ended', handlePlaybackEnded);
     instrumentalAudio.addEventListener('timeupdate', syncPlayback);
     
+    // Update backup singers toggle state
+    updateBackupSingersToggleState();
+    
     renderLyrics();
     showModal();
     
-    // Preload both tracks
+    // Preload all tracks
     instrumentalAudio.load();
     vocalsAudio.load();
   }
@@ -390,6 +525,11 @@ window.BlingusFMPlayer = (function () {
       instrumentalAudio = null;
     }
     
+    if (instrumentalBackupsAudio) {
+      instrumentalBackupsAudio.src = '';
+      instrumentalBackupsAudio = null;
+    }
+    
     if (vocalsAudio) {
       vocalsAudio.src = '';
       vocalsAudio = null;
@@ -404,12 +544,23 @@ window.BlingusFMPlayer = (function () {
   function play() {
     if (!instrumentalAudio || !vocalsAudio) return;
     
-    // Sync both audio elements before playing
-    if (Math.abs(instrumentalAudio.currentTime - vocalsAudio.currentTime) > 0.1) {
-      vocalsAudio.currentTime = instrumentalAudio.currentTime;
+    // Determine which instrumental track to use
+    const useBackups = backupSingersEnabled && guideVocalVolume === 0 && instrumentalBackupsAudio;
+    const activeInstrumental = useBackups ? instrumentalBackupsAudio : instrumentalAudio;
+    const inactiveInstrumental = useBackups ? instrumentalAudio : instrumentalBackupsAudio;
+    
+    // Sync all audio elements before playing
+    if (Math.abs(activeInstrumental.currentTime - vocalsAudio.currentTime) > 0.1) {
+      vocalsAudio.currentTime = activeInstrumental.currentTime;
     }
     
-    instrumentalAudio.play().catch(e => {
+    // Ensure inactive instrumental is paused and synced
+    if (inactiveInstrumental) {
+      inactiveInstrumental.pause();
+      inactiveInstrumental.currentTime = activeInstrumental.currentTime;
+    }
+    
+    activeInstrumental.play().catch(e => {
       console.error('Failed to play instrumental:', e);
       toast('Failed to play audio');
     });
@@ -430,6 +581,9 @@ window.BlingusFMPlayer = (function () {
     
     instrumentalAudio.pause();
     vocalsAudio.pause();
+    if (instrumentalBackupsAudio) {
+      instrumentalBackupsAudio.pause();
+    }
     
     isPlaying = false;
     playBtn.hidden = false;
@@ -438,11 +592,23 @@ window.BlingusFMPlayer = (function () {
     stopSyncInterval();
   }
 
+  function getActiveInstrumental() {
+    // Returns the currently active instrumental track
+    // Same rule as play(): backups when enabled, guide vocal off, and backups exist
+    if (backupSingersEnabled && guideVocalVolume === 0 && instrumentalBackupsAudio) {
+      return instrumentalBackupsAudio;
+    }
+    return instrumentalAudio;
+  }
+
   function stop() {
     pause();
     
     if (instrumentalAudio) {
       instrumentalAudio.currentTime = 0;
+    }
+    if (instrumentalBackupsAudio) {
+      instrumentalBackupsAudio.currentTime = 0;
     }
     if (vocalsAudio) {
       vocalsAudio.currentTime = 0;
@@ -455,9 +621,10 @@ window.BlingusFMPlayer = (function () {
   }
 
   function seek(deltaSeconds) {
-    if (!instrumentalAudio) return;
+    const activeInstrumental = getActiveInstrumental();
+    if (!activeInstrumental) return;
     
-    const newTime = Math.max(0, Math.min(instrumentalAudio.duration, instrumentalAudio.currentTime + deltaSeconds));
+    const newTime = Math.max(0, Math.min(activeInstrumental.duration, activeInstrumental.currentTime + deltaSeconds));
     seekTo(newTime);
   }
 
@@ -467,7 +634,11 @@ window.BlingusFMPlayer = (function () {
     const wasPlaying = isPlaying;
     if (wasPlaying) pause();
     
+    // Set currentTime on ALL tracks so inactive tracks never go stale
     instrumentalAudio.currentTime = time;
+    if (instrumentalBackupsAudio) {
+      instrumentalBackupsAudio.currentTime = time;
+    }
     vocalsAudio.currentTime = time;
     
     updateCurrentTime(time);
@@ -480,22 +651,33 @@ window.BlingusFMPlayer = (function () {
 
   function updateCurrentTime(time) {
     currentTimeLabel.textContent = formatTime(time);
-    if (instrumentalAudio && instrumentalAudio.duration) {
-      seekBar.value = (time / instrumentalAudio.duration) * 100;
+    const activeInstrumental = getActiveInstrumental();
+    if (activeInstrumental && activeInstrumental.duration) {
+      seekBar.value = (time / activeInstrumental.duration) * 100;
     }
   }
 
   function syncPlayback() {
-    if (!instrumentalAudio || !vocalsAudio) return;
+    const activeInstrumental = getActiveInstrumental();
+    if (!activeInstrumental || !vocalsAudio) return;
     
-    const currentTime = instrumentalAudio.currentTime;
+    const currentTime = activeInstrumental.currentTime;
     updateCurrentTime(currentTime);
     updateLyricsHighlight();
     
-    // Keep vocals in sync
+    // Keep vocals in sync with active instrumental
     const drift = Math.abs(vocalsAudio.currentTime - currentTime);
     if (drift > 0.3) {
       vocalsAudio.currentTime = currentTime;
+    }
+    
+    // Keep inactive instrumental synced to prevent staleness
+    const inactiveInstrumental = activeInstrumental === instrumentalAudio ? instrumentalBackupsAudio : instrumentalAudio;
+    if (inactiveInstrumental) {
+      const inactiveDrift = Math.abs(inactiveInstrumental.currentTime - currentTime);
+      if (inactiveDrift > 0.3) {
+        inactiveInstrumental.currentTime = currentTime;
+      }
     }
   }
 
@@ -562,7 +744,8 @@ window.BlingusFMPlayer = (function () {
       
       // Make clickable for seeking
       lineEl.addEventListener('click', () => {
-        if (instrumentalAudio) {
+        const activeInstrumental = getActiveInstrumental();
+        if (activeInstrumental) {
           seekTo(line.time);
         }
       });
@@ -572,9 +755,10 @@ window.BlingusFMPlayer = (function () {
   }
 
   function updateLyricsHighlight() {
-    if (!instrumentalAudio || lyrics.length === 0) return;
+    const activeInstrumental = getActiveInstrumental();
+    if (!activeInstrumental || lyrics.length === 0) return;
     
-    const currentTime = instrumentalAudio.currentTime;
+    const currentTime = activeInstrumental.currentTime;
     
     // Find current line
     let newLineIndex = -1;
