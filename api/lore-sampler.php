@@ -380,7 +380,7 @@ function sampleLoreHooks(
             $legendHook = $topScored[array_rand($topScored)]['hook'];
             
             if ($forceLegend) {
-                $legendInstruction = 'Tell this legend as a tale from an earlier age; these figures are not present in the current scene.';
+                $legendInstruction = 'Tell this legend as a tale from an earlier age; these figures are not present in the current scene. Use the listed pronouns for legendary figures. If a figure\'s pronouns aren\'t listed, don\'t assign a gender—use their name or neutral wording.';
             }
         }
     }
@@ -492,7 +492,20 @@ function sampleLoreHooks(
             $text = $hook['text'] ?? '';
             $tag = $hook['tag'] ?? '';
             if ($tag === 'legend') {
-                $lines[] = '- (LEGEND, earlier era) ' . $text;
+                // Append pronouns for legendary figures
+                $pronounNote = '';
+                if (isset($hook['characters']) && is_array($hook['characters']) && $legendsData !== null && isset($legendsData['pronouns'])) {
+                    $pronounsList = [];
+                    foreach ($hook['characters'] as $character) {
+                        if (isset($legendsData['pronouns'][$character])) {
+                            $pronounsList[] = $character . ': ' . $legendsData['pronouns'][$character];
+                        }
+                    }
+                    if (count($pronounsList) > 0) {
+                        $pronounNote = ' (' . implode(', ', $pronounsList) . ')';
+                    }
+                }
+                $lines[] = '- (LEGEND, earlier era) ' . $text . $pronounNote;
             } else {
                 $lines[] = '- ' . $text;
             }
