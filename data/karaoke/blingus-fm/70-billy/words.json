@@ -1,0 +1,2212 @@
+[
+  {
+    "line": "I'm thirty-two, a changeling, known only as Billy",
+    "words": [
+      {
+        "w": "I'm",
+        "start": 13.85,
+        "end": 14.49
+      },
+      {
+        "w": "thirty",
+        "start": 14.49,
+        "end": 14.69
+      },
+      {
+        "w": "two",
+        "start": 14.69,
+        "end": 15.17
+      },
+      {
+        "w": "a",
+        "start": 15.33,
+        "end": 15.33
+      },
+      {
+        "w": "changeling",
+        "start": 15.33,
+        "end": 15.85
+      },
+      {
+        "w": "known",
+        "start": 16.13,
+        "end": 16.43
+      },
+      {
+        "w": "only",
+        "start": 16.43,
+        "end": 16.79
+      },
+      {
+        "w": "as",
+        "start": 16.79,
+        "end": 17.05
+      },
+      {
+        "w": "Billy",
+        "start": 17.05,
+        "end": 17.37
+      }
+    ]
+  },
+  {
+    "line": "Sorc twelve, paladin seven, slinging smites willy-nilly",
+    "words": [
+      {
+        "w": "Sorc",
+        "start": 17.16,
+        "end": 17.74
+      },
+      {
+        "w": "twelve",
+        "start": 17.74,
+        "end": 18.08
+      },
+      {
+        "w": "paladin",
+        "start": 18.36,
+        "end": 18.46
+      },
+      {
+        "w": "seven",
+        "start": 18.46,
+        "end": 18.92
+      },
+      {
+        "w": "slinging",
+        "start": 19.24,
+        "end": 19.38
+      },
+      {
+        "w": "smites",
+        "start": 19.38,
+        "end": 19.84
+      },
+      {
+        "w": "willy",
+        "start": 19.84,
+        "end": 20.34
+      },
+      {
+        "w": "nilly",
+        "start": 20.34,
+        "end": 20.78
+      }
+    ]
+  },
+  {
+    "line": "Charisma hits a twenty, though my Wisdom sits at six",
+    "words": [
+      {
+        "w": "Charisma",
+        "start": 20.78,
+        "end": 21.3
+      },
+      {
+        "w": "hits",
+        "start": 21.3,
+        "end": 21.86
+      },
+      {
+        "w": "a",
+        "start": 21.86,
+        "end": 22.04
+      },
+      {
+        "w": "twenty",
+        "start": 22.04,
+        "end": 22.36
+      },
+      {
+        "w": "though",
+        "start": 22.6,
+        "end": 22.72
+      },
+      {
+        "w": "my",
+        "start": 22.72,
+        "end": 22.94
+      },
+      {
+        "w": "Wisdom",
+        "start": 22.94,
+        "end": 23.22
+      },
+      {
+        "w": "sits",
+        "start": 23.22,
+        "end": 23.54
+      },
+      {
+        "w": "at",
+        "start": 23.54,
+        "end": 23.78
+      },
+      {
+        "w": "six",
+        "start": 23.78,
+        "end": 24.2
+      }
+    ]
+  },
+  {
+    "line": "Perception's eight, I'm blind as mud, I fall for all the tricks",
+    "words": [
+      {
+        "w": "Perception's",
+        "start": 49.05,
+        "end": 49.89
+      },
+      {
+        "w": "eight",
+        "start": 49.89,
+        "end": 50.59
+      },
+      {
+        "w": "I'm",
+        "start": 50.81,
+        "end": 51.49
+      },
+      {
+        "w": "blind",
+        "start": 51.49,
+        "end": 51.49
+      },
+      {
+        "w": "as",
+        "start": 51.49,
+        "end": 51.91
+      },
+      {
+        "w": "mud",
+        "start": 51.91,
+        "end": 52.19
+      },
+      {
+        "w": "I",
+        "start": 53.05,
+        "end": 53.05
+      },
+      {
+        "w": "fall",
+        "start": 53.05,
+        "end": 53.05
+      },
+      {
+        "w": "for",
+        "start": 53.05,
+        "end": 54.03
+      },
+      {
+        "w": "all",
+        "start": 54.03,
+        "end": 54.03
+      },
+      {
+        "w": "the",
+        "start": 54.03,
+        "end": 54.03
+      },
+      {
+        "w": "tricks",
+        "start": 54.03,
+        "end": 54.03
+      }
+    ]
+  },
+  {
+    "line": "Old NYE-trox left for spell components, never came back home",
+    "words": [
+      {
+        "w": "Old",
+        "start": 53.92,
+        "end": 53.92
+      },
+      {
+        "w": "NYE",
+        "start": 53.92,
+        "end": 53.92
+      },
+      {
+        "w": "trox",
+        "start": 53.92,
+        "end": 53.92
+      },
+      {
+        "w": "left",
+        "start": 53.92,
+        "end": 54.08
+      },
+      {
+        "w": "for",
+        "start": 54.08,
+        "end": 54.16
+      },
+      {
+        "w": "spell",
+        "start": 54.16,
+        "end": 54.16
+      },
+      {
+        "w": "components",
+        "start": 54.16,
+        "end": 54.16
+      },
+      {
+        "w": "never",
+        "start": 54.16,
+        "end": 54.18
+      },
+      {
+        "w": "came",
+        "start": 54.18,
+        "end": 54.18
+      },
+      {
+        "w": "back",
+        "start": 54.18,
+        "end": 54.18
+      },
+      {
+        "w": "home",
+        "start": 54.18,
+        "end": 54.18
+      }
+    ]
+  },
+  {
+    "line": "Was it 'cause I'm a changeling that he left me all alone?",
+    "words": [
+      {
+        "w": "Was",
+        "start": 54.232,
+        "end": 54.245
+      },
+      {
+        "w": "it",
+        "start": 54.248,
+        "end": 54.261
+      },
+      {
+        "w": "'cause",
+        "start": 54.263,
+        "end": 54.276
+      },
+      {
+        "w": "I'm",
+        "start": 54.278,
+        "end": 54.292
+      },
+      {
+        "w": "a",
+        "start": 54.294,
+        "end": 54.307
+      },
+      {
+        "w": "changeling",
+        "start": 54.309,
+        "end": 54.322
+      },
+      {
+        "w": "that",
+        "start": 54.325,
+        "end": 54.338
+      },
+      {
+        "w": "he",
+        "start": 54.34,
+        "end": 54.353
+      },
+      {
+        "w": "left",
+        "start": 54.355,
+        "end": 54.368
+      },
+      {
+        "w": "me",
+        "start": 54.371,
+        "end": 54.384
+      },
+      {
+        "w": "all",
+        "start": 54.386,
+        "end": 54.399
+      },
+      {
+        "w": "alone",
+        "start": 54.402,
+        "end": 54.415
+      }
+    ]
+  },
+  {
+    "line": "Didn't he love me?!",
+    "words": [
+      {
+        "w": "Didn't",
+        "start": 54.486,
+        "end": 54.52
+      },
+      {
+        "w": "he",
+        "start": 54.526,
+        "end": 54.56
+      },
+      {
+        "w": "love",
+        "start": 54.566,
+        "end": 54.6
+      },
+      {
+        "w": "me",
+        "start": 54.606,
+        "end": 54.64
+      }
+    ]
+  },
+  {
+    "line": "Where'd NYE-trox go?!",
+    "words": [
+      {
+        "w": "Where'd",
+        "start": 54.736,
+        "end": 54.77
+      },
+      {
+        "w": "NYE",
+        "start": 54.776,
+        "end": 54.81
+      },
+      {
+        "w": "trox",
+        "start": 54.816,
+        "end": 54.85
+      },
+      {
+        "w": "go",
+        "start": 54.856,
+        "end": 54.89
+      }
+    ]
+  },
+  {
+    "line": "Wild surge on a one through four!",
+    "words": [
+      {
+        "w": "Wild",
+        "start": 54.984,
+        "end": 55.005
+      },
+      {
+        "w": "surge",
+        "start": 55.009,
+        "end": 55.03
+      },
+      {
+        "w": "on",
+        "start": 55.034,
+        "end": 55.055
+      },
+      {
+        "w": "a",
+        "start": 55.059,
+        "end": 55.08
+      },
+      {
+        "w": "one",
+        "start": 55.084,
+        "end": 55.105
+      },
+      {
+        "w": "through",
+        "start": 55.109,
+        "end": 55.13
+      },
+      {
+        "w": "four",
+        "start": 55.134,
+        "end": 55.155
+      }
+    ]
+  },
+  {
+    "line": "Smite 'em through the tavern floor!",
+    "words": [
+      {
+        "w": "Smite",
+        "start": 55.234,
+        "end": 55.259
+      },
+      {
+        "w": "'em",
+        "start": 55.263,
+        "end": 55.287
+      },
+      {
+        "w": "through",
+        "start": 55.291,
+        "end": 55.316
+      },
+      {
+        "w": "the",
+        "start": 55.32,
+        "end": 55.344
+      },
+      {
+        "w": "tavern",
+        "start": 55.349,
+        "end": 55.373
+      },
+      {
+        "w": "floor",
+        "start": 55.377,
+        "end": 55.401
+      }
+    ]
+  },
+  {
+    "line": "Don't tell me what I can't do",
+    "words": [
+      {
+        "w": "Don't",
+        "start": 55.484,
+        "end": 55.505
+      },
+      {
+        "w": "tell",
+        "start": 55.509,
+        "end": 55.53
+      },
+      {
+        "w": "me",
+        "start": 55.534,
+        "end": 55.555
+      },
+      {
+        "w": "what",
+        "start": 55.559,
+        "end": 55.58
+      },
+      {
+        "w": "I",
+        "start": 55.584,
+        "end": 55.605
+      },
+      {
+        "w": "can't",
+        "start": 55.609,
+        "end": 55.63
+      },
+      {
+        "w": "do",
+        "start": 55.634,
+        "end": 55.655
+      }
+    ]
+  },
+  {
+    "line": "Seven gold coins and a greatsword or two!",
+    "words": [
+      {
+        "w": "Seven",
+        "start": 55.733,
+        "end": 55.752
+      },
+      {
+        "w": "gold",
+        "start": 55.756,
+        "end": 55.774
+      },
+      {
+        "w": "coins",
+        "start": 55.778,
+        "end": 55.797
+      },
+      {
+        "w": "and",
+        "start": 55.8,
+        "end": 55.819
+      },
+      {
+        "w": "a",
+        "start": 55.822,
+        "end": 55.841
+      },
+      {
+        "w": "greatsword",
+        "start": 55.844,
+        "end": 55.863
+      },
+      {
+        "w": "or",
+        "start": 55.867,
+        "end": 55.886
+      },
+      {
+        "w": "two",
+        "start": 55.889,
+        "end": 55.908
+      }
+    ]
+  },
+  {
+    "line": "Raise a pint, let the chaos spout",
+    "words": [
+      {
+        "w": "Raise",
+        "start": 55.984,
+        "end": 56.005
+      },
+      {
+        "w": "a",
+        "start": 56.009,
+        "end": 56.03
+      },
+      {
+        "w": "pint",
+        "start": 56.034,
+        "end": 56.055
+      },
+      {
+        "w": "let",
+        "start": 56.059,
+        "end": 56.08
+      },
+      {
+        "w": "the",
+        "start": 56.084,
+        "end": 56.105
+      },
+      {
+        "w": "chaos",
+        "start": 56.109,
+        "end": 56.13
+      },
+      {
+        "w": "spout",
+        "start": 56.134,
+        "end": 56.155
+      }
+    ]
+  },
+  {
+    "line": "Wild surge and let Fireball sort 'em out!",
+    "words": [
+      {
+        "w": "Wild",
+        "start": 54.182,
+        "end": 54.193
+      },
+      {
+        "w": "surge",
+        "start": 54.195,
+        "end": 54.207
+      },
+      {
+        "w": "and",
+        "start": 54.18,
+        "end": 54.22
+      },
+      {
+        "w": "let",
+        "start": 54.223,
+        "end": 54.24
+      },
+      {
+        "w": "Fireball",
+        "start": 54.22,
+        "end": 55.02
+      },
+      {
+        "w": "sort",
+        "start": 55.02,
+        "end": 55.48
+      },
+      {
+        "w": "'em",
+        "start": 55.48,
+        "end": 55.84
+      },
+      {
+        "w": "out",
+        "start": 55.84,
+        "end": 56.24
+      }
+    ]
+  },
+  {
+    "line": "Sort 'em out! Sort 'em out!",
+    "words": [
+      {
+        "w": "Sort",
+        "start": 56.64,
+        "end": 56.72
+      },
+      {
+        "w": "'em",
+        "start": 56.72,
+        "end": 56.92
+      },
+      {
+        "w": "out",
+        "start": 56.92,
+        "end": 57.38
+      },
+      {
+        "w": "Sort",
+        "start": 58.12,
+        "end": 58.4
+      },
+      {
+        "w": "'em",
+        "start": 58.4,
+        "end": 58.62
+      },
+      {
+        "w": "out",
+        "start": 58.62,
+        "end": 59.12
+      }
+    ]
+  },
+  {
+    "line": "I shift into a lizardman, a fish-face, or a dwarf",
+    "words": [
+      {
+        "w": "I",
+        "start": 62.77,
+        "end": 63.33
+      },
+      {
+        "w": "shift",
+        "start": 63.33,
+        "end": 63.57
+      },
+      {
+        "w": "into",
+        "start": 63.57,
+        "end": 64.05
+      },
+      {
+        "w": "a",
+        "start": 64.05,
+        "end": 64.27
+      },
+      {
+        "w": "lizardman",
+        "start": 64.27,
+        "end": 64.89
+      },
+      {
+        "w": "a",
+        "start": 65.07,
+        "end": 65.11
+      },
+      {
+        "w": "fish",
+        "start": 65.11,
+        "end": 65.31
+      },
+      {
+        "w": "face",
+        "start": 65.31,
+        "end": 65.55
+      },
+      {
+        "w": "or",
+        "start": 65.61,
+        "end": 65.81
+      },
+      {
+        "w": "a",
+        "start": 65.81,
+        "end": 65.99
+      },
+      {
+        "w": "dwarf",
+        "start": 65.99,
+        "end": 66.31
+      }
+    ]
+  },
+  {
+    "line": "Or shirtless with a thick mustache and chest hair on the wharf",
+    "words": [
+      {
+        "w": "Or",
+        "start": 65.86,
+        "end": 66.38
+      },
+      {
+        "w": "shirtless",
+        "start": 66.38,
+        "end": 66.8
+      },
+      {
+        "w": "with",
+        "start": 66.8,
+        "end": 67.1
+      },
+      {
+        "w": "a",
+        "start": 67.1,
+        "end": 67.28
+      },
+      {
+        "w": "thick",
+        "start": 67.28,
+        "end": 67.5
+      },
+      {
+        "w": "mustache",
+        "start": 67.5,
+        "end": 67.9
+      },
+      {
+        "w": "and",
+        "start": 67.9,
+        "end": 68.14
+      },
+      {
+        "w": "chest",
+        "start": 68.14,
+        "end": 68.36
+      },
+      {
+        "w": "hair",
+        "start": 68.36,
+        "end": 68.64
+      },
+      {
+        "w": "on",
+        "start": 68.64,
+        "end": 68.84
+      },
+      {
+        "w": "the",
+        "start": 68.84,
+        "end": 69.04
+      },
+      {
+        "w": "wharf",
+        "start": 69.04,
+        "end": 69.44
+      }
+    ]
+  },
+  {
+    "line": "With Flippy my giant sea-horse and little Bimms in tow",
+    "words": [
+      {
+        "w": "With",
+        "start": 69.44,
+        "end": 69.86
+      },
+      {
+        "w": "Flippy",
+        "start": 69.86,
+        "end": 70.12
+      },
+      {
+        "w": "my",
+        "start": 70.12,
+        "end": 70.32
+      },
+      {
+        "w": "giant",
+        "start": 70.32,
+        "end": 70.7
+      },
+      {
+        "w": "sea",
+        "start": 70.7,
+        "end": 71.08
+      },
+      {
+        "w": "horse",
+        "start": 71.08,
+        "end": 71.34
+      },
+      {
+        "w": "and",
+        "start": 71.34,
+        "end": 71.64
+      },
+      {
+        "w": "little",
+        "start": 71.64,
+        "end": 71.92
+      },
+      {
+        "w": "Bimms",
+        "start": 71.92,
+        "end": 72.36
+      },
+      {
+        "w": "in",
+        "start": 72.36,
+        "end": 72.5
+      },
+      {
+        "w": "tow",
+        "start": 72.5,
+        "end": 72.86
+      }
+    ]
+  },
+  {
+    "line": "To Saltmarsh stealin' pearls where all the scaly bastards go",
+    "words": [
+      {
+        "w": "To",
+        "start": 72.86,
+        "end": 73.34
+      },
+      {
+        "w": "Saltmarsh",
+        "start": 73.34,
+        "end": 73.78
+      },
+      {
+        "w": "stealin'",
+        "start": 73.816,
+        "end": 74.02
+      },
+      {
+        "w": "pearls",
+        "start": 74.26,
+        "end": 74.52
+      },
+      {
+        "w": "where",
+        "start": 74.52,
+        "end": 74.72
+      },
+      {
+        "w": "all",
+        "start": 74.72,
+        "end": 74.96
+      },
+      {
+        "w": "the",
+        "start": 74.96,
+        "end": 75.12
+      },
+      {
+        "w": "scaly",
+        "start": 75.12,
+        "end": 75.48
+      },
+      {
+        "w": "bastards",
+        "start": 75.48,
+        "end": 75.94
+      },
+      {
+        "w": "go",
+        "start": 75.94,
+        "end": 76.48
+      }
+    ]
+  },
+  {
+    "line": "Met a hot lone sailor girl upon a pirate wreck",
+    "words": [
+      {
+        "w": "Met",
+        "start": 76.48,
+        "end": 76.82
+      },
+      {
+        "w": "a",
+        "start": 76.82,
+        "end": 76.94
+      },
+      {
+        "w": "hot",
+        "start": 76.94,
+        "end": 77.12
+      },
+      {
+        "w": "lone",
+        "start": 77.2,
+        "end": 77.6
+      },
+      {
+        "w": "sailor",
+        "start": 77.6,
+        "end": 78.04
+      },
+      {
+        "w": "girl",
+        "start": 78.04,
+        "end": 78.42
+      },
+      {
+        "w": "upon",
+        "start": 78.42,
+        "end": 78.84
+      },
+      {
+        "w": "a",
+        "start": 78.84,
+        "end": 79.06
+      },
+      {
+        "w": "pirate",
+        "start": 79.06,
+        "end": 79.38
+      },
+      {
+        "w": "wreck",
+        "start": 79.38,
+        "end": 79.7
+      }
+    ]
+  },
+  {
+    "line": "She sang, \"Harpy matriarch, boy—too bad you failed your check!\"",
+    "words": [
+      {
+        "w": "She",
+        "start": 79.7,
+        "end": 80.08
+      },
+      {
+        "w": "sang",
+        "start": 80.08,
+        "end": 80.34
+      },
+      {
+        "w": "Harpy",
+        "start": 80.34,
+        "end": 80.74
+      },
+      {
+        "w": "matriarch",
+        "start": 80.74,
+        "end": 81.5
+      },
+      {
+        "w": "boy",
+        "start": 81.6,
+        "end": 81.82
+      },
+      {
+        "w": "too",
+        "start": 81.82,
+        "end": 82.06
+      },
+      {
+        "w": "bad",
+        "start": 82.06,
+        "end": 82.28
+      },
+      {
+        "w": "you",
+        "start": 82.28,
+        "end": 82.46
+      },
+      {
+        "w": "failed",
+        "start": 82.46,
+        "end": 82.7
+      },
+      {
+        "w": "your",
+        "start": 82.7,
+        "end": 82.94
+      },
+      {
+        "w": "check",
+        "start": 82.94,
+        "end": 83.24
+      }
+    ]
+  },
+  {
+    "line": "Harpy matriarch!",
+    "words": [
+      {
+        "w": "Harpy",
+        "start": 83.24,
+        "end": 84.24
+      },
+      {
+        "w": "matriarch",
+        "start": 84.24,
+        "end": 85.12
+      }
+    ]
+  },
+  {
+    "line": "Nice Perception eight!",
+    "words": [
+      {
+        "w": "Nice",
+        "start": 85.64,
+        "end": 85.76
+      },
+      {
+        "w": "Perception",
+        "start": 85.76,
+        "end": 86.26
+      },
+      {
+        "w": "eight",
+        "start": 86.263,
+        "end": 86.28
+      }
+    ]
+  },
+  {
+    "line": "Wild surge on a one through four!",
+    "words": [
+      {
+        "w": "Wild",
+        "start": 90.882,
+        "end": 90.893
+      },
+      {
+        "w": "surge",
+        "start": 90.895,
+        "end": 90.907
+      },
+      {
+        "w": "on",
+        "start": 90.88,
+        "end": 91.38
+      },
+      {
+        "w": "a",
+        "start": 91.381,
+        "end": 91.388
+      },
+      {
+        "w": "one",
+        "start": 91.389,
+        "end": 91.396
+      },
+      {
+        "w": "through",
+        "start": 91.397,
+        "end": 91.404
+      },
+      {
+        "w": "four",
+        "start": 91.405,
+        "end": 91.412
+      }
+    ]
+  },
+  {
+    "line": "Smite 'em through the tavern floor!",
+    "words": [
+      {
+        "w": "Smite",
+        "start": 91.54,
+        "end": 91.92
+      },
+      {
+        "w": "'em",
+        "start": 91.92,
+        "end": 92.04
+      },
+      {
+        "w": "through",
+        "start": 92.04,
+        "end": 92.3
+      },
+      {
+        "w": "the",
+        "start": 92.3,
+        "end": 92.52
+      },
+      {
+        "w": "tavern",
+        "start": 92.52,
+        "end": 92.88
+      },
+      {
+        "w": "floor",
+        "start": 92.88,
+        "end": 93.72
+      }
+    ]
+  },
+  {
+    "line": "Don't tell me what I can't do",
+    "words": [
+      {
+        "w": "Don't",
+        "start": 93.72,
+        "end": 94.62
+      },
+      {
+        "w": "tell",
+        "start": 94.62,
+        "end": 94.96
+      },
+      {
+        "w": "me",
+        "start": 94.96,
+        "end": 95.46
+      },
+      {
+        "w": "what",
+        "start": 95.46,
+        "end": 96.0
+      },
+      {
+        "w": "I",
+        "start": 96.0,
+        "end": 96.3
+      },
+      {
+        "w": "can't",
+        "start": 96.3,
+        "end": 96.94
+      },
+      {
+        "w": "do",
+        "start": 96.94,
+        "end": 97.44
+      }
+    ]
+  },
+  {
+    "line": "Seven gold coins and a greatsword or two!",
+    "words": [
+      {
+        "w": "Seven",
+        "start": 97.94,
+        "end": 98.06
+      },
+      {
+        "w": "gold",
+        "start": 98.06,
+        "end": 98.5
+      },
+      {
+        "w": "coins",
+        "start": 98.5,
+        "end": 98.98
+      },
+      {
+        "w": "and",
+        "start": 98.98,
+        "end": 99.3
+      },
+      {
+        "w": "a",
+        "start": 99.3,
+        "end": 99.54
+      },
+      {
+        "w": "greatsword",
+        "start": 99.76,
+        "end": 100.14
+      },
+      {
+        "w": "or",
+        "start": 100.14,
+        "end": 100.32
+      },
+      {
+        "w": "two",
+        "start": 100.32,
+        "end": 100.88
+      }
+    ]
+  },
+  {
+    "line": "Raise a pint, let the chaos spout",
+    "words": [
+      {
+        "w": "Raise",
+        "start": 100.88,
+        "end": 101.68
+      },
+      {
+        "w": "a",
+        "start": 101.68,
+        "end": 102.1
+      },
+      {
+        "w": "pint",
+        "start": 102.145,
+        "end": 102.4
+      },
+      {
+        "w": "let",
+        "start": 102.7,
+        "end": 102.7
+      },
+      {
+        "w": "the",
+        "start": 102.7,
+        "end": 102.94
+      },
+      {
+        "w": "chaos",
+        "start": 102.94,
+        "end": 103.48
+      },
+      {
+        "w": "spout",
+        "start": 103.48,
+        "end": 104.14
+      }
+    ]
+  },
+  {
+    "line": "Wild surge and let Fireball sort 'em out!",
+    "words": [
+      {
+        "w": "Wild",
+        "start": 104.14,
+        "end": 105.42
+      },
+      {
+        "w": "surge",
+        "start": 105.42,
+        "end": 105.84
+      },
+      {
+        "w": "and",
+        "start": 105.84,
+        "end": 106.22
+      },
+      {
+        "w": "let",
+        "start": 106.22,
+        "end": 106.42
+      },
+      {
+        "w": "Fireball",
+        "start": 106.42,
+        "end": 107.2
+      },
+      {
+        "w": "sort",
+        "start": 107.2,
+        "end": 107.72
+      },
+      {
+        "w": "'em",
+        "start": 107.72,
+        "end": 108.02
+      },
+      {
+        "w": "out",
+        "start": 108.02,
+        "end": 108.44
+      }
+    ]
+  },
+  {
+    "line": "Sort 'em out! Sort 'em out!",
+    "words": [
+      {
+        "w": "Sort",
+        "start": 108.86,
+        "end": 108.92
+      },
+      {
+        "w": "'em",
+        "start": 108.92,
+        "end": 109.08
+      },
+      {
+        "w": "out",
+        "start": 109.08,
+        "end": 109.5
+      },
+      {
+        "w": "Sort",
+        "start": 110.28,
+        "end": 110.58
+      },
+      {
+        "w": "'em",
+        "start": 110.58,
+        "end": 110.8
+      },
+      {
+        "w": "out",
+        "start": 110.8,
+        "end": 111.3
+      }
+    ]
+  },
+  {
+    "line": "Ladies and gentlemen of the jury!",
+    "words": [
+      {
+        "w": "Ladies",
+        "start": 116.95,
+        "end": 117.57
+      },
+      {
+        "w": "and",
+        "start": 117.57,
+        "end": 117.81
+      },
+      {
+        "w": "gentlemen",
+        "start": 117.81,
+        "end": 118.01
+      },
+      {
+        "w": "of",
+        "start": 118.01,
+        "end": 118.25
+      },
+      {
+        "w": "the",
+        "start": 118.25,
+        "end": 118.39
+      },
+      {
+        "w": "jury",
+        "start": 118.39,
+        "end": 118.75
+      }
+    ]
+  },
+  {
+    "line": "My clients could not have touched those sheep and that donkey.",
+    "words": [
+      {
+        "w": "My",
+        "start": 118.88,
+        "end": 118.96
+      },
+      {
+        "w": "clients",
+        "start": 118.96,
+        "end": 119.32
+      },
+      {
+        "w": "could",
+        "start": 119.32,
+        "end": 119.58
+      },
+      {
+        "w": "not",
+        "start": 119.58,
+        "end": 119.88
+      },
+      {
+        "w": "have",
+        "start": 119.88,
+        "end": 120.2
+      },
+      {
+        "w": "touched",
+        "start": 120.2,
+        "end": 120.58
+      },
+      {
+        "w": "those",
+        "start": 120.58,
+        "end": 121.6
+      },
+      {
+        "w": "sheep",
+        "start": 121.6,
+        "end": 121.98
+      },
+      {
+        "w": "and",
+        "start": 121.98,
+        "end": 122.36
+      },
+      {
+        "w": "that",
+        "start": 122.36,
+        "end": 122.62
+      },
+      {
+        "w": "donkey",
+        "start": 122.62,
+        "end": 123.08
+      }
+    ]
+  },
+  {
+    "line": "They have an alibi—they were in an orgy with ME that night!",
+    "words": [
+      {
+        "w": "They",
+        "start": 123.2,
+        "end": 123.44
+      },
+      {
+        "w": "have",
+        "start": 123.44,
+        "end": 123.66
+      },
+      {
+        "w": "an",
+        "start": 123.66,
+        "end": 123.84
+      },
+      {
+        "w": "alibi",
+        "start": 123.84,
+        "end": 124.34
+      },
+      {
+        "w": "they",
+        "start": 124.46,
+        "end": 124.58
+      },
+      {
+        "w": "were",
+        "start": 124.58,
+        "end": 124.7
+      },
+      {
+        "w": "in",
+        "start": 124.7,
+        "end": 124.84
+      },
+      {
+        "w": "an",
+        "start": 124.84,
+        "end": 125.02
+      },
+      {
+        "w": "orgy",
+        "start": 125.02,
+        "end": 125.52
+      },
+      {
+        "w": "with",
+        "start": 125.52,
+        "end": 125.76
+      },
+      {
+        "w": "ME",
+        "start": 125.76,
+        "end": 125.98
+      },
+      {
+        "w": "that",
+        "start": 125.98,
+        "end": 126.2
+      },
+      {
+        "w": "night",
+        "start": 126.2,
+        "end": 126.64
+      }
+    ]
+  },
+  {
+    "line": "...Case dismissed!",
+    "words": [
+      {
+        "w": "Case",
+        "start": 126.67,
+        "end": 127.09
+      },
+      {
+        "w": "dismissed",
+        "start": 127.09,
+        "end": 127.87
+      }
+    ]
+  },
+  {
+    "line": "Wait, what?!",
+    "words": [
+      {
+        "w": "Wait",
+        "start": 128.66,
+        "end": 129.14
+      },
+      {
+        "w": "what",
+        "start": 129.36,
+        "end": 129.6
+      }
+    ]
+  },
+  {
+    "line": "Case dismissed!",
+    "words": [
+      {
+        "w": "Case",
+        "start": 131.65,
+        "end": 132.05
+      },
+      {
+        "w": "dismissed",
+        "start": 132.05,
+        "end": 132.81
+      }
+    ]
+  },
+  {
+    "line": "Rolled a twenty on my death save by two zombie dragons' jaws",
+    "words": [
+      {
+        "w": "Rolled",
+        "start": 134.68,
+        "end": 135.16
+      },
+      {
+        "w": "a",
+        "start": 135.16,
+        "end": 135.2
+      },
+      {
+        "w": "twenty",
+        "start": 135.2,
+        "end": 135.5
+      },
+      {
+        "w": "on",
+        "start": 135.5,
+        "end": 135.86
+      },
+      {
+        "w": "my",
+        "start": 135.86,
+        "end": 136.08
+      },
+      {
+        "w": "death",
+        "start": 136.08,
+        "end": 136.28
+      },
+      {
+        "w": "save",
+        "start": 136.28,
+        "end": 136.5
+      },
+      {
+        "w": "by",
+        "start": 136.5,
+        "end": 136.74
+      },
+      {
+        "w": "two",
+        "start": 136.74,
+        "end": 136.94
+      },
+      {
+        "w": "zombie",
+        "start": 136.94,
+        "end": 137.34
+      },
+      {
+        "w": "dragons'",
+        "start": 137.34,
+        "end": 137.9
+      },
+      {
+        "w": "jaws",
+        "start": 137.9,
+        "end": 138.18
+      }
+    ]
+  },
+  {
+    "line": "Got darkvision one-twenty, still got panic in my drawers",
+    "words": [
+      {
+        "w": "Got",
+        "start": 138.08,
+        "end": 138.56
+      },
+      {
+        "w": "darkvision",
+        "start": 138.56,
+        "end": 139.14
+      },
+      {
+        "w": "one",
+        "start": 139.34,
+        "end": 139.44
+      },
+      {
+        "w": "twenty",
+        "start": 139.44,
+        "end": 139.78
+      },
+      {
+        "w": "still",
+        "start": 139.78,
+        "end": 140.08
+      },
+      {
+        "w": "got",
+        "start": 140.08,
+        "end": 140.3
+      },
+      {
+        "w": "panic",
+        "start": 140.3,
+        "end": 140.66
+      },
+      {
+        "w": "in",
+        "start": 140.66,
+        "end": 140.98
+      },
+      {
+        "w": "my",
+        "start": 140.98,
+        "end": 141.18
+      },
+      {
+        "w": "drawers",
+        "start": 141.18,
+        "end": 141.74
+      }
+    ]
+  },
+  {
+    "line": "If a centipede crawls near me! Yeah, at Abbey we got beat",
+    "words": [
+      {
+        "w": "If",
+        "start": 141.74,
+        "end": 142.02
+      },
+      {
+        "w": "a",
+        "start": 142.02,
+        "end": 142.1
+      },
+      {
+        "w": "centipede",
+        "start": 142.1,
+        "end": 142.7
+      },
+      {
+        "w": "crawls",
+        "start": 142.7,
+        "end": 143.0
+      },
+      {
+        "w": "near",
+        "start": 143.0,
+        "end": 143.2
+      },
+      {
+        "w": "me",
+        "start": 143.2,
+        "end": 143.38
+      },
+      {
+        "w": "Yeah",
+        "start": 143.412,
+        "end": 143.595
+      },
+      {
+        "w": "at",
+        "start": 143.627,
+        "end": 143.81
+      },
+      {
+        "w": "Abbey",
+        "start": 143.842,
+        "end": 144.025
+      },
+      {
+        "w": "we",
+        "start": 144.24,
+        "end": 144.44
+      },
+      {
+        "w": "got",
+        "start": 144.44,
+        "end": 144.68
+      },
+      {
+        "w": "beat",
+        "start": 144.68,
+        "end": 144.92
+      }
+    ]
+  },
+  {
+    "line": "Lost our gear, bought it back at the store, redeemed that whole retreat!",
+    "words": [
+      {
+        "w": "Lost",
+        "start": 144.92,
+        "end": 145.28
+      },
+      {
+        "w": "our",
+        "start": 145.28,
+        "end": 145.54
+      },
+      {
+        "w": "gear",
+        "start": 145.54,
+        "end": 145.78
+      },
+      {
+        "w": "bought",
+        "start": 145.9,
+        "end": 145.98
+      },
+      {
+        "w": "it",
+        "start": 145.98,
+        "end": 146.18
+      },
+      {
+        "w": "back",
+        "start": 146.18,
+        "end": 146.4
+      },
+      {
+        "w": "at",
+        "start": 146.4,
+        "end": 146.64
+      },
+      {
+        "w": "the",
+        "start": 146.64,
+        "end": 146.82
+      },
+      {
+        "w": "store",
+        "start": 146.82,
+        "end": 147.1
+      },
+      {
+        "w": "redeemed",
+        "start": 147.22,
+        "end": 147.46
+      },
+      {
+        "w": "that",
+        "start": 147.46,
+        "end": 147.74
+      },
+      {
+        "w": "whole",
+        "start": 147.74,
+        "end": 147.94
+      },
+      {
+        "w": "retreat",
+        "start": 147.94,
+        "end": 148.34
+      }
+    ]
+  },
+  {
+    "line": "They say killing dragon VOR-thax tears th'alliance all apart",
+    "words": [
+      {
+        "w": "They",
+        "start": 148.34,
+        "end": 148.76
+      },
+      {
+        "w": "say",
+        "start": 148.76,
+        "end": 149.0
+      },
+      {
+        "w": "killing",
+        "start": 149.0,
+        "end": 149.4
+      },
+      {
+        "w": "dragon",
+        "start": 149.4,
+        "end": 149.82
+      },
+      {
+        "w": "VOR",
+        "start": 149.846,
+        "end": 149.993
+      },
+      {
+        "w": "thax",
+        "start": 150.019,
+        "end": 150.167
+      },
+      {
+        "w": "tears",
+        "start": 150.34,
+        "end": 150.56
+      },
+      {
+        "w": "th'alliance",
+        "start": 150.561,
+        "end": 150.57
+      },
+      {
+        "w": "all",
+        "start": 150.572,
+        "end": 150.58
+      },
+      {
+        "w": "apart",
+        "start": 150.582,
+        "end": 150.59
+      }
+    ]
+  },
+  {
+    "line": "Six Wisdom means I didn't hear that—Fireball from the start!",
+    "words": [
+      {
+        "w": "Six",
+        "start": 151.92,
+        "end": 152.32
+      },
+      {
+        "w": "Wisdom",
+        "start": 152.32,
+        "end": 152.9
+      },
+      {
+        "w": "means",
+        "start": 152.9,
+        "end": 153.14
+      },
+      {
+        "w": "I",
+        "start": 153.14,
+        "end": 153.38
+      },
+      {
+        "w": "didn't",
+        "start": 153.38,
+        "end": 153.62
+      },
+      {
+        "w": "hear",
+        "start": 153.62,
+        "end": 153.8
+      },
+      {
+        "w": "that",
+        "start": 153.8,
+        "end": 154.08
+      },
+      {
+        "w": "Fireball",
+        "start": 154.08,
+        "end": 154.6
+      },
+      {
+        "w": "from",
+        "start": 154.6,
+        "end": 154.88
+      },
+      {
+        "w": "the",
+        "start": 154.88,
+        "end": 155.12
+      },
+      {
+        "w": "start",
+        "start": 155.12,
+        "end": 155.46
+      }
+    ]
+  },
+  {
+    "line": "Wild surge on a one through four!",
+    "words": [
+      {
+        "w": "Wild",
+        "start": 162.741,
+        "end": 162.748
+      },
+      {
+        "w": "surge",
+        "start": 162.749,
+        "end": 162.756
+      },
+      {
+        "w": "on",
+        "start": 162.757,
+        "end": 162.764
+      },
+      {
+        "w": "a",
+        "start": 162.765,
+        "end": 162.772
+      },
+      {
+        "w": "one",
+        "start": 162.74,
+        "end": 163.22
+      },
+      {
+        "w": "through",
+        "start": 163.22,
+        "end": 163.64
+      },
+      {
+        "w": "four",
+        "start": 163.64,
+        "end": 164.32
+      }
+    ]
+  },
+  {
+    "line": "Smite 'em through the tavern floor!",
+    "words": [
+      {
+        "w": "Smite",
+        "start": 164.64,
+        "end": 164.96
+      },
+      {
+        "w": "'em",
+        "start": 164.96,
+        "end": 165.1
+      },
+      {
+        "w": "through",
+        "start": 165.1,
+        "end": 165.34
+      },
+      {
+        "w": "the",
+        "start": 165.34,
+        "end": 165.56
+      },
+      {
+        "w": "tavern",
+        "start": 165.56,
+        "end": 165.94
+      },
+      {
+        "w": "floor",
+        "start": 165.94,
+        "end": 166.76
+      }
+    ]
+  },
+  {
+    "line": "Don't tell me what I can't do",
+    "words": [
+      {
+        "w": "Don't",
+        "start": 166.76,
+        "end": 167.66
+      },
+      {
+        "w": "tell",
+        "start": 167.66,
+        "end": 168.0
+      },
+      {
+        "w": "me",
+        "start": 168.0,
+        "end": 168.52
+      },
+      {
+        "w": "what",
+        "start": 168.52,
+        "end": 169.04
+      },
+      {
+        "w": "I",
+        "start": 169.04,
+        "end": 169.32
+      },
+      {
+        "w": "can't",
+        "start": 169.32,
+        "end": 170.1
+      },
+      {
+        "w": "do",
+        "start": 170.1,
+        "end": 170.42
+      }
+    ]
+  },
+  {
+    "line": "Seven gold coins and a greatsword or two!",
+    "words": [
+      {
+        "w": "Seven",
+        "start": 170.42,
+        "end": 171.12
+      },
+      {
+        "w": "gold",
+        "start": 171.12,
+        "end": 171.56
+      },
+      {
+        "w": "coins",
+        "start": 171.56,
+        "end": 172.02
+      },
+      {
+        "w": "and",
+        "start": 172.02,
+        "end": 172.34
+      },
+      {
+        "w": "a",
+        "start": 172.34,
+        "end": 172.52
+      },
+      {
+        "w": "greatsword",
+        "start": 172.78,
+        "end": 173.16
+      },
+      {
+        "w": "or",
+        "start": 173.16,
+        "end": 173.36
+      },
+      {
+        "w": "two",
+        "start": 173.36,
+        "end": 173.9
+      }
+    ]
+  },
+  {
+    "line": "Raise a pint, let the chaos spout",
+    "words": [
+      {
+        "w": "Raise",
+        "start": 173.9,
+        "end": 174.74
+      },
+      {
+        "w": "a",
+        "start": 174.74,
+        "end": 175.12
+      },
+      {
+        "w": "pint",
+        "start": 175.163,
+        "end": 175.41
+      },
+      {
+        "w": "let",
+        "start": 175.7,
+        "end": 175.74
+      },
+      {
+        "w": "the",
+        "start": 175.74,
+        "end": 175.98
+      },
+      {
+        "w": "chaos",
+        "start": 175.98,
+        "end": 176.54
+      },
+      {
+        "w": "spout",
+        "start": 176.54,
+        "end": 177.12
+      }
+    ]
+  },
+  {
+    "line": "Wild surge and let Fireball sort 'em out!",
+    "words": [
+      {
+        "w": "Wild",
+        "start": 177.12,
+        "end": 178.06
+      },
+      {
+        "w": "surge",
+        "start": 178.06,
+        "end": 178.28
+      },
+      {
+        "w": "and",
+        "start": 178.28,
+        "end": 178.44
+      },
+      {
+        "w": "let",
+        "start": 178.44,
+        "end": 178.6
+      },
+      {
+        "w": "Fireball",
+        "start": 178.6,
+        "end": 179.38
+      },
+      {
+        "w": "sort",
+        "start": 179.38,
+        "end": 179.8
+      },
+      {
+        "w": "'em",
+        "start": 179.8,
+        "end": 180.18
+      },
+      {
+        "w": "out",
+        "start": 180.18,
+        "end": 180.58
+      }
+    ]
+  },
+  {
+    "line": "Sort 'em out!",
+    "words": [
+      {
+        "w": "Sort",
+        "start": 181.02,
+        "end": 181.06
+      },
+      {
+        "w": "'em",
+        "start": 181.06,
+        "end": 181.24
+      },
+      {
+        "w": "out",
+        "start": 181.24,
+        "end": 181.7
+      }
+    ]
+  },
+  {
+    "line": "Billy!",
+    "words": [
+      {
+        "w": "Billy",
+        "start": 182.702,
+        "end": 183.45
+      }
+    ]
+  },
+  {
+    "line": "Case dismissed!",
+    "words": [
+      {
+        "w": "Case",
+        "start": 184.428,
+        "end": 184.927
+      },
+      {
+        "w": "dismissed",
+        "start": 185.015,
+        "end": 185.513
+      }
+    ]
+  }
+]

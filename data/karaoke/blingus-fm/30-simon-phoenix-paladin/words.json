@@ -1,0 +1,1472 @@
+[
+  {
+    "line": "Attention, citizens. A half-orc named Simon Phoenix is loose in the dungeon.",
+    "words": [
+      {
+        "w": "Attention",
+        "start": 2.152,
+        "end": 2.654
+      },
+      {
+        "w": "citizens",
+        "start": 2.742,
+        "end": 3.243
+      },
+      {
+        "w": "A",
+        "start": 3.332,
+        "end": 3.833
+      },
+      {
+        "w": "half",
+        "start": 3.922,
+        "end": 4.423
+      },
+      {
+        "w": "orc",
+        "start": 4.511,
+        "end": 5.013
+      },
+      {
+        "w": "named",
+        "start": 5.101,
+        "end": 5.602
+      },
+      {
+        "w": "Simon",
+        "start": 5.691,
+        "end": 6.192
+      },
+      {
+        "w": "Phoenix",
+        "start": 6.28,
+        "end": 6.782
+      },
+      {
+        "w": "is",
+        "start": 6.87,
+        "end": 7.371
+      },
+      {
+        "w": "loose",
+        "start": 7.46,
+        "end": 7.961
+      },
+      {
+        "w": "in",
+        "start": 8.05,
+        "end": 8.551
+      },
+      {
+        "w": "the",
+        "start": 8.639,
+        "end": 9.141
+      },
+      {
+        "w": "dungeon",
+        "start": 9.229,
+        "end": 9.73
+      }
+    ]
+  },
+  {
+    "line": "He is... lawful good. Repeat, lawful good. Please stay calm.",
+    "words": [
+      {
+        "w": "He",
+        "start": 12.497,
+        "end": 13.135
+      },
+      {
+        "w": "is",
+        "start": 13.247,
+        "end": 13.885
+      },
+      {
+        "w": "lawful",
+        "start": 13.998,
+        "end": 14.636
+      },
+      {
+        "w": "good",
+        "start": 14.748,
+        "end": 15.386
+      },
+      {
+        "w": "Repeat",
+        "start": 15.499,
+        "end": 16.137
+      },
+      {
+        "w": "lawful",
+        "start": 16.249,
+        "end": 16.887
+      },
+      {
+        "w": "good",
+        "start": 17.0,
+        "end": 17.638
+      },
+      {
+        "w": "Please",
+        "start": 17.75,
+        "end": 18.388
+      },
+      {
+        "w": "stay",
+        "start": 18.501,
+        "end": 19.139
+      },
+      {
+        "w": "calm",
+        "start": 19.251,
+        "end": 19.889
+      }
+    ]
+  },
+  {
+    "line": "Six-foot-eight of half-orc, two-seventy on the scale",
+    "words": [
+      {
+        "w": "Six",
+        "start": 31.45,
+        "end": 32.09
+      },
+      {
+        "w": "foot",
+        "start": 32.09,
+        "end": 32.37
+      },
+      {
+        "w": "eight",
+        "start": 32.37,
+        "end": 32.65
+      },
+      {
+        "w": "of",
+        "start": 32.65,
+        "end": 32.87
+      },
+      {
+        "w": "half",
+        "start": 32.87,
+        "end": 33.11
+      },
+      {
+        "w": "orc",
+        "start": 33.11,
+        "end": 33.43
+      },
+      {
+        "w": "two",
+        "start": 33.71,
+        "end": 33.79
+      },
+      {
+        "w": "seventy",
+        "start": 33.79,
+        "end": 34.27
+      },
+      {
+        "w": "on",
+        "start": 34.27,
+        "end": 34.55
+      },
+      {
+        "w": "the",
+        "start": 34.55,
+        "end": 34.73
+      },
+      {
+        "w": "scale",
+        "start": 34.73,
+        "end": 35.19
+      }
+    ]
+  },
+  {
+    "line": "Named for the baddest villain, but I'm wearing holy mail",
+    "words": [
+      {
+        "w": "Named",
+        "start": 34.7,
+        "end": 35.2
+      },
+      {
+        "w": "for",
+        "start": 35.2,
+        "end": 35.52
+      },
+      {
+        "w": "the",
+        "start": 35.52,
+        "end": 35.88
+      },
+      {
+        "w": "baddest",
+        "start": 35.88,
+        "end": 36.24
+      },
+      {
+        "w": "villain",
+        "start": 36.24,
+        "end": 36.68
+      },
+      {
+        "w": "but",
+        "start": 36.7,
+        "end": 37.02
+      },
+      {
+        "w": "I'm",
+        "start": 37.02,
+        "end": 37.26
+      },
+      {
+        "w": "wearing",
+        "start": 37.26,
+        "end": 37.64
+      },
+      {
+        "w": "holy",
+        "start": 37.64,
+        "end": 38.04
+      },
+      {
+        "w": "mail",
+        "start": 38.04,
+        "end": 38.64
+      }
+    ]
+  },
+  {
+    "line": "Full plate plus one, heavy shield, bastard sword in hand",
+    "words": [
+      {
+        "w": "Full",
+        "start": 38.64,
+        "end": 39.14
+      },
+      {
+        "w": "plate",
+        "start": 39.14,
+        "end": 39.36
+      },
+      {
+        "w": "plus",
+        "start": 39.36,
+        "end": 39.6
+      },
+      {
+        "w": "one",
+        "start": 39.6,
+        "end": 40.04
+      },
+      {
+        "w": "heavy",
+        "start": 40.18,
+        "end": 40.44
+      },
+      {
+        "w": "shield",
+        "start": 40.44,
+        "end": 40.96
+      },
+      {
+        "w": "bastard",
+        "start": 41.26,
+        "end": 41.42
+      },
+      {
+        "w": "sword",
+        "start": 41.42,
+        "end": 41.82
+      },
+      {
+        "w": "in",
+        "start": 41.82,
+        "end": 42.04
+      },
+      {
+        "w": "hand",
+        "start": 42.04,
+        "end": 42.42
+      }
+    ]
+  },
+  {
+    "line": "I smite evil for a living, and I don't understand",
+    "words": [
+      {
+        "w": "I",
+        "start": 42.42,
+        "end": 42.74
+      },
+      {
+        "w": "smite",
+        "start": 42.74,
+        "end": 43.06
+      },
+      {
+        "w": "evil",
+        "start": 43.06,
+        "end": 43.38
+      },
+      {
+        "w": "for",
+        "start": 43.38,
+        "end": 43.78
+      },
+      {
+        "w": "a",
+        "start": 43.78,
+        "end": 43.98
+      },
+      {
+        "w": "living",
+        "start": 43.98,
+        "end": 44.4
+      },
+      {
+        "w": "and",
+        "start": 44.46,
+        "end": 44.98
+      },
+      {
+        "w": "I",
+        "start": 44.98,
+        "end": 45.22
+      },
+      {
+        "w": "don't",
+        "start": 45.22,
+        "end": 45.56
+      },
+      {
+        "w": "understand",
+        "start": 45.56,
+        "end": 46.2
+      }
+    ]
+  },
+  {
+    "line": "He's the good guy",
+    "words": [
+      {
+        "w": "He's",
+        "start": 54.65,
+        "end": 55.45
+      },
+      {
+        "w": "the",
+        "start": 55.45,
+        "end": 55.57
+      },
+      {
+        "w": "good",
+        "start": 55.57,
+        "end": 55.83
+      },
+      {
+        "w": "guy",
+        "start": 55.83,
+        "end": 56.23
+      }
+    ]
+  },
+  {
+    "line": "He's the good guy now",
+    "words": [
+      {
+        "w": "He's",
+        "start": 55.74,
+        "end": 56.88
+      },
+      {
+        "w": "the",
+        "start": 56.88,
+        "end": 57.04
+      },
+      {
+        "w": "good",
+        "start": 57.04,
+        "end": 57.26
+      },
+      {
+        "w": "guy",
+        "start": 57.26,
+        "end": 57.54
+      },
+      {
+        "w": "now",
+        "start": 57.54,
+        "end": 58.1
+      }
+    ]
+  },
+  {
+    "line": "Simon Phoenix! Paladin!",
+    "words": [
+      {
+        "w": "Simon",
+        "start": 58.1,
+        "end": 62.72
+      },
+      {
+        "w": "Phoenix",
+        "start": 62.72,
+        "end": 63.62
+      },
+      {
+        "w": "Paladin",
+        "start": 64.72,
+        "end": 64.72
+      }
+    ]
+  },
+  {
+    "line": "Smite the evil, smite again!",
+    "words": [
+      {
+        "w": "Smite",
+        "start": 66.24,
+        "end": 66.56
+      },
+      {
+        "w": "the",
+        "start": 66.56,
+        "end": 66.82
+      },
+      {
+        "w": "evil",
+        "start": 66.82,
+        "end": 67.36
+      },
+      {
+        "w": "smite",
+        "start": 67.98,
+        "end": 68.24
+      },
+      {
+        "w": "again",
+        "start": 68.24,
+        "end": 69.04
+      }
+    ]
+  },
+  {
+    "line": "Bad guy name, but a heart of gold",
+    "words": [
+      {
+        "w": "Bad",
+        "start": 70.3,
+        "end": 70.38
+      },
+      {
+        "w": "guy",
+        "start": 70.38,
+        "end": 70.6
+      },
+      {
+        "w": "name",
+        "start": 70.6,
+        "end": 70.96
+      },
+      {
+        "w": "but",
+        "start": 71.36,
+        "end": 71.36
+      },
+      {
+        "w": "a",
+        "start": 71.36,
+        "end": 71.64
+      },
+      {
+        "w": "heart",
+        "start": 71.64,
+        "end": 72.04
+      },
+      {
+        "w": "of",
+        "start": 72.04,
+        "end": 72.46
+      },
+      {
+        "w": "gold",
+        "start": 72.46,
+        "end": 73.06
+      }
+    ]
+  },
+  {
+    "line": "Simon Phoenix, do what you're told!",
+    "words": [
+      {
+        "w": "Simon",
+        "start": 73.06,
+        "end": 74.32
+      },
+      {
+        "w": "Phoenix",
+        "start": 74.32,
+        "end": 75.02
+      },
+      {
+        "w": "do",
+        "start": 75.72,
+        "end": 75.9
+      },
+      {
+        "w": "what",
+        "start": 75.9,
+        "end": 76.14
+      },
+      {
+        "w": "you're",
+        "start": 76.14,
+        "end": 76.18
+      },
+      {
+        "w": "told",
+        "start": 76.18,
+        "end": 76.18
+      }
+    ]
+  },
+  {
+    "line": "Simon. It's John. John Spartan. We're on the same side.",
+    "words": [
+      {
+        "w": "Simon",
+        "start": 82.32,
+        "end": 82.96
+      },
+      {
+        "w": "It's",
+        "start": 83.94,
+        "end": 84.1
+      },
+      {
+        "w": "John",
+        "start": 84.1,
+        "end": 84.4
+      },
+      {
+        "w": "John",
+        "start": 85.02,
+        "end": 85.02
+      },
+      {
+        "w": "Spartan",
+        "start": 85.02,
+        "end": 85.36
+      },
+      {
+        "w": "We're",
+        "start": 86.16,
+        "end": 86.24
+      },
+      {
+        "w": "on",
+        "start": 86.24,
+        "end": 86.36
+      },
+      {
+        "w": "the",
+        "start": 86.36,
+        "end": 86.52
+      },
+      {
+        "w": "same",
+        "start": 86.52,
+        "end": 86.7
+      },
+      {
+        "w": "side",
+        "start": 86.7,
+        "end": 87.22
+      }
+    ]
+  },
+  {
+    "line": "Put down the ape.",
+    "words": [
+      {
+        "w": "Put",
+        "start": 87.7,
+        "end": 88.3
+      },
+      {
+        "w": "down",
+        "start": 88.3,
+        "end": 88.54
+      },
+      {
+        "w": "the",
+        "start": 88.54,
+        "end": 88.72
+      },
+      {
+        "w": "ape",
+        "start": 88.72,
+        "end": 88.9
+      }
+    ]
+  },
+  {
+    "line": "Undead ape came swinging, seventy-two in a round",
+    "words": [
+      {
+        "w": "Undead",
+        "start": 92.88,
+        "end": 93.48
+      },
+      {
+        "w": "ape",
+        "start": 93.48,
+        "end": 93.9
+      },
+      {
+        "w": "came",
+        "start": 93.9,
+        "end": 93.94
+      },
+      {
+        "w": "swinging",
+        "start": 93.94,
+        "end": 94.32
+      },
+      {
+        "w": "seventy",
+        "start": 94.62,
+        "end": 94.94
+      },
+      {
+        "w": "two",
+        "start": 94.94,
+        "end": 95.42
+      },
+      {
+        "w": "in",
+        "start": 95.42,
+        "end": 95.72
+      },
+      {
+        "w": "a",
+        "start": 95.72,
+        "end": 96.14
+      },
+      {
+        "w": "round",
+        "start": 96.14,
+        "end": 96.36
+      }
+    ]
+  },
+  {
+    "line": "Undead triceratops, I put that fossil in the ground",
+    "words": [
+      {
+        "w": "Undead",
+        "start": 96.2,
+        "end": 97.38
+      },
+      {
+        "w": "triceratops",
+        "start": 97.38,
+        "end": 98.58
+      },
+      {
+        "w": "I",
+        "start": 98.82,
+        "end": 99.12
+      },
+      {
+        "w": "put",
+        "start": 99.12,
+        "end": 99.36
+      },
+      {
+        "w": "that",
+        "start": 99.36,
+        "end": 99.6
+      },
+      {
+        "w": "fossil",
+        "start": 99.6,
+        "end": 99.9
+      },
+      {
+        "w": "in",
+        "start": 99.9,
+        "end": 100.34
+      },
+      {
+        "w": "the",
+        "start": 100.34,
+        "end": 100.56
+      },
+      {
+        "w": "ground",
+        "start": 100.56,
+        "end": 100.94
+      }
+    ]
+  },
+  {
+    "line": "Forty-five in a single hit, the dice were on fire",
+    "words": [
+      {
+        "w": "Forty",
+        "start": 100.94,
+        "end": 101.38
+      },
+      {
+        "w": "five",
+        "start": 101.38,
+        "end": 101.8
+      },
+      {
+        "w": "in",
+        "start": 101.8,
+        "end": 101.98
+      },
+      {
+        "w": "a",
+        "start": 101.98,
+        "end": 102.1
+      },
+      {
+        "w": "single",
+        "start": 102.1,
+        "end": 102.48
+      },
+      {
+        "w": "hit",
+        "start": 102.48,
+        "end": 102.74
+      },
+      {
+        "w": "the",
+        "start": 102.86,
+        "end": 103.0
+      },
+      {
+        "w": "dice",
+        "start": 103.0,
+        "end": 103.24
+      },
+      {
+        "w": "were",
+        "start": 103.24,
+        "end": 103.44
+      },
+      {
+        "w": "on",
+        "start": 103.44,
+        "end": 103.6
+      },
+      {
+        "w": "fire",
+        "start": 103.6,
+        "end": 104.22
+      }
+    ]
+  },
+  {
+    "line": "Elementals, a mosquito swarm, and a Hellcat in the fire",
+    "words": [
+      {
+        "w": "Elementals",
+        "start": 104.22,
+        "end": 105.94
+      },
+      {
+        "w": "a",
+        "start": 106.16,
+        "end": 106.16
+      },
+      {
+        "w": "mosquito",
+        "start": 106.16,
+        "end": 106.62
+      },
+      {
+        "w": "swarm",
+        "start": 106.62,
+        "end": 107.16
+      },
+      {
+        "w": "and",
+        "start": 107.22,
+        "end": 107.3
+      },
+      {
+        "w": "a",
+        "start": 107.3,
+        "end": 107.44
+      },
+      {
+        "w": "Hellcat",
+        "start": 107.44,
+        "end": 107.8
+      },
+      {
+        "w": "in",
+        "start": 107.8,
+        "end": 108.1
+      },
+      {
+        "w": "the",
+        "start": 108.1,
+        "end": 108.28
+      },
+      {
+        "w": "fire",
+        "start": 108.28,
+        "end": 108.58
+      }
+    ]
+  },
+  {
+    "line": "Seventy-two",
+    "words": [
+      {
+        "w": "Seventy",
+        "start": 116.59,
+        "end": 117.19
+      },
+      {
+        "w": "two",
+        "start": 117.19,
+        "end": 117.79
+      }
+    ]
+  },
+  {
+    "line": "In one round",
+    "words": [
+      {
+        "w": "In",
+        "start": 117.6,
+        "end": 118.44
+      },
+      {
+        "w": "one",
+        "start": 118.44,
+        "end": 120.88
+      },
+      {
+        "w": "round",
+        "start": 120.88,
+        "end": 121.46
+      }
+    ]
+  },
+  {
+    "line": "Somebody check his math",
+    "words": [
+      {
+        "w": "Somebody",
+        "start": 122.07,
+        "end": 122.35
+      },
+      {
+        "w": "check",
+        "start": 122.35,
+        "end": 122.65
+      },
+      {
+        "w": "his",
+        "start": 122.65,
+        "end": 122.91
+      },
+      {
+        "w": "math",
+        "start": 122.91,
+        "end": 123.53
+      }
+    ]
+  },
+  {
+    "line": "Ten fame points on my sheet, and right beside 'em, plain as day",
+    "words": [
+      {
+        "w": "Ten",
+        "start": 123.48,
+        "end": 127.54
+      },
+      {
+        "w": "fame",
+        "start": 127.567,
+        "end": 127.72
+      },
+      {
+        "w": "points",
+        "start": 127.9,
+        "end": 128.18
+      },
+      {
+        "w": "on",
+        "start": 128.18,
+        "end": 128.44
+      },
+      {
+        "w": "my",
+        "start": 128.44,
+        "end": 128.62
+      },
+      {
+        "w": "sheet",
+        "start": 128.62,
+        "end": 128.92
+      },
+      {
+        "w": "and",
+        "start": 128.98,
+        "end": 129.12
+      },
+      {
+        "w": "right",
+        "start": 129.12,
+        "end": 129.36
+      },
+      {
+        "w": "beside",
+        "start": 129.36,
+        "end": 129.84
+      },
+      {
+        "w": "'em",
+        "start": 129.871,
+        "end": 130.05
+      },
+      {
+        "w": "plain",
+        "start": 130.26,
+        "end": 130.36
+      },
+      {
+        "w": "as",
+        "start": 130.36,
+        "end": 130.58
+      },
+      {
+        "w": "day",
+        "start": 130.58,
+        "end": 130.96
+      }
+    ]
+  },
+  {
+    "line": "Written right across the top, it says \"Golden Showers,\" hey",
+    "words": [
+      {
+        "w": "Written",
+        "start": 130.96,
+        "end": 131.36
+      },
+      {
+        "w": "right",
+        "start": 131.36,
+        "end": 131.82
+      },
+      {
+        "w": "across",
+        "start": 131.82,
+        "end": 132.22
+      },
+      {
+        "w": "the",
+        "start": 132.22,
+        "end": 132.5
+      },
+      {
+        "w": "top",
+        "start": 132.5,
+        "end": 132.84
+      },
+      {
+        "w": "it",
+        "start": 133.02,
+        "end": 133.2
+      },
+      {
+        "w": "says",
+        "start": 133.2,
+        "end": 133.44
+      },
+      {
+        "w": "Golden",
+        "start": 133.44,
+        "end": 133.86
+      },
+      {
+        "w": "Showers",
+        "start": 133.86,
+        "end": 134.4
+      },
+      {
+        "w": "hey",
+        "start": 134.4,
+        "end": 134.86
+      }
+    ]
+  },
+  {
+    "line": "Nobody at the table will tell me what it means, no way",
+    "words": [
+      {
+        "w": "Nobody",
+        "start": 134.86,
+        "end": 135.66
+      },
+      {
+        "w": "at",
+        "start": 135.66,
+        "end": 136.14
+      },
+      {
+        "w": "the",
+        "start": 136.14,
+        "end": 136.36
+      },
+      {
+        "w": "table",
+        "start": 136.36,
+        "end": 136.74
+      },
+      {
+        "w": "will",
+        "start": 136.74,
+        "end": 136.9
+      },
+      {
+        "w": "tell",
+        "start": 136.9,
+        "end": 137.08
+      },
+      {
+        "w": "me",
+        "start": 137.08,
+        "end": 137.3
+      },
+      {
+        "w": "what",
+        "start": 137.3,
+        "end": 137.64
+      },
+      {
+        "w": "it",
+        "start": 137.64,
+        "end": 137.8
+      },
+      {
+        "w": "means",
+        "start": 137.8,
+        "end": 138.08
+      },
+      {
+        "w": "no",
+        "start": 138.082,
+        "end": 138.093
+      },
+      {
+        "w": "way",
+        "start": 138.095,
+        "end": 138.107
+      }
+    ]
+  },
+  {
+    "line": "But a paladin gets blessings, so I bless 'em anyway",
+    "words": [
+      {
+        "w": "But",
+        "start": 139.302,
+        "end": 139.313
+      },
+      {
+        "w": "a",
+        "start": 139.315,
+        "end": 139.327
+      },
+      {
+        "w": "paladin",
+        "start": 139.3,
+        "end": 139.88
+      },
+      {
+        "w": "gets",
+        "start": 139.88,
+        "end": 140.22
+      },
+      {
+        "w": "blessings",
+        "start": 140.22,
+        "end": 140.62
+      },
+      {
+        "w": "so",
+        "start": 140.94,
+        "end": 140.98
+      },
+      {
+        "w": "I",
+        "start": 140.98,
+        "end": 141.22
+      },
+      {
+        "w": "bless",
+        "start": 141.22,
+        "end": 141.46
+      },
+      {
+        "w": "'em",
+        "start": 141.484,
+        "end": 141.62
+      },
+      {
+        "w": "anyway",
+        "start": 141.78,
+        "end": 142.58
+      }
+    ]
+  },
+  {
+    "line": "Golden",
+    "words": [
+      {
+        "w": "Golden",
+        "start": 142.58,
+        "end": 151.82
+      }
+    ]
+  },
+  {
+    "line": "Showers",
+    "words": [
+      {
+        "w": "Showers",
+        "start": 151.82,
+        "end": 152.84
+      }
+    ]
+  },
+  {
+    "line": "Don't ask",
+    "words": [
+      {
+        "w": "Don't",
+        "start": 152.84,
+        "end": 153.72
+      },
+      {
+        "w": "ask",
+        "start": 153.72,
+        "end": 154.56
+      }
+    ]
+  },
+  {
+    "line": "Smite! Lay on hands!",
+    "words": [
+      {
+        "w": "Smite",
+        "start": 160.383,
+        "end": 160.4
+      },
+      {
+        "w": "Lay",
+        "start": 160.38,
+        "end": 160.38
+      },
+      {
+        "w": "on",
+        "start": 160.38,
+        "end": 160.62
+      },
+      {
+        "w": "hands",
+        "start": 160.62,
+        "end": 161.28
+      }
+    ]
+  },
+  {
+    "line": "Smite! Aura of courage!",
+    "words": [
+      {
+        "w": "Smite",
+        "start": 164.263,
+        "end": 164.28
+      },
+      {
+        "w": "Aura",
+        "start": 164.26,
+        "end": 164.26
+      },
+      {
+        "w": "of",
+        "start": 164.26,
+        "end": 164.58
+      },
+      {
+        "w": "courage",
+        "start": 164.58,
+        "end": 164.96
+      }
+    ]
+  },
+  {
+    "line": "Smite! Detect evil!",
+    "words": [
+      {
+        "w": "Smite",
+        "start": 168.123,
+        "end": 168.14
+      },
+      {
+        "w": "Detect",
+        "start": 168.12,
+        "end": 168.12
+      },
+      {
+        "w": "evil",
+        "start": 168.12,
+        "end": 168.66
+      }
+    ]
+  },
+  {
+    "line": "Detect... John?",
+    "words": [
+      {
+        "w": "Detect",
+        "start": 170.16,
+        "end": 170.54
+      },
+      {
+        "w": "John",
+        "start": 170.54,
+        "end": 171.66
+      }
+    ]
+  },
+  {
+    "line": "I'm not evil, Simon. I just have a plus-four cock ring of protection.",
+    "words": [
+      {
+        "w": "I'm",
+        "start": 174.7,
+        "end": 175.36
+      },
+      {
+        "w": "not",
+        "start": 175.36,
+        "end": 175.5
+      },
+      {
+        "w": "evil",
+        "start": 175.5,
+        "end": 175.76
+      },
+      {
+        "w": "Simon",
+        "start": 175.76,
+        "end": 176.08
+      },
+      {
+        "w": "I",
+        "start": 176.36,
+        "end": 176.98
+      },
+      {
+        "w": "just",
+        "start": 176.98,
+        "end": 177.14
+      },
+      {
+        "w": "have",
+        "start": 177.14,
+        "end": 177.36
+      },
+      {
+        "w": "a",
+        "start": 177.36,
+        "end": 177.56
+      },
+      {
+        "w": "plus",
+        "start": 177.56,
+        "end": 177.64
+      },
+      {
+        "w": "four",
+        "start": 177.64,
+        "end": 177.96
+      },
+      {
+        "w": "cock",
+        "start": 177.96,
+        "end": 178.2
+      },
+      {
+        "w": "ring",
+        "start": 178.2,
+        "end": 178.4
+      },
+      {
+        "w": "of",
+        "start": 178.4,
+        "end": 178.54
+      },
+      {
+        "w": "protection",
+        "start": 178.54,
+        "end": 178.92
+      }
+    ]
+  },
+  {
+    "line": "It's a defensive item.",
+    "words": [
+      {
+        "w": "It's",
+        "start": 178.96,
+        "end": 179.24
+      },
+      {
+        "w": "a",
+        "start": 179.24,
+        "end": 179.32
+      },
+      {
+        "w": "defensive",
+        "start": 179.32,
+        "end": 179.66
+      },
+      {
+        "w": "item",
+        "start": 179.66,
+        "end": 180.24
+      }
+    ]
+  },
+  {
+    "line": "Simon Phoenix! Paladin!",
+    "words": [
+      {
+        "w": "Simon",
+        "start": 180.12,
+        "end": 182.62
+      },
+      {
+        "w": "Phoenix",
+        "start": 182.62,
+        "end": 183.38
+      },
+      {
+        "w": "Paladin",
+        "start": 184.06,
+        "end": 184.84
+      }
+    ]
+  },
+  {
+    "line": "Smite the evil, smite again!",
+    "words": [
+      {
+        "w": "Smite",
+        "start": 185.98,
+        "end": 186.2
+      },
+      {
+        "w": "the",
+        "start": 186.2,
+        "end": 186.6
+      },
+      {
+        "w": "evil",
+        "start": 186.6,
+        "end": 187.24
+      },
+      {
+        "w": "smite",
+        "start": 187.5,
+        "end": 188.2
+      },
+      {
+        "w": "again",
+        "start": 188.2,
+        "end": 188.96
+      }
+    ]
+  },
+  {
+    "line": "Villain's name with a holy soul",
+    "words": [
+      {
+        "w": "Villain's",
+        "start": 189.68,
+        "end": 190.66
+      },
+      {
+        "w": "name",
+        "start": 190.66,
+        "end": 191.0
+      },
+      {
+        "w": "with",
+        "start": 191.0,
+        "end": 191.34
+      },
+      {
+        "w": "a",
+        "start": 191.367,
+        "end": 191.52
+      },
+      {
+        "w": "holy",
+        "start": 191.7,
+        "end": 192.1
+      },
+      {
+        "w": "soul",
+        "start": 192.1,
+        "end": 192.76
+      }
+    ]
+  },
+  {
+    "line": "Simon Phoenix, out of control!",
+    "words": [
+      {
+        "w": "Simon",
+        "start": 192.74,
+        "end": 194.18
+      },
+      {
+        "w": "Phoenix",
+        "start": 194.18,
+        "end": 194.98
+      },
+      {
+        "w": "out",
+        "start": 195.6,
+        "end": 195.7
+      },
+      {
+        "w": "of",
+        "start": 195.7,
+        "end": 195.96
+      },
+      {
+        "w": "control",
+        "start": 195.96,
+        "end": 196.52
+      }
+    ]
+  }
+]

@@ -1,0 +1,1882 @@
+[
+  {
+    "line": "From the halls beneath the mountain came a dwarf with axe in hand",
+    "words": [
+      {
+        "w": "From",
+        "start": 11.44,
+        "end": 11.703
+      },
+      {
+        "w": "the",
+        "start": 11.703,
+        "end": 11.966
+      },
+      {
+        "w": "halls",
+        "start": 11.966,
+        "end": 12.229
+      },
+      {
+        "w": "beneath",
+        "start": 12.229,
+        "end": 12.492
+      },
+      {
+        "w": "the",
+        "start": 12.492,
+        "end": 12.755
+      },
+      {
+        "w": "mountain",
+        "start": 12.755,
+        "end": 13.018
+      },
+      {
+        "w": "came",
+        "start": 13.018,
+        "end": 13.282
+      },
+      {
+        "w": "a",
+        "start": 13.282,
+        "end": 13.545
+      },
+      {
+        "w": "dwarf",
+        "start": 13.545,
+        "end": 13.808
+      },
+      {
+        "w": "with",
+        "start": 13.808,
+        "end": 14.071
+      },
+      {
+        "w": "axe",
+        "start": 14.071,
+        "end": 14.334
+      },
+      {
+        "w": "in",
+        "start": 14.334,
+        "end": 14.597
+      },
+      {
+        "w": "hand",
+        "start": 14.597,
+        "end": 14.86
+      }
+    ]
+  },
+  {
+    "line": "No master ever taught him, so he taught himself, the grand",
+    "words": [
+      {
+        "w": "No",
+        "start": 14.86,
+        "end": 15.167
+      },
+      {
+        "w": "master",
+        "start": 15.167,
+        "end": 15.475
+      },
+      {
+        "w": "ever",
+        "start": 15.475,
+        "end": 15.782
+      },
+      {
+        "w": "taught",
+        "start": 15.782,
+        "end": 16.089
+      },
+      {
+        "w": "him,",
+        "start": 16.089,
+        "end": 16.396
+      },
+      {
+        "w": "so",
+        "start": 16.396,
+        "end": 16.704
+      },
+      {
+        "w": "he",
+        "start": 16.704,
+        "end": 17.011
+      },
+      {
+        "w": "taught",
+        "start": 17.011,
+        "end": 17.318
+      },
+      {
+        "w": "himself,",
+        "start": 17.318,
+        "end": 17.625
+      },
+      {
+        "w": "the",
+        "start": 17.625,
+        "end": 17.933
+      },
+      {
+        "w": "grand",
+        "start": 17.933,
+        "end": 18.24
+      }
+    ]
+  },
+  {
+    "line": "He studied every corpse that walked, each moaning, rattling bone",
+    "words": [
+      {
+        "w": "He",
+        "start": 18.24,
+        "end": 18.936
+      },
+      {
+        "w": "studied",
+        "start": 18.936,
+        "end": 19.632
+      },
+      {
+        "w": "every",
+        "start": 19.632,
+        "end": 20.328
+      },
+      {
+        "w": "corpse",
+        "start": 20.328,
+        "end": 21.024
+      },
+      {
+        "w": "that",
+        "start": 21.024,
+        "end": 21.72
+      },
+      {
+        "w": "walked,",
+        "start": 21.72,
+        "end": 22.416
+      },
+      {
+        "w": "each",
+        "start": 22.416,
+        "end": 23.112
+      },
+      {
+        "w": "moaning,",
+        "start": 23.112,
+        "end": 23.808
+      },
+      {
+        "w": "rattling",
+        "start": 23.808,
+        "end": 24.504
+      },
+      {
+        "w": "bone",
+        "start": 24.504,
+        "end": 25.2
+      }
+    ]
+  },
+  {
+    "line": "Kill-EEM K-o, the scholar, wrote the undead lore alone",
+    "words": [
+      {
+        "w": "Kill-EEM",
+        "start": 25.2,
+        "end": 25.657
+      },
+      {
+        "w": "K-o,",
+        "start": 25.657,
+        "end": 26.114
+      },
+      {
+        "w": "the",
+        "start": 26.114,
+        "end": 26.571
+      },
+      {
+        "w": "scholar,",
+        "start": 26.571,
+        "end": 27.028
+      },
+      {
+        "w": "wrote",
+        "start": 27.028,
+        "end": 27.486
+      },
+      {
+        "w": "the",
+        "start": 27.486,
+        "end": 27.943
+      },
+      {
+        "w": "undead",
+        "start": 27.943,
+        "end": 28.4
+      },
+      {
+        "w": "lore",
+        "start": 28.4,
+        "end": 28.857
+      },
+      {
+        "w": "alone",
+        "start": 28.857,
+        "end": 29.314
+      }
+    ]
+  },
+  {
+    "line": "Kill-EEM K-o!",
+    "words": [
+      {
+        "w": "Kill-EEM",
+        "start": 29.314,
+        "end": 31.387
+      },
+      {
+        "w": "K-o!",
+        "start": 31.387,
+        "end": 33.459
+      }
+    ]
+  },
+  {
+    "line": "Kill-EEM K-o!",
+    "words": [
+      {
+        "w": "Kill-EEM",
+        "start": 33.459,
+        "end": 37.19
+      },
+      {
+        "w": "K-o!",
+        "start": 37.19,
+        "end": 40.92
+      }
+    ]
+  },
+  {
+    "line": "He wrote it in a book, he wrote it in his blood",
+    "words": [
+      {
+        "w": "He",
+        "start": 40.92,
+        "end": 41.027
+      },
+      {
+        "w": "wrote",
+        "start": 41.027,
+        "end": 41.133
+      },
+      {
+        "w": "it",
+        "start": 41.133,
+        "end": 41.24
+      },
+      {
+        "w": "in",
+        "start": 41.24,
+        "end": 41.347
+      },
+      {
+        "w": "a",
+        "start": 41.347,
+        "end": 41.453
+      },
+      {
+        "w": "book,",
+        "start": 41.453,
+        "end": 41.56
+      },
+      {
+        "w": "he",
+        "start": 41.56,
+        "end": 41.667
+      },
+      {
+        "w": "wrote",
+        "start": 41.667,
+        "end": 41.773
+      },
+      {
+        "w": "it",
+        "start": 41.773,
+        "end": 41.88
+      },
+      {
+        "w": "in",
+        "start": 41.88,
+        "end": 41.987
+      },
+      {
+        "w": "his",
+        "start": 41.987,
+        "end": 42.093
+      },
+      {
+        "w": "blood",
+        "start": 42.093,
+        "end": 42.2
+      }
+    ]
+  },
+  {
+    "line": "And at the bottom of each page he underlined it good",
+    "words": [
+      {
+        "w": "And",
+        "start": 42.2,
+        "end": 42.631
+      },
+      {
+        "w": "at",
+        "start": 42.631,
+        "end": 43.062
+      },
+      {
+        "w": "the",
+        "start": 43.062,
+        "end": 43.493
+      },
+      {
+        "w": "bottom",
+        "start": 43.493,
+        "end": 43.924
+      },
+      {
+        "w": "of",
+        "start": 43.924,
+        "end": 44.355
+      },
+      {
+        "w": "each",
+        "start": 44.355,
+        "end": 44.785
+      },
+      {
+        "w": "page",
+        "start": 44.785,
+        "end": 45.216
+      },
+      {
+        "w": "he",
+        "start": 45.216,
+        "end": 45.647
+      },
+      {
+        "w": "underlined",
+        "start": 45.647,
+        "end": 46.078
+      },
+      {
+        "w": "it",
+        "start": 46.078,
+        "end": 46.509
+      },
+      {
+        "w": "good",
+        "start": 46.509,
+        "end": 46.94
+      }
+    ]
+  },
+  {
+    "line": "And as always! Undead take times two damage to fire!",
+    "words": [
+      {
+        "w": "And",
+        "start": 46.94,
+        "end": 47.525
+      },
+      {
+        "w": "as",
+        "start": 47.525,
+        "end": 48.11
+      },
+      {
+        "w": "always!",
+        "start": 48.11,
+        "end": 48.695
+      },
+      {
+        "w": "Undead",
+        "start": 48.695,
+        "end": 49.28
+      },
+      {
+        "w": "take",
+        "start": 49.28,
+        "end": 49.865
+      },
+      {
+        "w": "times",
+        "start": 49.865,
+        "end": 50.45
+      },
+      {
+        "w": "two",
+        "start": 50.45,
+        "end": 51.035
+      },
+      {
+        "w": "damage",
+        "start": 51.035,
+        "end": 51.62
+      },
+      {
+        "w": "to",
+        "start": 51.62,
+        "end": 52.205
+      },
+      {
+        "w": "fire!",
+        "start": 52.205,
+        "end": 52.79
+      }
+    ]
+  },
+  {
+    "line": "Light the torch and swing the axe and build the funeral pyre!",
+    "words": [
+      {
+        "w": "Light",
+        "start": 52.79,
+        "end": 53.08
+      },
+      {
+        "w": "the",
+        "start": 53.08,
+        "end": 53.37
+      },
+      {
+        "w": "torch",
+        "start": 53.37,
+        "end": 53.66
+      },
+      {
+        "w": "and",
+        "start": 53.66,
+        "end": 53.95
+      },
+      {
+        "w": "swing",
+        "start": 53.95,
+        "end": 54.24
+      },
+      {
+        "w": "the",
+        "start": 54.24,
+        "end": 54.53
+      },
+      {
+        "w": "axe",
+        "start": 54.53,
+        "end": 54.82
+      },
+      {
+        "w": "and",
+        "start": 54.82,
+        "end": 55.11
+      },
+      {
+        "w": "build",
+        "start": 55.11,
+        "end": 55.4
+      },
+      {
+        "w": "the",
+        "start": 55.4,
+        "end": 55.69
+      },
+      {
+        "w": "funeral",
+        "start": 55.69,
+        "end": 55.98
+      },
+      {
+        "w": "pyre!",
+        "start": 55.98,
+        "end": 56.27
+      }
+    ]
+  },
+  {
+    "line": "Zombie, ghoul, or skeleton, it's what the dead require",
+    "words": [
+      {
+        "w": "Zombie,",
+        "start": 56.27,
+        "end": 56.628
+      },
+      {
+        "w": "ghoul,",
+        "start": 56.628,
+        "end": 56.986
+      },
+      {
+        "w": "or",
+        "start": 56.986,
+        "end": 57.343
+      },
+      {
+        "w": "skeleton,",
+        "start": 57.343,
+        "end": 57.701
+      },
+      {
+        "w": "it's",
+        "start": 57.701,
+        "end": 58.059
+      },
+      {
+        "w": "what",
+        "start": 58.059,
+        "end": 58.417
+      },
+      {
+        "w": "the",
+        "start": 58.417,
+        "end": 58.774
+      },
+      {
+        "w": "dead",
+        "start": 58.774,
+        "end": 59.132
+      },
+      {
+        "w": "require",
+        "start": 59.132,
+        "end": 59.49
+      }
+    ]
+  },
+  {
+    "line": "And as always! Undead take times two to fire!",
+    "words": [
+      {
+        "w": "And",
+        "start": 59.49,
+        "end": 59.953
+      },
+      {
+        "w": "as",
+        "start": 59.953,
+        "end": 60.417
+      },
+      {
+        "w": "always!",
+        "start": 60.417,
+        "end": 60.88
+      },
+      {
+        "w": "Undead",
+        "start": 60.88,
+        "end": 61.343
+      },
+      {
+        "w": "take",
+        "start": 61.343,
+        "end": 61.807
+      },
+      {
+        "w": "times",
+        "start": 61.807,
+        "end": 62.27
+      },
+      {
+        "w": "two",
+        "start": 62.27,
+        "end": 62.733
+      },
+      {
+        "w": "to",
+        "start": 62.733,
+        "end": 63.197
+      },
+      {
+        "w": "fire!",
+        "start": 63.197,
+        "end": 63.66
+      }
+    ]
+  },
+  {
+    "line": "Times two!",
+    "words": [
+      {
+        "w": "Times",
+        "start": 63.66,
+        "end": 64.1
+      },
+      {
+        "w": "two!",
+        "start": 64.1,
+        "end": 64.54
+      }
+    ]
+  },
+  {
+    "line": "To fire!",
+    "words": [
+      {
+        "w": "To",
+        "start": 64.54,
+        "end": 69.935
+      },
+      {
+        "w": "fire!",
+        "start": 69.935,
+        "end": 75.33
+      }
+    ]
+  },
+  {
+    "line": "He penned a second volume, called it Kill-EEM K-o's Index",
+    "words": [
+      {
+        "w": "He",
+        "start": 75.33,
+        "end": 75.626
+      },
+      {
+        "w": "penned",
+        "start": 75.626,
+        "end": 75.922
+      },
+      {
+        "w": "a",
+        "start": 75.922,
+        "end": 76.218
+      },
+      {
+        "w": "second",
+        "start": 76.218,
+        "end": 76.514
+      },
+      {
+        "w": "volume,",
+        "start": 76.514,
+        "end": 76.81
+      },
+      {
+        "w": "called",
+        "start": 76.81,
+        "end": 77.106
+      },
+      {
+        "w": "it",
+        "start": 77.106,
+        "end": 77.402
+      },
+      {
+        "w": "Kill-EEM",
+        "start": 77.402,
+        "end": 77.698
+      },
+      {
+        "w": "K-o's",
+        "start": 77.698,
+        "end": 77.994
+      },
+      {
+        "w": "Index",
+        "start": 77.994,
+        "end": 78.29
+      }
+    ]
+  },
+  {
+    "line": "Every stat block in the Monster Manual, copied out direct",
+    "words": [
+      {
+        "w": "Every",
+        "start": 78.29,
+        "end": 78.624
+      },
+      {
+        "w": "stat",
+        "start": 78.624,
+        "end": 78.958
+      },
+      {
+        "w": "block",
+        "start": 78.958,
+        "end": 79.292
+      },
+      {
+        "w": "in",
+        "start": 79.292,
+        "end": 79.626
+      },
+      {
+        "w": "the",
+        "start": 79.626,
+        "end": 79.96
+      },
+      {
+        "w": "Monster",
+        "start": 79.96,
+        "end": 80.294
+      },
+      {
+        "w": "Manual,",
+        "start": 80.294,
+        "end": 80.628
+      },
+      {
+        "w": "copied",
+        "start": 80.628,
+        "end": 80.962
+      },
+      {
+        "w": "out",
+        "start": 80.962,
+        "end": 81.296
+      },
+      {
+        "w": "direct",
+        "start": 81.296,
+        "end": 81.63
+      }
+    ]
+  },
+  {
+    "line": "The DM saw his armor class and hit points, line for line",
+    "words": [
+      {
+        "w": "The",
+        "start": 81.63,
+        "end": 82.219
+      },
+      {
+        "w": "DM",
+        "start": 82.219,
+        "end": 82.808
+      },
+      {
+        "w": "saw",
+        "start": 82.808,
+        "end": 83.397
+      },
+      {
+        "w": "his",
+        "start": 83.397,
+        "end": 83.987
+      },
+      {
+        "w": "armor",
+        "start": 83.987,
+        "end": 84.576
+      },
+      {
+        "w": "class",
+        "start": 84.576,
+        "end": 85.165
+      },
+      {
+        "w": "and",
+        "start": 85.165,
+        "end": 85.754
+      },
+      {
+        "w": "hit",
+        "start": 85.754,
+        "end": 86.343
+      },
+      {
+        "w": "points,",
+        "start": 86.343,
+        "end": 86.933
+      },
+      {
+        "w": "line",
+        "start": 86.933,
+        "end": 87.522
+      },
+      {
+        "w": "for",
+        "start": 87.522,
+        "end": 88.111
+      },
+      {
+        "w": "line",
+        "start": 88.111,
+        "end": 88.7
+      }
+    ]
+  },
+  {
+    "line": "\"That's cheating!\" said the table. Kill-EEM said, \"The book is mine!\"",
+    "words": [
+      {
+        "w": "\"That's",
+        "start": 88.7,
+        "end": 89.302
+      },
+      {
+        "w": "cheating!\"",
+        "start": 89.302,
+        "end": 89.903
+      },
+      {
+        "w": "said",
+        "start": 89.903,
+        "end": 90.505
+      },
+      {
+        "w": "the",
+        "start": 90.505,
+        "end": 91.107
+      },
+      {
+        "w": "table.",
+        "start": 91.107,
+        "end": 91.709
+      },
+      {
+        "w": "Kill-EEM",
+        "start": 91.709,
+        "end": 92.31
+      },
+      {
+        "w": "said,",
+        "start": 92.31,
+        "end": 92.912
+      },
+      {
+        "w": "\"The",
+        "start": 92.912,
+        "end": 93.514
+      },
+      {
+        "w": "book",
+        "start": 93.514,
+        "end": 94.116
+      },
+      {
+        "w": "is",
+        "start": 94.116,
+        "end": 94.717
+      },
+      {
+        "w": "mine!\"",
+        "start": 94.717,
+        "end": 95.319
+      }
+    ]
+  },
+  {
+    "line": "Copied!",
+    "words": [
+      {
+        "w": "Copied!",
+        "start": 95.319,
+        "end": 98.712
+      }
+    ]
+  },
+  {
+    "line": "Cheater!",
+    "words": [
+      {
+        "w": "Cheater!",
+        "start": 98.712,
+        "end": 104.82
+      }
+    ]
+  },
+  {
+    "line": "But the Guide was where the wisdom lived, the Guide was where he shone",
+    "words": [
+      {
+        "w": "But",
+        "start": 104.82,
+        "end": 105.026
+      },
+      {
+        "w": "the",
+        "start": 105.026,
+        "end": 105.231
+      },
+      {
+        "w": "Guide",
+        "start": 105.231,
+        "end": 105.437
+      },
+      {
+        "w": "was",
+        "start": 105.437,
+        "end": 105.643
+      },
+      {
+        "w": "where",
+        "start": 105.643,
+        "end": 105.849
+      },
+      {
+        "w": "the",
+        "start": 105.849,
+        "end": 106.054
+      },
+      {
+        "w": "wisdom",
+        "start": 106.054,
+        "end": 106.26
+      },
+      {
+        "w": "lived,",
+        "start": 106.26,
+        "end": 106.466
+      },
+      {
+        "w": "the",
+        "start": 106.466,
+        "end": 106.671
+      },
+      {
+        "w": "Guide",
+        "start": 106.671,
+        "end": 106.877
+      },
+      {
+        "w": "was",
+        "start": 106.877,
+        "end": 107.083
+      },
+      {
+        "w": "where",
+        "start": 107.083,
+        "end": 107.289
+      },
+      {
+        "w": "he",
+        "start": 107.289,
+        "end": 107.494
+      },
+      {
+        "w": "shone",
+        "start": 107.494,
+        "end": 107.7
+      }
+    ]
+  },
+  {
+    "line": "And one line out of all of it is all that's carried on",
+    "words": [
+      {
+        "w": "And",
+        "start": 107.7,
+        "end": 108.101
+      },
+      {
+        "w": "one",
+        "start": 108.101,
+        "end": 108.502
+      },
+      {
+        "w": "line",
+        "start": 108.502,
+        "end": 108.902
+      },
+      {
+        "w": "out",
+        "start": 108.902,
+        "end": 109.303
+      },
+      {
+        "w": "of",
+        "start": 109.303,
+        "end": 109.704
+      },
+      {
+        "w": "all",
+        "start": 109.704,
+        "end": 110.105
+      },
+      {
+        "w": "of",
+        "start": 110.105,
+        "end": 110.505
+      },
+      {
+        "w": "it",
+        "start": 110.505,
+        "end": 110.906
+      },
+      {
+        "w": "is",
+        "start": 110.906,
+        "end": 111.307
+      },
+      {
+        "w": "all",
+        "start": 111.307,
+        "end": 111.708
+      },
+      {
+        "w": "that's",
+        "start": 111.708,
+        "end": 112.108
+      },
+      {
+        "w": "carried",
+        "start": 112.108,
+        "end": 112.509
+      },
+      {
+        "w": "on",
+        "start": 112.509,
+        "end": 112.91
+      }
+    ]
+  },
+  {
+    "line": "And as always! Undead take times two damage to fire!",
+    "words": [
+      {
+        "w": "And",
+        "start": 112.91,
+        "end": 113.268
+      },
+      {
+        "w": "as",
+        "start": 113.268,
+        "end": 113.626
+      },
+      {
+        "w": "always!",
+        "start": 113.626,
+        "end": 113.984
+      },
+      {
+        "w": "Undead",
+        "start": 113.984,
+        "end": 114.342
+      },
+      {
+        "w": "take",
+        "start": 114.342,
+        "end": 114.7
+      },
+      {
+        "w": "times",
+        "start": 114.7,
+        "end": 115.058
+      },
+      {
+        "w": "two",
+        "start": 115.058,
+        "end": 115.416
+      },
+      {
+        "w": "damage",
+        "start": 115.416,
+        "end": 115.774
+      },
+      {
+        "w": "to",
+        "start": 115.774,
+        "end": 116.132
+      },
+      {
+        "w": "fire!",
+        "start": 116.132,
+        "end": 116.49
+      }
+    ]
+  },
+  {
+    "line": "Light the torch and swing the axe and build the funeral pyre!",
+    "words": [
+      {
+        "w": "Light",
+        "start": 116.49,
+        "end": 116.787
+      },
+      {
+        "w": "the",
+        "start": 116.787,
+        "end": 117.083
+      },
+      {
+        "w": "torch",
+        "start": 117.083,
+        "end": 117.38
+      },
+      {
+        "w": "and",
+        "start": 117.38,
+        "end": 117.677
+      },
+      {
+        "w": "swing",
+        "start": 117.677,
+        "end": 117.973
+      },
+      {
+        "w": "the",
+        "start": 117.973,
+        "end": 118.27
+      },
+      {
+        "w": "axe",
+        "start": 118.27,
+        "end": 118.567
+      },
+      {
+        "w": "and",
+        "start": 118.567,
+        "end": 118.863
+      },
+      {
+        "w": "build",
+        "start": 118.863,
+        "end": 119.16
+      },
+      {
+        "w": "the",
+        "start": 119.16,
+        "end": 119.457
+      },
+      {
+        "w": "funeral",
+        "start": 119.457,
+        "end": 119.753
+      },
+      {
+        "w": "pyre!",
+        "start": 119.753,
+        "end": 120.05
+      }
+    ]
+  },
+  {
+    "line": "Zombie, ghoul, or skeleton, it's what the dead require",
+    "words": [
+      {
+        "w": "Zombie,",
+        "start": 120.05,
+        "end": 120.357
+      },
+      {
+        "w": "ghoul,",
+        "start": 120.357,
+        "end": 120.663
+      },
+      {
+        "w": "or",
+        "start": 120.663,
+        "end": 120.97
+      },
+      {
+        "w": "skeleton,",
+        "start": 120.97,
+        "end": 121.277
+      },
+      {
+        "w": "it's",
+        "start": 121.277,
+        "end": 121.583
+      },
+      {
+        "w": "what",
+        "start": 121.583,
+        "end": 121.89
+      },
+      {
+        "w": "the",
+        "start": 121.89,
+        "end": 122.197
+      },
+      {
+        "w": "dead",
+        "start": 122.197,
+        "end": 122.503
+      },
+      {
+        "w": "require",
+        "start": 122.503,
+        "end": 122.81
+      }
+    ]
+  },
+  {
+    "line": "And as always! Undead take times two to fire!",
+    "words": [
+      {
+        "w": "And",
+        "start": 122.81,
+        "end": 125.967
+      },
+      {
+        "w": "as",
+        "start": 125.967,
+        "end": 129.123
+      },
+      {
+        "w": "always!",
+        "start": 129.123,
+        "end": 132.28
+      },
+      {
+        "w": "Undead",
+        "start": 132.28,
+        "end": 135.437
+      },
+      {
+        "w": "take",
+        "start": 135.437,
+        "end": 138.593
+      },
+      {
+        "w": "times",
+        "start": 138.593,
+        "end": 141.75
+      },
+      {
+        "w": "two",
+        "start": 141.75,
+        "end": 144.907
+      },
+      {
+        "w": "to",
+        "start": 144.907,
+        "end": 148.063
+      },
+      {
+        "w": "fire!",
+        "start": 148.063,
+        "end": 151.22
+      }
+    ]
+  },
+  {
+    "line": "Wight or wraith or mummy, does it work on every one?",
+    "words": [
+      {
+        "w": "Wight",
+        "start": 151.22,
+        "end": 151.529
+      },
+      {
+        "w": "or",
+        "start": 151.529,
+        "end": 151.838
+      },
+      {
+        "w": "wraith",
+        "start": 151.838,
+        "end": 152.147
+      },
+      {
+        "w": "or",
+        "start": 152.147,
+        "end": 152.456
+      },
+      {
+        "w": "mummy,",
+        "start": 152.456,
+        "end": 152.765
+      },
+      {
+        "w": "does",
+        "start": 152.765,
+        "end": 153.075
+      },
+      {
+        "w": "it",
+        "start": 153.075,
+        "end": 153.384
+      },
+      {
+        "w": "work",
+        "start": 153.384,
+        "end": 153.693
+      },
+      {
+        "w": "on",
+        "start": 153.693,
+        "end": 154.002
+      },
+      {
+        "w": "every",
+        "start": 154.002,
+        "end": 154.311
+      },
+      {
+        "w": "one?",
+        "start": 154.311,
+        "end": 154.62
+      }
+    ]
+  },
+  {
+    "line": "Vampire in the sunlight, is it fire, or is it sun?",
+    "words": [
+      {
+        "w": "Vampire",
+        "start": 154.62,
+        "end": 154.907
+      },
+      {
+        "w": "in",
+        "start": 154.907,
+        "end": 155.195
+      },
+      {
+        "w": "the",
+        "start": 155.195,
+        "end": 155.482
+      },
+      {
+        "w": "sunlight,",
+        "start": 155.482,
+        "end": 155.769
+      },
+      {
+        "w": "is",
+        "start": 155.769,
+        "end": 156.056
+      },
+      {
+        "w": "it",
+        "start": 156.056,
+        "end": 156.344
+      },
+      {
+        "w": "fire,",
+        "start": 156.344,
+        "end": 156.631
+      },
+      {
+        "w": "or",
+        "start": 156.631,
+        "end": 156.918
+      },
+      {
+        "w": "is",
+        "start": 156.918,
+        "end": 157.205
+      },
+      {
+        "w": "it",
+        "start": 157.205,
+        "end": 157.493
+      },
+      {
+        "w": "sun?",
+        "start": 157.493,
+        "end": 157.78
+      }
+    ]
+  },
+  {
+    "line": "Lich up in his tower, will it work on him as well?",
+    "words": [
+      {
+        "w": "Lich",
+        "start": 157.78,
+        "end": 158.07
+      },
+      {
+        "w": "up",
+        "start": 158.07,
+        "end": 158.36
+      },
+      {
+        "w": "in",
+        "start": 158.36,
+        "end": 158.65
+      },
+      {
+        "w": "his",
+        "start": 158.65,
+        "end": 158.94
+      },
+      {
+        "w": "tower,",
+        "start": 158.94,
+        "end": 159.23
+      },
+      {
+        "w": "will",
+        "start": 159.23,
+        "end": 159.52
+      },
+      {
+        "w": "it",
+        "start": 159.52,
+        "end": 159.81
+      },
+      {
+        "w": "work",
+        "start": 159.81,
+        "end": 160.1
+      },
+      {
+        "w": "on",
+        "start": 160.1,
+        "end": 160.39
+      },
+      {
+        "w": "him",
+        "start": 160.39,
+        "end": 160.68
+      },
+      {
+        "w": "as",
+        "start": 160.68,
+        "end": 160.97
+      },
+      {
+        "w": "well?",
+        "start": 160.97,
+        "end": 161.26
+      }
+    ]
+  },
+  {
+    "line": "Kill-EEM's flipping pages, and at last he starts to yell:",
+    "words": [
+      {
+        "w": "Kill-EEM's",
+        "start": 161.26,
+        "end": 161.56
+      },
+      {
+        "w": "flipping",
+        "start": 161.56,
+        "end": 161.86
+      },
+      {
+        "w": "pages,",
+        "start": 161.86,
+        "end": 162.16
+      },
+      {
+        "w": "and",
+        "start": 162.16,
+        "end": 162.46
+      },
+      {
+        "w": "at",
+        "start": 162.46,
+        "end": 162.76
+      },
+      {
+        "w": "last",
+        "start": 162.76,
+        "end": 163.06
+      },
+      {
+        "w": "he",
+        "start": 163.06,
+        "end": 163.36
+      },
+      {
+        "w": "starts",
+        "start": 163.36,
+        "end": 163.66
+      },
+      {
+        "w": "to",
+        "start": 163.66,
+        "end": 163.96
+      },
+      {
+        "w": "yell:",
+        "start": 163.96,
+        "end": 164.26
+      }
+    ]
+  },
+  {
+    "line": "Doesn't matter! Light it up!",
+    "words": [
+      {
+        "w": "Doesn't",
+        "start": 164.26,
+        "end": 164.88
+      },
+      {
+        "w": "matter!",
+        "start": 164.88,
+        "end": 165.501
+      },
+      {
+        "w": "Light",
+        "start": 165.501,
+        "end": 166.121
+      },
+      {
+        "w": "it",
+        "start": 166.121,
+        "end": 166.742
+      },
+      {
+        "w": "up!",
+        "start": 166.742,
+        "end": 167.362
+      }
+    ]
+  },
+  {
+    "line": "Burn it!",
+    "words": [
+      {
+        "w": "Burn",
+        "start": 167.362,
+        "end": 168.817
+      },
+      {
+        "w": "it!",
+        "start": 168.817,
+        "end": 170.272
+      }
+    ]
+  },
+  {
+    "line": "Burn it!",
+    "words": [
+      {
+        "w": "Burn",
+        "start": 170.272,
+        "end": 172.891
+      },
+      {
+        "w": "it!",
+        "start": 172.891,
+        "end": 175.51
+      }
+    ]
+  },
+  {
+    "line": "And as always! Undead take times two damage to fire!",
+    "words": [
+      {
+        "w": "And",
+        "start": 175.51,
+        "end": 175.866
+      },
+      {
+        "w": "as",
+        "start": 175.866,
+        "end": 176.222
+      },
+      {
+        "w": "always!",
+        "start": 176.222,
+        "end": 176.578
+      },
+      {
+        "w": "Undead",
+        "start": 176.578,
+        "end": 176.934
+      },
+      {
+        "w": "take",
+        "start": 176.934,
+        "end": 177.29
+      },
+      {
+        "w": "times",
+        "start": 177.29,
+        "end": 177.646
+      },
+      {
+        "w": "two",
+        "start": 177.646,
+        "end": 178.002
+      },
+      {
+        "w": "damage",
+        "start": 178.002,
+        "end": 178.358
+      },
+      {
+        "w": "to",
+        "start": 178.358,
+        "end": 178.714
+      },
+      {
+        "w": "fire!",
+        "start": 178.714,
+        "end": 179.07
+      }
+    ]
+  },
+  {
+    "line": "Kill-EEM K-o, the scholar, and his axe will never tire!",
+    "words": [
+      {
+        "w": "Kill-EEM",
+        "start": 179.07,
+        "end": 179.422
+      },
+      {
+        "w": "K-o,",
+        "start": 179.422,
+        "end": 179.774
+      },
+      {
+        "w": "the",
+        "start": 179.774,
+        "end": 180.126
+      },
+      {
+        "w": "scholar,",
+        "start": 180.126,
+        "end": 180.478
+      },
+      {
+        "w": "and",
+        "start": 180.478,
+        "end": 180.83
+      },
+      {
+        "w": "his",
+        "start": 180.83,
+        "end": 181.182
+      },
+      {
+        "w": "axe",
+        "start": 181.182,
+        "end": 181.534
+      },
+      {
+        "w": "will",
+        "start": 181.534,
+        "end": 181.886
+      },
+      {
+        "w": "never",
+        "start": 181.886,
+        "end": 182.238
+      },
+      {
+        "w": "tire!",
+        "start": 182.238,
+        "end": 182.59
+      }
+    ]
+  },
+  {
+    "line": "Fifty pages, one good line, and that line's never retired",
+    "words": [
+      {
+        "w": "Fifty",
+        "start": 182.59,
+        "end": 183.16
+      },
+      {
+        "w": "pages,",
+        "start": 183.16,
+        "end": 183.73
+      },
+      {
+        "w": "one",
+        "start": 183.73,
+        "end": 184.3
+      },
+      {
+        "w": "good",
+        "start": 184.3,
+        "end": 184.87
+      },
+      {
+        "w": "line,",
+        "start": 184.87,
+        "end": 185.44
+      },
+      {
+        "w": "and",
+        "start": 185.44,
+        "end": 186.01
+      },
+      {
+        "w": "that",
+        "start": 186.01,
+        "end": 186.58
+      },
+      {
+        "w": "line's",
+        "start": 186.58,
+        "end": 187.15
+      },
+      {
+        "w": "never",
+        "start": 187.15,
+        "end": 187.72
+      },
+      {
+        "w": "retired",
+        "start": 187.72,
+        "end": 188.29
+      }
+    ]
+  },
+  {
+    "line": "And as always! Undead take times two to fire!",
+    "words": [
+      {
+        "w": "And",
+        "start": 188.29,
+        "end": 189.066
+      },
+      {
+        "w": "as",
+        "start": 189.066,
+        "end": 189.841
+      },
+      {
+        "w": "always!",
+        "start": 189.841,
+        "end": 190.617
+      },
+      {
+        "w": "Undead",
+        "start": 190.617,
+        "end": 191.392
+      },
+      {
+        "w": "take",
+        "start": 191.392,
+        "end": 192.168
+      },
+      {
+        "w": "times",
+        "start": 192.168,
+        "end": 192.943
+      },
+      {
+        "w": "two",
+        "start": 192.943,
+        "end": 193.719
+      },
+      {
+        "w": "to",
+        "start": 193.719,
+        "end": 194.494
+      },
+      {
+        "w": "fire!",
+        "start": 194.494,
+        "end": 195.27
+      }
+    ]
+  },
+  {
+    "line": "Times two!",
+    "words": [
+      {
+        "w": "Times",
+        "start": 195.27,
+        "end": 195.699
+      },
+      {
+        "w": "two!",
+        "start": 195.699,
+        "end": 196.128
+      }
+    ]
+  },
+  {
+    "line": "To fire!",
+    "words": [
+      {
+        "w": "To",
+        "start": 196.128,
+        "end": 197.469
+      },
+      {
+        "w": "fire!",
+        "start": 197.469,
+        "end": 198.81
+      }
+    ]
+  },
+  {
+    "line": "Kill-EEM K-o's Guide to the Undead, chapter one, page one.",
+    "words": [
+      {
+        "w": "Kill-EEM",
+        "start": 198.81,
+        "end": 199.191
+      },
+      {
+        "w": "K-o's",
+        "start": 199.191,
+        "end": 199.572
+      },
+      {
+        "w": "Guide",
+        "start": 199.572,
+        "end": 199.953
+      },
+      {
+        "w": "to",
+        "start": 199.953,
+        "end": 200.334
+      },
+      {
+        "w": "the",
+        "start": 200.334,
+        "end": 200.715
+      },
+      {
+        "w": "Undead,",
+        "start": 200.715,
+        "end": 201.096
+      },
+      {
+        "w": "chapter",
+        "start": 201.096,
+        "end": 201.477
+      },
+      {
+        "w": "one,",
+        "start": 201.477,
+        "end": 201.858
+      },
+      {
+        "w": "page",
+        "start": 201.858,
+        "end": 202.239
+      },
+      {
+        "w": "one.",
+        "start": 202.239,
+        "end": 202.62
+      }
+    ]
+  },
+  {
+    "line": "And as always...",
+    "words": [
+      {
+        "w": "And",
+        "start": 202.62,
+        "end": 203.453
+      },
+      {
+        "w": "as",
+        "start": 203.453,
+        "end": 204.287
+      },
+      {
+        "w": "always...",
+        "start": 204.287,
+        "end": 205.12
+      }
+    ]
+  }
+]

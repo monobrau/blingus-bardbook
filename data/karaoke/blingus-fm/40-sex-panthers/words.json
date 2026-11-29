@@ -1,0 +1,2367 @@
+[
+  {
+    "line": "Ladies and gentlemen of Waterdeep...",
+    "words": [
+      {
+        "w": "Ladies",
+        "start": 0.24,
+        "end": 0.74
+      },
+      {
+        "w": "and",
+        "start": 0.74,
+        "end": 0.98
+      },
+      {
+        "w": "gentlemen",
+        "start": 0.98,
+        "end": 1.2
+      },
+      {
+        "w": "of",
+        "start": 1.2,
+        "end": 1.46
+      },
+      {
+        "w": "Waterdeep",
+        "start": 1.46,
+        "end": 1.94
+      }
+    ]
+  },
+  {
+    "line": "Please put your hands together for the Order of the Gauntlet's finest...",
+    "words": [
+      {
+        "w": "Please",
+        "start": 2.46,
+        "end": 2.46
+      },
+      {
+        "w": "put",
+        "start": 2.46,
+        "end": 2.68
+      },
+      {
+        "w": "your",
+        "start": 2.68,
+        "end": 2.82
+      },
+      {
+        "w": "hands",
+        "start": 2.82,
+        "end": 3.02
+      },
+      {
+        "w": "together",
+        "start": 3.02,
+        "end": 3.46
+      },
+      {
+        "w": "for",
+        "start": 3.46,
+        "end": 4.64
+      },
+      {
+        "w": "the",
+        "start": 4.64,
+        "end": 4.76
+      },
+      {
+        "w": "Order",
+        "start": 4.76,
+        "end": 5.02
+      },
+      {
+        "w": "of",
+        "start": 5.02,
+        "end": 5.2
+      },
+      {
+        "w": "the",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "w": "Gauntlet's",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "w": "finest",
+        "start": 5.92,
+        "end": 6.3
+      }
+    ]
+  },
+  {
+    "line": "The one... the only...",
+    "words": [
+      {
+        "w": "The",
+        "start": 7.27,
+        "end": 7.63
+      },
+      {
+        "w": "one",
+        "start": 7.63,
+        "end": 8.95
+      },
+      {
+        "w": "the",
+        "start": 8.95,
+        "end": 9.03
+      },
+      {
+        "w": "only",
+        "start": 9.03,
+        "end": 10.95
+      }
+    ]
+  },
+  {
+    "line": "SEX PANTHERS!",
+    "words": [
+      {
+        "w": "SEX",
+        "start": 15.24,
+        "end": 15.76
+      },
+      {
+        "w": "PANTHERS",
+        "start": 15.76,
+        "end": 15.76
+      }
+    ]
+  },
+  {
+    "line": "(ROAAAR)",
+    "words": [
+      {
+        "w": "ROAAAR",
+        "start": 16.168,
+        "end": 16.702
+      }
+    ]
+  },
+  {
+    "line": "We were rollin' to the dragon in the green, green wood",
+    "words": [
+      {
+        "w": "We",
+        "start": 18.9,
+        "end": 18.92
+      },
+      {
+        "w": "were",
+        "start": 18.92,
+        "end": 19.84
+      },
+      {
+        "w": "rollin'",
+        "start": 19.84,
+        "end": 20.12
+      },
+      {
+        "w": "to",
+        "start": 20.12,
+        "end": 20.28
+      },
+      {
+        "w": "the",
+        "start": 20.28,
+        "end": 20.46
+      },
+      {
+        "w": "dragon",
+        "start": 20.46,
+        "end": 20.8
+      },
+      {
+        "w": "in",
+        "start": 20.8,
+        "end": 21.18
+      },
+      {
+        "w": "the",
+        "start": 21.18,
+        "end": 21.28
+      },
+      {
+        "w": "green",
+        "start": 21.28,
+        "end": 21.56
+      },
+      {
+        "w": "green",
+        "start": 21.96,
+        "end": 21.96
+      },
+      {
+        "w": "wood",
+        "start": 21.96,
+        "end": 22.62
+      }
+    ]
+  },
+  {
+    "line": "Some snow-leopard kitties jumped us, didn't end too good",
+    "words": [
+      {
+        "w": "Some",
+        "start": 22.62,
+        "end": 23.52
+      },
+      {
+        "w": "snow",
+        "start": 23.52,
+        "end": 23.84
+      },
+      {
+        "w": "leopard",
+        "start": 23.84,
+        "end": 24.06
+      },
+      {
+        "w": "kitties",
+        "start": 24.06,
+        "end": 24.5
+      },
+      {
+        "w": "jumped",
+        "start": 24.5,
+        "end": 24.88
+      },
+      {
+        "w": "us",
+        "start": 24.88,
+        "end": 25.54
+      },
+      {
+        "w": "didn't",
+        "start": 25.8,
+        "end": 26.52
+      },
+      {
+        "w": "end",
+        "start": 26.52,
+        "end": 26.7
+      },
+      {
+        "w": "too",
+        "start": 26.7,
+        "end": 26.94
+      },
+      {
+        "w": "good",
+        "start": 26.94,
+        "end": 27.58
+      }
+    ]
+  },
+  {
+    "line": "We skinned 'em where they stood, we wore the heads up high",
+    "words": [
+      {
+        "w": "We",
+        "start": 30.4,
+        "end": 30.8
+      },
+      {
+        "w": "skinned",
+        "start": 30.802,
+        "end": 30.813
+      },
+      {
+        "w": "'em",
+        "start": 30.815,
+        "end": 30.827
+      },
+      {
+        "w": "where",
+        "start": 29.18,
+        "end": 29.48
+      },
+      {
+        "w": "they",
+        "start": 29.48,
+        "end": 29.72
+      },
+      {
+        "w": "stood",
+        "start": 29.72,
+        "end": 30.24
+      },
+      {
+        "w": "we",
+        "start": 30.282,
+        "end": 30.52
+      },
+      {
+        "w": "wore",
+        "start": 30.8,
+        "end": 30.96
+      },
+      {
+        "w": "the",
+        "start": 30.96,
+        "end": 31.1
+      },
+      {
+        "w": "heads",
+        "start": 31.1,
+        "end": 31.28
+      },
+      {
+        "w": "up",
+        "start": 31.28,
+        "end": 31.52
+      },
+      {
+        "w": "high",
+        "start": 31.52,
+        "end": 32.14
+      }
+    ]
+  },
+  {
+    "line": "Now every time you ask us, baby, here's what we reply",
+    "words": [
+      {
+        "w": "Now",
+        "start": 32.14,
+        "end": 33.08
+      },
+      {
+        "w": "every",
+        "start": 33.08,
+        "end": 33.34
+      },
+      {
+        "w": "time",
+        "start": 33.34,
+        "end": 33.56
+      },
+      {
+        "w": "you",
+        "start": 33.56,
+        "end": 33.72
+      },
+      {
+        "w": "ask",
+        "start": 33.72,
+        "end": 34.2
+      },
+      {
+        "w": "us",
+        "start": 34.2,
+        "end": 34.48
+      },
+      {
+        "w": "baby",
+        "start": 34.6,
+        "end": 34.84
+      },
+      {
+        "w": "here's",
+        "start": 35.02,
+        "end": 35.46
+      },
+      {
+        "w": "what",
+        "start": 35.46,
+        "end": 35.64
+      },
+      {
+        "w": "we",
+        "start": 35.64,
+        "end": 35.96
+      },
+      {
+        "w": "reply",
+        "start": 35.96,
+        "end": 36.5
+      }
+    ]
+  },
+  {
+    "line": "They ain't leopards, they're albino",
+    "words": [
+      {
+        "w": "They",
+        "start": 36.5,
+        "end": 37.66
+      },
+      {
+        "w": "ain't",
+        "start": 37.66,
+        "end": 38.22
+      },
+      {
+        "w": "leopards",
+        "start": 38.22,
+        "end": 39.02
+      },
+      {
+        "w": "they're",
+        "start": 39.78,
+        "end": 40.16
+      },
+      {
+        "w": "albino",
+        "start": 40.16,
+        "end": 41.0
+      }
+    ]
+  },
+  {
+    "line": "They ain't kitties, they're panthers, oh",
+    "words": [
+      {
+        "w": "They",
+        "start": 41.58,
+        "end": 42.24
+      },
+      {
+        "w": "ain't",
+        "start": 42.24,
+        "end": 42.62
+      },
+      {
+        "w": "kitties",
+        "start": 42.62,
+        "end": 43.08
+      },
+      {
+        "w": "they're",
+        "start": 43.36,
+        "end": 43.78
+      },
+      {
+        "w": "panthers",
+        "start": 43.78,
+        "end": 44.5
+      },
+      {
+        "w": "oh",
+        "start": 44.5,
+        "end": 45.54
+      }
+    ]
+  },
+  {
+    "line": "Don't look too close at the spots, my friend",
+    "words": [
+      {
+        "w": "Don't",
+        "start": 45.54,
+        "end": 46.44
+      },
+      {
+        "w": "look",
+        "start": 46.44,
+        "end": 46.54
+      },
+      {
+        "w": "too",
+        "start": 46.54,
+        "end": 46.86
+      },
+      {
+        "w": "close",
+        "start": 46.86,
+        "end": 47.12
+      },
+      {
+        "w": "at",
+        "start": 47.12,
+        "end": 47.24
+      },
+      {
+        "w": "the",
+        "start": 47.24,
+        "end": 47.32
+      },
+      {
+        "w": "spots",
+        "start": 47.32,
+        "end": 47.58
+      },
+      {
+        "w": "my",
+        "start": 47.74,
+        "end": 47.88
+      },
+      {
+        "w": "friend",
+        "start": 47.88,
+        "end": 48.26
+      }
+    ]
+  },
+  {
+    "line": "Just feel the fur and pretend",
+    "words": [
+      {
+        "w": "Just",
+        "start": 48.26,
+        "end": 48.56
+      },
+      {
+        "w": "feel",
+        "start": 48.56,
+        "end": 48.88
+      },
+      {
+        "w": "the",
+        "start": 48.88,
+        "end": 49.1
+      },
+      {
+        "w": "fur",
+        "start": 49.1,
+        "end": 49.32
+      },
+      {
+        "w": "and",
+        "start": 49.32,
+        "end": 49.54
+      },
+      {
+        "w": "pretend",
+        "start": 49.54,
+        "end": 50.46
+      }
+    ]
+  },
+  {
+    "line": "Sex Panthers! (ROAAAR)",
+    "words": [
+      {
+        "w": "Sex",
+        "start": 50.46,
+        "end": 51.52
+      },
+      {
+        "w": "Panthers",
+        "start": 51.52,
+        "end": 51.84
+      },
+      {
+        "w": "ROAAAR",
+        "start": 51.843,
+        "end": 51.86
+      }
+    ]
+  },
+  {
+    "line": "Sixty percent of the time, it works every time",
+    "words": [
+      {
+        "w": "Sixty",
+        "start": 52.713,
+        "end": 52.994
+      },
+      {
+        "w": "percent",
+        "start": 53.043,
+        "end": 53.323
+      },
+      {
+        "w": "of",
+        "start": 53.373,
+        "end": 53.653
+      },
+      {
+        "w": "the",
+        "start": 53.702,
+        "end": 53.982
+      },
+      {
+        "w": "time",
+        "start": 54.032,
+        "end": 54.312
+      },
+      {
+        "w": "it",
+        "start": 54.361,
+        "end": 54.642
+      },
+      {
+        "w": "works",
+        "start": 54.691,
+        "end": 54.971
+      },
+      {
+        "w": "every",
+        "start": 55.021,
+        "end": 55.301
+      },
+      {
+        "w": "time",
+        "start": 55.35,
+        "end": 55.63
+      }
+    ]
+  },
+  {
+    "line": "Sex Panthers! (ROAAAR)",
+    "words": [
+      {
+        "w": "Sex",
+        "start": 60.41,
+        "end": 61.05
+      },
+      {
+        "w": "Panthers",
+        "start": 61.05,
+        "end": 61.67
+      },
+      {
+        "w": "ROAAAR",
+        "start": 61.673,
+        "end": 61.69
+      }
+    ]
+  },
+  {
+    "line": "Cloaks on our backs and the heads still on",
+    "words": [
+      {
+        "w": "Cloaks",
+        "start": 64.69,
+        "end": 65.47
+      },
+      {
+        "w": "on",
+        "start": 65.47,
+        "end": 65.71
+      },
+      {
+        "w": "our",
+        "start": 65.71,
+        "end": 65.91
+      },
+      {
+        "w": "backs",
+        "start": 65.91,
+        "end": 66.13
+      },
+      {
+        "w": "and",
+        "start": 66.146,
+        "end": 66.24
+      },
+      {
+        "w": "the",
+        "start": 66.35,
+        "end": 66.51
+      },
+      {
+        "w": "heads",
+        "start": 66.51,
+        "end": 66.79
+      },
+      {
+        "w": "still",
+        "start": 66.89,
+        "end": 67.39
+      },
+      {
+        "w": "on",
+        "start": 67.393,
+        "end": 67.41
+      }
+    ]
+  },
+  {
+    "line": "Sex Panthers! (ROAAAR)",
+    "words": [
+      {
+        "w": "Sex",
+        "start": 67.66,
+        "end": 68.08
+      },
+      {
+        "w": "Panthers",
+        "start": 68.08,
+        "end": 68.47
+      },
+      {
+        "w": "ROAAAR",
+        "start": 68.473,
+        "end": 68.49
+      }
+    ]
+  },
+  {
+    "line": "Ron, Brian, Brick and Champ",
+    "words": [
+      {
+        "w": "Ron",
+        "start": 69.362,
+        "end": 69.822
+      },
+      {
+        "w": "Brian",
+        "start": 69.903,
+        "end": 70.362
+      },
+      {
+        "w": "Brick",
+        "start": 70.443,
+        "end": 70.903
+      },
+      {
+        "w": "and",
+        "start": 70.984,
+        "end": 71.444
+      },
+      {
+        "w": "Champ",
+        "start": 71.525,
+        "end": 71.984
+      }
+    ]
+  },
+  {
+    "line": "Sex Panthers! (ROAAAR)",
+    "words": [
+      {
+        "w": "Sex",
+        "start": 77.0,
+        "end": 77.78
+      },
+      {
+        "w": "Panthers",
+        "start": 77.78,
+        "end": 78.34
+      },
+      {
+        "w": "ROAAAR",
+        "start": 78.343,
+        "end": 78.36
+      }
+    ]
+  },
+  {
+    "line": "We found a ring with three wishes, what a golden find",
+    "words": [
+      {
+        "w": "We",
+        "start": 94.502,
+        "end": 94.513
+      },
+      {
+        "w": "found",
+        "start": 94.515,
+        "end": 94.527
+      },
+      {
+        "w": "a",
+        "start": 94.5,
+        "end": 94.94
+      },
+      {
+        "w": "ring",
+        "start": 94.98,
+        "end": 95.208
+      },
+      {
+        "w": "with",
+        "start": 95.248,
+        "end": 95.476
+      },
+      {
+        "w": "three",
+        "start": 95.516,
+        "end": 95.744
+      },
+      {
+        "w": "wishes",
+        "start": 95.784,
+        "end": 96.012
+      },
+      {
+        "w": "what",
+        "start": 96.28,
+        "end": 96.38
+      },
+      {
+        "w": "a",
+        "start": 96.38,
+        "end": 96.56
+      },
+      {
+        "w": "golden",
+        "start": 96.56,
+        "end": 96.8
+      },
+      {
+        "w": "find",
+        "start": 96.8,
+        "end": 97.26
+      }
+    ]
+  },
+  {
+    "line": "Some heroes wish for peace, but we had other things in mind",
+    "words": [
+      {
+        "w": "Some",
+        "start": 97.5,
+        "end": 97.54
+      },
+      {
+        "w": "heroes",
+        "start": 97.54,
+        "end": 97.82
+      },
+      {
+        "w": "wish",
+        "start": 97.82,
+        "end": 98.0
+      },
+      {
+        "w": "for",
+        "start": 98.0,
+        "end": 98.16
+      },
+      {
+        "w": "peace",
+        "start": 98.16,
+        "end": 98.42
+      },
+      {
+        "w": "but",
+        "start": 98.92,
+        "end": 99.0
+      },
+      {
+        "w": "we",
+        "start": 99.0,
+        "end": 99.14
+      },
+      {
+        "w": "had",
+        "start": 99.14,
+        "end": 99.32
+      },
+      {
+        "w": "other",
+        "start": 99.32,
+        "end": 99.52
+      },
+      {
+        "w": "things",
+        "start": 99.52,
+        "end": 99.84
+      },
+      {
+        "w": "in",
+        "start": 99.84,
+        "end": 100.04
+      },
+      {
+        "w": "mind",
+        "start": 100.04,
+        "end": 100.28
+      }
+    ]
+  },
+  {
+    "line": "The first one gave us armor against the sword and club",
+    "words": [
+      {
+        "w": "The",
+        "start": 100.46,
+        "end": 100.46
+      },
+      {
+        "w": "first",
+        "start": 100.46,
+        "end": 100.68
+      },
+      {
+        "w": "one",
+        "start": 100.68,
+        "end": 101.04
+      },
+      {
+        "w": "gave",
+        "start": 101.04,
+        "end": 101.18
+      },
+      {
+        "w": "us",
+        "start": 101.18,
+        "end": 101.34
+      },
+      {
+        "w": "armor",
+        "start": 101.359,
+        "end": 101.47
+      },
+      {
+        "w": "against",
+        "start": 101.49,
+        "end": 101.6
+      },
+      {
+        "w": "the",
+        "start": 101.62,
+        "end": 101.73
+      },
+      {
+        "w": "sword",
+        "start": 101.749,
+        "end": 101.86
+      },
+      {
+        "w": "and",
+        "start": 101.88,
+        "end": 101.99
+      },
+      {
+        "w": "club",
+        "start": 102.12,
+        "end": 102.46
+      }
+    ]
+  },
+  {
+    "line": "The second one we spent on a sound to give you the shivers, bub",
+    "words": [
+      {
+        "w": "The",
+        "start": 102.66,
+        "end": 102.74
+      },
+      {
+        "w": "second",
+        "start": 102.74,
+        "end": 102.96
+      },
+      {
+        "w": "one",
+        "start": 102.96,
+        "end": 103.2
+      },
+      {
+        "w": "we",
+        "start": 103.2,
+        "end": 103.32
+      },
+      {
+        "w": "spent",
+        "start": 103.32,
+        "end": 103.5
+      },
+      {
+        "w": "on",
+        "start": 103.5,
+        "end": 103.64
+      },
+      {
+        "w": "a",
+        "start": 103.643,
+        "end": 103.66
+      },
+      {
+        "w": "sound",
+        "start": 103.64,
+        "end": 103.96
+      },
+      {
+        "w": "to",
+        "start": 103.963,
+        "end": 103.98
+      },
+      {
+        "w": "give",
+        "start": 103.96,
+        "end": 104.2
+      },
+      {
+        "w": "you",
+        "start": 104.2,
+        "end": 104.36
+      },
+      {
+        "w": "the",
+        "start": 104.36,
+        "end": 104.5
+      },
+      {
+        "w": "shivers",
+        "start": 104.5,
+        "end": 104.76
+      },
+      {
+        "w": "bub",
+        "start": 104.763,
+        "end": 104.78
+      }
+    ]
+  },
+  {
+    "line": "Now whenever someone says it, from the forest to the sea",
+    "words": [
+      {
+        "w": "Now",
+        "start": 105.0,
+        "end": 105.24
+      },
+      {
+        "w": "whenever",
+        "start": 105.24,
+        "end": 105.54
+      },
+      {
+        "w": "someone",
+        "start": 105.54,
+        "end": 105.84
+      },
+      {
+        "w": "says",
+        "start": 105.84,
+        "end": 106.1
+      },
+      {
+        "w": "it",
+        "start": 106.1,
+        "end": 106.24
+      },
+      {
+        "w": "from",
+        "start": 106.24,
+        "end": 106.36
+      },
+      {
+        "w": "the",
+        "start": 106.36,
+        "end": 106.52
+      },
+      {
+        "w": "forest",
+        "start": 106.52,
+        "end": 106.74
+      },
+      {
+        "w": "to",
+        "start": 106.74,
+        "end": 106.94
+      },
+      {
+        "w": "the",
+        "start": 106.94,
+        "end": 107.06
+      },
+      {
+        "w": "sea",
+        "start": 107.06,
+        "end": 107.2
+      }
+    ]
+  },
+  {
+    "line": "In the palace or the tavern, there's a panther screamin' free",
+    "words": [
+      {
+        "w": "In",
+        "start": 107.2,
+        "end": 107.3
+      },
+      {
+        "w": "the",
+        "start": 107.3,
+        "end": 107.38
+      },
+      {
+        "w": "palace",
+        "start": 107.38,
+        "end": 107.6
+      },
+      {
+        "w": "or",
+        "start": 107.6,
+        "end": 107.82
+      },
+      {
+        "w": "the",
+        "start": 107.82,
+        "end": 107.94
+      },
+      {
+        "w": "tavern",
+        "start": 107.94,
+        "end": 108.2
+      },
+      {
+        "w": "there's",
+        "start": 108.2,
+        "end": 108.46
+      },
+      {
+        "w": "a",
+        "start": 108.46,
+        "end": 108.54
+      },
+      {
+        "w": "panther",
+        "start": 108.54,
+        "end": 108.8
+      },
+      {
+        "w": "screamin'",
+        "start": 108.8,
+        "end": 109.04
+      },
+      {
+        "w": "free",
+        "start": 109.04,
+        "end": 109.26
+      }
+    ]
+  },
+  {
+    "line": "The Storm King's court was solemn till the herald read our name",
+    "words": [
+      {
+        "w": "The",
+        "start": 109.26,
+        "end": 109.38
+      },
+      {
+        "w": "Storm",
+        "start": 109.38,
+        "end": 109.6
+      },
+      {
+        "w": "King's",
+        "start": 109.6,
+        "end": 109.88
+      },
+      {
+        "w": "court",
+        "start": 109.898,
+        "end": 110.0
+      },
+      {
+        "w": "was",
+        "start": 110.018,
+        "end": 110.12
+      },
+      {
+        "w": "solemn",
+        "start": 110.24,
+        "end": 110.48
+      },
+      {
+        "w": "till",
+        "start": 110.48,
+        "end": 110.7
+      },
+      {
+        "w": "the",
+        "start": 110.7,
+        "end": 110.84
+      },
+      {
+        "w": "herald",
+        "start": 110.853,
+        "end": 110.93
+      },
+      {
+        "w": "read",
+        "start": 111.02,
+        "end": 111.28
+      },
+      {
+        "w": "our",
+        "start": 111.28,
+        "end": 111.42
+      },
+      {
+        "w": "name",
+        "start": 111.42,
+        "end": 111.66
+      }
+    ]
+  },
+  {
+    "line": "And the throne room started roarin', and it's never been the same",
+    "words": [
+      {
+        "w": "And",
+        "start": 111.66,
+        "end": 111.86
+      },
+      {
+        "w": "the",
+        "start": 111.86,
+        "end": 111.98
+      },
+      {
+        "w": "throne",
+        "start": 111.98,
+        "end": 112.16
+      },
+      {
+        "w": "room",
+        "start": 112.163,
+        "end": 112.18
+      },
+      {
+        "w": "started",
+        "start": 112.16,
+        "end": 112.5
+      },
+      {
+        "w": "roarin'",
+        "start": 112.5,
+        "end": 112.74
+      },
+      {
+        "w": "and",
+        "start": 112.74,
+        "end": 113.02
+      },
+      {
+        "w": "it's",
+        "start": 113.02,
+        "end": 113.18
+      },
+      {
+        "w": "never",
+        "start": 113.18,
+        "end": 113.36
+      },
+      {
+        "w": "been",
+        "start": 113.36,
+        "end": 113.58
+      },
+      {
+        "w": "the",
+        "start": 113.58,
+        "end": 113.72
+      },
+      {
+        "w": "same",
+        "start": 113.72,
+        "end": 114.18
+      }
+    ]
+  },
+  {
+    "line": "Sex Panthers! (ROAAAR)",
+    "words": [
+      {
+        "w": "Sex",
+        "start": 115.943,
+        "end": 115.96
+      },
+      {
+        "w": "Panthers",
+        "start": 115.94,
+        "end": 116.62
+      },
+      {
+        "w": "ROAAAR",
+        "start": 116.623,
+        "end": 116.64
+      }
+    ]
+  },
+  {
+    "line": "Sixty percent of the time, it works every time",
+    "words": [
+      {
+        "w": "Sixty",
+        "start": 120.762,
+        "end": 120.773
+      },
+      {
+        "w": "percent",
+        "start": 120.775,
+        "end": 120.787
+      },
+      {
+        "w": "of",
+        "start": 120.76,
+        "end": 120.94
+      },
+      {
+        "w": "the",
+        "start": 120.94,
+        "end": 121.06
+      },
+      {
+        "w": "time",
+        "start": 121.06,
+        "end": 121.36
+      },
+      {
+        "w": "it",
+        "start": 121.36,
+        "end": 121.52
+      },
+      {
+        "w": "works",
+        "start": 121.52,
+        "end": 121.72
+      },
+      {
+        "w": "every",
+        "start": 121.72,
+        "end": 122.04
+      },
+      {
+        "w": "time",
+        "start": 122.04,
+        "end": 123.76
+      }
+    ]
+  },
+  {
+    "line": "Sex Panthers! (ROAAAR)",
+    "words": [
+      {
+        "w": "Sex",
+        "start": 125.143,
+        "end": 125.16
+      },
+      {
+        "w": "Panthers",
+        "start": 125.14,
+        "end": 125.82
+      },
+      {
+        "w": "ROAAAR",
+        "start": 125.823,
+        "end": 125.84
+      }
+    ]
+  },
+  {
+    "line": "We spent a wish on this, and we'd do it again",
+    "words": [
+      {
+        "w": "We",
+        "start": 128.8,
+        "end": 129.5
+      },
+      {
+        "w": "spent",
+        "start": 129.5,
+        "end": 131.04
+      },
+      {
+        "w": "a",
+        "start": 131.04,
+        "end": 131.18
+      },
+      {
+        "w": "wish",
+        "start": 131.18,
+        "end": 131.38
+      },
+      {
+        "w": "on",
+        "start": 131.38,
+        "end": 131.72
+      },
+      {
+        "w": "this",
+        "start": 131.72,
+        "end": 131.96
+      },
+      {
+        "w": "and",
+        "start": 131.96,
+        "end": 132.18
+      },
+      {
+        "w": "we'd",
+        "start": 132.18,
+        "end": 132.32
+      },
+      {
+        "w": "do",
+        "start": 132.32,
+        "end": 132.52
+      },
+      {
+        "w": "it",
+        "start": 132.52,
+        "end": 132.66
+      },
+      {
+        "w": "again",
+        "start": 132.66,
+        "end": 133.54
+      }
+    ]
+  },
+  {
+    "line": "Sex Panthers! (ROAAAR)",
+    "words": [
+      {
+        "w": "Sex",
+        "start": 134.503,
+        "end": 134.52
+      },
+      {
+        "w": "Panthers",
+        "start": 134.5,
+        "end": 135.24
+      },
+      {
+        "w": "ROAAAR",
+        "start": 135.243,
+        "end": 135.26
+      }
+    ]
+  },
+  {
+    "line": "Order of the Gauntlet, baby",
+    "words": [
+      {
+        "w": "Order",
+        "start": 136.593,
+        "end": 137.29
+      },
+      {
+        "w": "of",
+        "start": 137.413,
+        "end": 138.11
+      },
+      {
+        "w": "the",
+        "start": 138.233,
+        "end": 138.93
+      },
+      {
+        "w": "Gauntlet",
+        "start": 139.053,
+        "end": 139.75
+      },
+      {
+        "w": "baby",
+        "start": 139.873,
+        "end": 140.57
+      }
+    ]
+  },
+  {
+    "line": "Sex Panthers! (ROAAAR)",
+    "words": [
+      {
+        "w": "Sex",
+        "start": 147.543,
+        "end": 147.56
+      },
+      {
+        "w": "Panthers",
+        "start": 147.54,
+        "end": 149.72
+      },
+      {
+        "w": "ROAAAR",
+        "start": 149.723,
+        "end": 149.74
+      }
+    ]
+  },
+  {
+    "line": "Allow me to introduce their titles...",
+    "words": [
+      {
+        "w": "Allow",
+        "start": 157.04,
+        "end": 157.26
+      },
+      {
+        "w": "me",
+        "start": 157.26,
+        "end": 157.48
+      },
+      {
+        "w": "to",
+        "start": 157.48,
+        "end": 157.6
+      },
+      {
+        "w": "introduce",
+        "start": 157.6,
+        "end": 157.92
+      },
+      {
+        "w": "their",
+        "start": 157.92,
+        "end": 158.14
+      },
+      {
+        "w": "titles",
+        "start": 158.14,
+        "end": 158.56
+      }
+    ]
+  },
+  {
+    "line": "Heroes of Goldenfields! (Yeah!)",
+    "words": [
+      {
+        "w": "Heroes",
+        "start": 159.2,
+        "end": 159.6
+      },
+      {
+        "w": "of",
+        "start": 159.6,
+        "end": 160.14
+      },
+      {
+        "w": "Goldenfields",
+        "start": 160.14,
+        "end": 160.54
+      },
+      {
+        "w": "Yeah",
+        "start": 160.543,
+        "end": 160.56
+      }
+    ]
+  },
+  {
+    "line": "Friends of the Griffin Tribe! (Yeah!)",
+    "words": [
+      {
+        "w": "Friends",
+        "start": 161.51,
+        "end": 162.09
+      },
+      {
+        "w": "of",
+        "start": 162.09,
+        "end": 162.25
+      },
+      {
+        "w": "the",
+        "start": 162.25,
+        "end": 162.35
+      },
+      {
+        "w": "Griffin",
+        "start": 162.35,
+        "end": 162.67
+      },
+      {
+        "w": "Tribe",
+        "start": 162.67,
+        "end": 163.03
+      },
+      {
+        "w": "Yeah",
+        "start": 163.033,
+        "end": 163.05
+      }
+    ]
+  },
+  {
+    "line": "Avengers of Tribor! Defenders of Anphail!",
+    "words": [
+      {
+        "w": "Avengers",
+        "start": 163.14,
+        "end": 163.4
+      },
+      {
+        "w": "of",
+        "start": 163.4,
+        "end": 163.52
+      },
+      {
+        "w": "Tribor",
+        "start": 163.52,
+        "end": 164.08
+      },
+      {
+        "w": "Defenders",
+        "start": 164.3,
+        "end": 164.56
+      },
+      {
+        "w": "of",
+        "start": 164.56,
+        "end": 164.86
+      },
+      {
+        "w": "Anphail",
+        "start": 164.863,
+        "end": 164.88
+      }
+    ]
+  },
+  {
+    "line": "Knights of Hawk's Nest! (Ooh!)",
+    "words": [
+      {
+        "w": "Knights",
+        "start": 165.84,
+        "end": 166.06
+      },
+      {
+        "w": "of",
+        "start": 166.06,
+        "end": 166.42
+      },
+      {
+        "w": "Hawk's",
+        "start": 166.42,
+        "end": 167.18
+      },
+      {
+        "w": "Nest",
+        "start": 167.182,
+        "end": 167.193
+      },
+      {
+        "w": "Ooh",
+        "start": 167.195,
+        "end": 167.207
+      }
+    ]
+  },
+  {
+    "line": "Friends of Dragons! (Yeah!)",
+    "words": [
+      {
+        "w": "Friends",
+        "start": 167.56,
+        "end": 167.84
+      },
+      {
+        "w": "of",
+        "start": 167.84,
+        "end": 168.0
+      },
+      {
+        "w": "Dragons",
+        "start": 168.0,
+        "end": 168.48
+      },
+      {
+        "w": "Yeah",
+        "start": 168.483,
+        "end": 168.5
+      }
+    ]
+  },
+  {
+    "line": "...Enemy of Dragons? (Wait, what?)",
+    "words": [
+      {
+        "w": "Enemy",
+        "start": 169.103,
+        "end": 169.12
+      },
+      {
+        "w": "of",
+        "start": 169.1,
+        "end": 169.24
+      },
+      {
+        "w": "Dragons",
+        "start": 169.24,
+        "end": 169.68
+      },
+      {
+        "w": "Wait",
+        "start": 169.682,
+        "end": 169.693
+      },
+      {
+        "w": "what",
+        "start": 169.695,
+        "end": 169.707
+      }
+    ]
+  },
+  {
+    "line": "Avengers of Sandabar! Giant-Killer! Defiler of Giants!",
+    "words": [
+      {
+        "w": "Avengers",
+        "start": 169.86,
+        "end": 171.12
+      },
+      {
+        "w": "of",
+        "start": 171.12,
+        "end": 171.3
+      },
+      {
+        "w": "Sandabar",
+        "start": 171.3,
+        "end": 171.98
+      },
+      {
+        "w": "Giant",
+        "start": 172.14,
+        "end": 172.42
+      },
+      {
+        "w": "Killer",
+        "start": 172.42,
+        "end": 172.84
+      },
+      {
+        "w": "Defiler",
+        "start": 172.882,
+        "end": 173.12
+      },
+      {
+        "w": "of",
+        "start": 173.4,
+        "end": 173.58
+      },
+      {
+        "w": "Giants",
+        "start": 173.58,
+        "end": 173.96
+      }
+    ]
+  },
+  {
+    "line": "Bringer of Orgies! (Oh my!)",
+    "words": [
+      {
+        "w": "Bringer",
+        "start": 174.56,
+        "end": 174.76
+      },
+      {
+        "w": "of",
+        "start": 174.76,
+        "end": 174.9
+      },
+      {
+        "w": "Orgies",
+        "start": 174.9,
+        "end": 175.42
+      },
+      {
+        "w": "Oh",
+        "start": 175.422,
+        "end": 175.433
+      },
+      {
+        "w": "my",
+        "start": 175.435,
+        "end": 175.447
+      }
+    ]
+  },
+  {
+    "line": "And... Maker... of... Centipedes?",
+    "words": [
+      {
+        "w": "And",
+        "start": 176.163,
+        "end": 176.18
+      },
+      {
+        "w": "Maker",
+        "start": 176.16,
+        "end": 177.08
+      },
+      {
+        "w": "of",
+        "start": 177.08,
+        "end": 177.94
+      },
+      {
+        "w": "Centipedes",
+        "start": 177.943,
+        "end": 177.96
+      }
+    ]
+  },
+  {
+    "line": "(Nobody knows, nobody asks)",
+    "words": [
+      {
+        "w": "Nobody",
+        "start": 178.241,
+        "end": 178.358
+      },
+      {
+        "w": "knows",
+        "start": 178.378,
+        "end": 178.495
+      },
+      {
+        "w": "nobody",
+        "start": 178.516,
+        "end": 178.633
+      },
+      {
+        "w": "asks",
+        "start": 178.653,
+        "end": 178.77
+      }
+    ]
+  },
+  {
+    "line": "We freed some halfling hostages from an orc-filled glade",
+    "words": [
+      {
+        "w": "We",
+        "start": 179.71,
+        "end": 179.85
+      },
+      {
+        "w": "freed",
+        "start": 179.862,
+        "end": 179.93
+      },
+      {
+        "w": "some",
+        "start": 180.01,
+        "end": 180.21
+      },
+      {
+        "w": "halfling",
+        "start": 180.21,
+        "end": 180.47
+      },
+      {
+        "w": "hostages",
+        "start": 180.67,
+        "end": 181.11
+      },
+      {
+        "w": "from",
+        "start": 181.11,
+        "end": 181.55
+      },
+      {
+        "w": "an",
+        "start": 181.55,
+        "end": 181.75
+      },
+      {
+        "w": "orc",
+        "start": 181.75,
+        "end": 181.99
+      },
+      {
+        "w": "filled",
+        "start": 181.99,
+        "end": 182.29
+      },
+      {
+        "w": "glade",
+        "start": 182.293,
+        "end": 182.31
+      }
+    ]
+  },
+  {
+    "line": "They threw a party in our honor, and the rest is in the quest log, babe",
+    "words": [
+      {
+        "w": "They",
+        "start": 182.7,
+        "end": 183.24
+      },
+      {
+        "w": "threw",
+        "start": 183.24,
+        "end": 184.62
+      },
+      {
+        "w": "a",
+        "start": 184.62,
+        "end": 184.78
+      },
+      {
+        "w": "party",
+        "start": 184.78,
+        "end": 185.0
+      },
+      {
+        "w": "in",
+        "start": 185.0,
+        "end": 185.22
+      },
+      {
+        "w": "our",
+        "start": 185.22,
+        "end": 185.36
+      },
+      {
+        "w": "honor",
+        "start": 185.36,
+        "end": 185.58
+      },
+      {
+        "w": "and",
+        "start": 185.58,
+        "end": 185.8
+      },
+      {
+        "w": "the",
+        "start": 185.8,
+        "end": 185.9
+      },
+      {
+        "w": "rest",
+        "start": 185.9,
+        "end": 186.06
+      },
+      {
+        "w": "is",
+        "start": 186.06,
+        "end": 186.24
+      },
+      {
+        "w": "in",
+        "start": 186.24,
+        "end": 186.38
+      },
+      {
+        "w": "the",
+        "start": 186.38,
+        "end": 186.48
+      },
+      {
+        "w": "quest",
+        "start": 186.48,
+        "end": 186.74
+      },
+      {
+        "w": "log",
+        "start": 186.74,
+        "end": 187.08
+      },
+      {
+        "w": "babe",
+        "start": 187.54,
+        "end": 187.54
+      }
+    ]
+  },
+  {
+    "line": "We got hippogriffs and airships and a ruby the size of your fist",
+    "words": [
+      {
+        "w": "We",
+        "start": 188.98,
+        "end": 189.16
+      },
+      {
+        "w": "got",
+        "start": 189.16,
+        "end": 189.38
+      },
+      {
+        "w": "hippogriffs",
+        "start": 189.38,
+        "end": 190.0
+      },
+      {
+        "w": "and",
+        "start": 190.0,
+        "end": 190.22
+      },
+      {
+        "w": "airships",
+        "start": 190.22,
+        "end": 190.64
+      },
+      {
+        "w": "and",
+        "start": 190.64,
+        "end": 191.06
+      },
+      {
+        "w": "a",
+        "start": 191.06,
+        "end": 191.2
+      },
+      {
+        "w": "ruby",
+        "start": 191.2,
+        "end": 191.44
+      },
+      {
+        "w": "the",
+        "start": 191.44,
+        "end": 191.72
+      },
+      {
+        "w": "size",
+        "start": 191.72,
+        "end": 191.94
+      },
+      {
+        "w": "of",
+        "start": 191.94,
+        "end": 192.08
+      },
+      {
+        "w": "your",
+        "start": 192.08,
+        "end": 192.2
+      },
+      {
+        "w": "fist",
+        "start": 192.2,
+        "end": 192.5
+      }
+    ]
+  },
+  {
+    "line": "And a reputation, mama, that the bards just can't resist",
+    "words": [
+      {
+        "w": "And",
+        "start": 193.74,
+        "end": 194.0
+      },
+      {
+        "w": "a",
+        "start": 194.0,
+        "end": 194.12
+      },
+      {
+        "w": "reputation",
+        "start": 194.12,
+        "end": 194.54
+      },
+      {
+        "w": "mama",
+        "start": 194.54,
+        "end": 194.92
+      },
+      {
+        "w": "that",
+        "start": 194.92,
+        "end": 195.12
+      },
+      {
+        "w": "the",
+        "start": 195.12,
+        "end": 195.28
+      },
+      {
+        "w": "bards",
+        "start": 195.295,
+        "end": 195.38
+      },
+      {
+        "w": "just",
+        "start": 195.48,
+        "end": 195.74
+      },
+      {
+        "w": "can't",
+        "start": 195.74,
+        "end": 196.18
+      },
+      {
+        "w": "resist",
+        "start": 196.18,
+        "end": 196.6
+      }
+    ]
+  },
+  {
+    "line": "Sex Panthers! (ROAAAR)",
+    "words": [
+      {
+        "w": "Sex",
+        "start": 197.807,
+        "end": 198.788
+      },
+      {
+        "w": "Panthers",
+        "start": 198.961,
+        "end": 199.942
+      },
+      {
+        "w": "ROAAAR",
+        "start": 200.115,
+        "end": 201.096
+      }
+    ]
+  },
+  {
+    "line": "Sixty percent of the time, it works every time",
+    "words": [
+      {
+        "w": "Sixty",
+        "start": 208.022,
+        "end": 208.033
+      },
+      {
+        "w": "percent",
+        "start": 208.035,
+        "end": 208.047
+      },
+      {
+        "w": "of",
+        "start": 208.02,
+        "end": 208.16
+      },
+      {
+        "w": "the",
+        "start": 208.16,
+        "end": 208.3
+      },
+      {
+        "w": "time",
+        "start": 208.3,
+        "end": 208.76
+      },
+      {
+        "w": "it",
+        "start": 208.76,
+        "end": 209.7
+      },
+      {
+        "w": "works",
+        "start": 209.7,
+        "end": 209.9
+      },
+      {
+        "w": "every",
+        "start": 209.9,
+        "end": 210.3
+      },
+      {
+        "w": "time",
+        "start": 210.3,
+        "end": 210.75
+      }
+    ]
+  },
+  {
+    "line": "Sex Panthers! (ROAAAR)",
+    "words": [
+      {
+        "w": "Sex",
+        "start": 211.675,
+        "end": 211.986
+      },
+      {
+        "w": "Panthers",
+        "start": 212.041,
+        "end": 212.352
+      },
+      {
+        "w": "ROAAAR",
+        "start": 212.407,
+        "end": 212.718
+      }
+    ]
+  },
+  {
+    "line": "Albino, I swear, now stop lookin' at the spots",
+    "words": [
+      {
+        "w": "Albino",
+        "start": 214.41,
+        "end": 214.85
+      },
+      {
+        "w": "I",
+        "start": 214.99,
+        "end": 215.03
+      },
+      {
+        "w": "swear",
+        "start": 215.03,
+        "end": 215.25
+      },
+      {
+        "w": "now",
+        "start": 215.268,
+        "end": 215.37
+      },
+      {
+        "w": "stop",
+        "start": 215.49,
+        "end": 215.71
+      },
+      {
+        "w": "lookin'",
+        "start": 215.71,
+        "end": 215.99
+      },
+      {
+        "w": "at",
+        "start": 215.99,
+        "end": 216.17
+      },
+      {
+        "w": "the",
+        "start": 216.17,
+        "end": 216.29
+      },
+      {
+        "w": "spots",
+        "start": 216.29,
+        "end": 216.61
+      }
+    ]
+  },
+  {
+    "line": "Sex Panthers! (ROAAAR)",
+    "words": [
+      {
+        "w": "Sex",
+        "start": 217.806,
+        "end": 218.69
+      },
+      {
+        "w": "Panthers",
+        "start": 218.846,
+        "end": 219.73
+      },
+      {
+        "w": "ROAAAR",
+        "start": 219.886,
+        "end": 220.77
+      }
+    ]
+  },
+  {
+    "line": "They made it illegal in Waterdeep",
+    "words": [
+      {
+        "w": "They",
+        "start": 227.02,
+        "end": 227.12
+      },
+      {
+        "w": "made",
+        "start": 227.12,
+        "end": 227.32
+      },
+      {
+        "w": "it",
+        "start": 227.32,
+        "end": 227.46
+      },
+      {
+        "w": "illegal",
+        "start": 227.461,
+        "end": 227.47
+      },
+      {
+        "w": "in",
+        "start": 227.472,
+        "end": 227.48
+      },
+      {
+        "w": "Waterdeep",
+        "start": 227.481,
+        "end": 227.49
+      }
+    ]
+  },
+  {
+    "line": "Sex Panthers! (ROAAAR)",
+    "words": [
+      {
+        "w": "Sex",
+        "start": 229.416,
+        "end": 230.87
+      },
+      {
+        "w": "Panthers",
+        "start": 231.126,
+        "end": 232.58
+      },
+      {
+        "w": "ROAAAR",
+        "start": 232.837,
+        "end": 234.29
+      }
+    ]
+  },
+  {
+    "line": "Brick, take us home on the drums...",
+    "words": [
+      {
+        "w": "Brick",
+        "start": 244.763,
+        "end": 244.78
+      },
+      {
+        "w": "take",
+        "start": 244.76,
+        "end": 245.12
+      },
+      {
+        "w": "us",
+        "start": 245.12,
+        "end": 245.34
+      },
+      {
+        "w": "home",
+        "start": 245.34,
+        "end": 245.54
+      },
+      {
+        "w": "on",
+        "start": 245.54,
+        "end": 245.74
+      },
+      {
+        "w": "the",
+        "start": 245.74,
+        "end": 245.9
+      },
+      {
+        "w": "drums",
+        "start": 245.903,
+        "end": 245.92
+      }
+    ]
+  },
+  {
+    "line": "(Drum fill)",
+    "words": [
+      {
+        "w": "Drum",
+        "start": 245.798,
+        "end": 245.9
+      },
+      {
+        "w": "fill",
+        "start": 245.918,
+        "end": 246.02
+      }
+    ]
+  },
+  {
+    "line": "Sex... Panthers...",
+    "words": [
+      {
+        "w": "Sex",
+        "start": 246.593,
+        "end": 246.61
+      },
+      {
+        "w": "Panthers",
+        "start": 246.59,
+        "end": 247.85
+      }
+    ]
+  }
+]
