@@ -344,3 +344,62 @@ window.SharedUtils = (function() {
     pickFromPool,
   };
 })();
+
+/**
+ * ChunkedPost: POST a JSON body, splitting it into small pieces when it is large.
+ * A strict reverse proxy can stall request bodies over ~64 KB. Bodies above THRESHOLD go as
+ * {action:'chunk', uploadId, index, total, chunk} requests (chunk = base64 of UTF-8 bytes);
+ * the endpoint joins them and handles the original request (see api/chunk-upload.php).
+ * Resolves to the fetch Response of the final request.
+ */
+window.ChunkedPost = (function () {
+  'use strict';
+  const THRESHOLD = 48 * 1024;
+  const CHUNK_RAW = 36 * 1024; // 48 KB of base64 per request
+
+  function toBase64(bytes) {
+    let bin = '';
+    for (let i = 0; i < bytes.length; i += 0x8000) {
+      bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+    }
+    return btoa(bin);
+  }
+
+  function uploadId() {
+    const a = new Uint8Array(8);
+    window.crypto.getRandomValues(a);
+    return Array.from(a, (b) => b.toString(16).padStart(2, '0')).join('');
+  }
+
+  async function post(url, body, headers) {
+    const text = typeof body === 'string' ? body : JSON.stringify(body);
+    const bytes = new TextEncoder().encode(text);
+    const h = Object.assign({ 'Content-Type': 'application/json' }, headers || {});
+    if (bytes.length <= THRESHOLD) {
+      return fetch(url, { method: 'POST', headers: h, body: text });
+    }
+    const id = uploadId();
+    const total = Math.ceil(bytes.length / CHUNK_RAW);
+    let response = null;
+    for (let i = 0; i < total; i++) {
+      response = await fetch(url, {
+        method: 'POST',
+        headers: h,
+        body: JSON.stringify({
+          action: 'chunk',
+          uploadId: id,
+          index: i,
+          total: total,
+          chunk: toBase64(bytes.subarray(i * CHUNK_RAW, (i + 1) * CHUNK_RAW)),
+        }),
+      });
+      if (!response.ok || i === total - 1) return response;
+      let data = null;
+      try { data = await response.clone().json(); } catch (e) { /* not json */ }
+      if (!data || !data.success) return response;
+    }
+    return response;
+  }
+
+  return { post: post, THRESHOLD: THRESHOLD };
+})();
