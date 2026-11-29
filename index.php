@@ -36,6 +36,8 @@ $moduleFiles = [
   'soundboard.js', // v1.16.0: Favorites section
   'workflow-catalog.js',
   'karaoke-manager.js',
+  'blingus-fm-player.js', // v1.17.0: Blingus FM karaoke player
+  'blingus-fm-catalog.js', // v1.17.0: Blingus FM catalog UI
   'data/spells-data.js',
   'data/songs-data.js',
   'data/class-lines-data.js',
@@ -589,6 +591,8 @@ $defaultTab = $showKaraoke ? 'spells' : ($showSongbook ? 'songs' : ($showKit ? '
 
   <!-- Karaoke (search, download, local playback) -->
   <script src="js/karaoke-manager.js?v=<?php echo $versions['karaoke-manager.js']; ?>"></script>
+  <script src="js/blingus-fm-player.js?v=<?php echo $versions['blingus-fm-player.js']; ?>"></script>
+  <script src="js/blingus-fm-catalog.js?v=<?php echo $versions['blingus-fm-catalog.js']; ?>"></script>
 
   <!-- Data modules (load before main script) -->
   <script src="js/data/spells-data.js?v=<?php echo $versions['data/spells-data.js']; ?>"></script>

@@ -25,6 +25,13 @@ __pycache__/
 *.sqlite
 *.sqlite3
 
+# Node modules
+node_modules/
+
+# Blingus FM audio files (commit lyrics/manifest only)
+data/karaoke/blingus-fm/**/*.mp3
+data/karaoke/blingus-fm/**/*.wav
+
 # API keys (server-local only — never commit)
 api/.anthropic_key
 **/.anthropic_key
