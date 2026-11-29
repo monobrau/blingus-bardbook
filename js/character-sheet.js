@@ -288,7 +288,7 @@
         'Riddle of Will (Tristan): Stand at his altar, remember my friend. The cosmos themselves were his to amend. In memory of Tristan\'s name, we shall play a riddle game. When silence breaks, when power calls, what carries your command? What tool or weapon can you wield with nothing in your hand?',
         'Riddle of Reflex (Owen): Stand at his altar, remember my friend. He was someone on whom you could always depend. In memory of Owen\'s name, we shall play a riddle game. What can you get with a knife in the back? A covert assault or a silent attack? What comes with an enemy sworn you have killed? Sweet retribution and blood oath fulfilled?',
         'Blingus backstory (his telling): never fit the High Forest fairies; wanderlust louder than a maybe-family; found purpose under Bo, the NPC who assembled this party, a warlock bound to Zybilna who went silent over a year. Motto: the world\'s a big place, and big problems don\'t solve themselves.',
-      ].join('\n'),
+      ].join('\n') + '\n' + HEARD_OF_NOTE,
     };
   }
 
@@ -330,7 +330,7 @@
     return [
       'PLACEHOLDER SHEET. Typical level-5 class array so Outcomes, Attacks, Spells, and Claude have a kit. Confirm scores, HP, AC, DC, bonuses, prepared/known list, and subclass at the table. These numbers are not a D&D Beyond export.',
       '',
-    ].concat(lines).join('\n');
+    ].concat(lines).join('\n') + '\n' + HEARD_OF_NOTE;
   }
 
   function defaultVadania() {
@@ -846,6 +846,21 @@
 
   const SESSION3_PUCK_NOTE = 'Session 3: intimidated the ragdoll by threatening Granny\'s unconscious head. Careful Fireball on the flower mound. Witch Bolt as the green dragon fled. Unicorn costume head.';
 
+  const HEARD_OF_NOTE = [
+    'HEARD-OF, NOT MET: tavern talk, ballads, and half-wrong rumors from years these characters have been alive. No personal acquaintance, no letters exchanged, and no introduction by Bo. Songs contradict each other; keep the contradiction. Do not treat any of this as a solved adventure, a map, or a reason to quote old lyrics.',
+    'Laura of the Harp: a bard whose songbook still circulates. The ballads name a company out of Quindar and Dragon Mountain. T-bone, an axe-fighter whose snore is mistaken for thunder and who lost his weapons after a leprechaun took the company\'s portable hole. Glandor, magic armor and a mighty helmet, who fled a marshal from Quindar through Firestorm Peak; a different verse kills him every night. Thindary, an elf trainer in Quindar. Bantor, called the chosen one, a very tall man with a plain no-daichi. Latani the druid, nicknamed Plant Lance, who would rather not kill. Also named: Malari, a ranger the songs call Ahab, and Shiela-Bo, whom the chorus says was hardly missed. One song puts Laura in old Quindar. Another says a dragon\'s breath took her. Another claims she carried a dragon\'s child. Netheril\'s floating cities, a red wyrm in a mountain, and rust monsters show up as set dressing. The tunes are known. The facts are not.',
+    'Kingsholm, told as a Sentinel story from the Year of the Snake. Elsie, a loner scout whose father was also a Sentinel and never wanted a daughter. Mya, a halfling of Yondalla who left a violent village after a brother died and talks people out of fights; she once traveled with a band that included a warlock named Rios. Kasuki Takada of the Kanditsu clan, curved swords, letters home to a General Horoshu that gossip calls spy-work about someone named the betrayer; that mission is not confirmed. Bella, a conjurer exiled from a family of stage magicians second only to the Volenti name, after a murder she does not remember; she summons beasts. Poppy, who enlarges herself and starts fights. Glani, a Moradin dwarf from the quarries outside town who reads stone and carries a flail. Town names people still use: the Coronet and Cabbage, Olidammara\'s temple, Speaker Phodor Landros, Sven Swiftfoot, Banjatha Minwitten, Ungart\'s Provisions, Edgen Frumm\'s farm. Down the road, Barrow\'s Edge paid to stop goblins who had been peaceful: Mallie Marchness\'s inn, the dwarf Arvel Durgedown, merchant Sten Goodseller, Thamior\'s shop Mysticality, priest Listra. The cave story names hobgoblin Big Bronk, a black wyrmling called Noak who spat acid and escaped, and a temple of Magalipiot with old dwarven treasure in the altar.',
+    'A later, less-believed telling puts Glani under the earth after the bones of a forgotten king, Theron, and a sword called Merthuvial. An earth node, the lawless ruin Pedestal in the Great Grotto, dark-dwarf merchant Bruthwol Coalhauler, an undead called Es Sarch at the Dripstone Inn, a torturer named Elessarwa Nledoor under an old tannery on Matron Road, and the Necromancer\'s Spike. A note in that story is signed Xeron to Fadheela and sends regards to the Vanguard. Six words in a demon tongue get repeated without translation: avail, bewilder, conquer, dismay, entreat, forget.',
+    'An older boast, ink dated 1372 DR, not to be trusted: Bonaparte\'s chronicle of the Barnum Boys. Rasperaz "Rasp" Jones writes himself as the one who saved everyone. Also named: Zeke, Syd, Swat. The manuscript says a favored of Lathander, Leilani Moonshimmer, and Bondo Dwarvenfriend arrived on a boar warning of a Day of Vengeance. A later page has the company in goblin disguises at a colosseum, tricking someone called Karguth about a priestess behind an invisible shield. Rasp\'s drafts contradict Rasp\'s drafts. Some Panther songs also name a druid called Leilani Moonshimmer. Do not decide they are the same person.',
+    'Sword Coast noise: the company that calls itself the Sex Panthers, knighted into the Order of the Gauntlet out of Nightstone, near Waterdeep. Songs name Brick, adopted by Lord and Lady Nandar and said to play drums; Champ, Nandar blood, an axe; Brian, a stable boy who became a wizard; Ron, a wood elf who left his father after elves were blamed for Nightstone. Sir Ed Harken is the knight in the chorus. Boasts they will repeat: Heroes of Goldenfields, Knights of Hawk\'s Nest, Giant-Killer. The rude titles stay out of temples. Parts everyone agrees on: Nightstone\'s bell, a castle in the sky that stole the town\'s stone, Zhentarim interest, a goblin boss named Hark. Parts that change: a flying cat named Rillix, snow-cat cloaks passed off as albino panthers, hippogriffs, a cloud-wizard called Zephyros. Harshnag, a good frost giant, is mourned as dead. Countess Sansuri is cursed in the angry verses as the one who dropped the rocks. A casino brawl on the Grand Dame at Yartar is called the Battle of the Boat. Do not know where any giant lord keeps a conch, who holds a storm king, or how any of it ended. In some taverns, saying "sex panthers" is a dare; a story claims a ring answers with a snarl.',
+    'Saltmarsh dock talk only: a company that included a man named Hudson cleared a cave under a haunted house and came up with a bag of holding, a ridiculous number of water-breathing potions, a triton-marked blade, a silver raven, a hat of disguise, and a greatclub that warns. Nobody agrees who else was in the boat.',
+    'Vinz Clothor, called Fang: a human charlatan and College of Valor bard people warn about. Weighted dice, a forgery kit, a rapier and a hand crossbow, jokes that empty a table, and pockets that are not empty when he leaves. The rumor says he wants revenge for someone he loved, and that he will swindle anyone more powerful than he is.',
+  ].join('\n');
+
+  function ensureHeardOfNotes(text) {
+    return ensureNoteBeat(text, /HEARD-OF, NOT MET/, HEARD_OF_NOTE);
+  }
+
   function ensureNoteBeat(text, test, extra) {
     const next = String(text || '');
     if (test.test(next)) return next;
@@ -1047,9 +1062,9 @@
       languages: Array.isArray(raw.languages)
         ? raw.languages.map((l) => String(l || '').trim()).filter(Boolean)
         : base.languages.slice(),
-      notes: isBlingus
+      notes: ensureHeardOfNotes(isBlingus
         ? ensureSession3Notes(ensurePhobiaNote(stripRetiredNotes(notesRaw)), 'blingus')
-        : (shouldRefreshNotes(notesRaw) ? base.notes : ensureSession3Notes(String(notesRaw || ''), cid)),
+        : (shouldRefreshNotes(notesRaw) ? base.notes : ensureSession3Notes(String(notesRaw || ''), cid))),
     };
   }
 

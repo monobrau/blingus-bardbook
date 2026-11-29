@@ -97,15 +97,16 @@ if (strlen($text) > 5000) {
     jsonFail('Text is too long to speak (5000 character max)');
 }
 
+$speaker = strtolower(trim((string) ($body['speaker'] ?? '')));
+if (!preg_match('/^[a-z0-9]{0,32}$/', $speaker)) {
+    $speaker = '';
+}
+$characterVoices = [
+    'blingus' => 'NJf2N7XT2iBE8xJ0XHlo',
+    'puck' => 'vNSaYRzV8XCZt12y9cL0',
+];
 $voice = cleanVoiceId($body['voiceId'] ?? '');
 if ($voice === '') {
-    $characterVoices = [
-        'blingus' => 'NJf2N7XT2iBE8xJ0XHlo',
-    ];
-    $speaker = strtolower(trim((string) ($body['speaker'] ?? '')));
-    if (!preg_match('/^[a-z0-9]{0,32}$/', $speaker)) {
-        $speaker = '';
-    }
     $voice = $characterVoices[$speaker] ?? '';
 }
 if ($voice === '') {
@@ -118,7 +119,11 @@ if (!preg_match('/^[A-Za-z0-9]{8,40}$/', $voice)) {
     jsonFail('Invalid ElevenLabs voice id on server', 500);
 }
 
-$model = getenv('ELEVENLABS_MODEL') ?: 'eleven_multilingual_v2';
+if ($speaker === 'puck') {
+    $model = 'eleven_v4';
+} else {
+    $model = getenv('ELEVENLABS_MODEL') ?: 'eleven_multilingual_v2';
+}
 if (!preg_match('/^[A-Za-z0-9_]{3,64}$/', $model)) {
     $model = 'eleven_multilingual_v2';
 }

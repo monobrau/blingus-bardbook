@@ -193,6 +193,17 @@
         'Sound Board can speak a line in the character\'s voice and save it as a pad, next to sound effects and YouTube clips.',
       ],
     },
+    {
+      id: '2026-11-19-a-board-full',
+      date: '2026-11-19',
+      who: null,
+      lines: [
+        'Sound Board starts on, at full volume.',
+      ],
+      linesByWho: {
+        puck: 'Speak and the Sound Board use Puck\'s ElevenLabs v4 voice.',
+      },
+    },
   ];
 
   function currentWho() {
