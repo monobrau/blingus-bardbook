@@ -767,25 +767,41 @@ Party member subject: {$partySubjectNote}
 Respond with a JSON array of {$count} strings only.
 USR;
 
-$model = getenv('ANTHROPIC_MODEL') ?: 'claude-sonnet-4-6';
-$maxTokens = ($pace === 'roleplay' || $outcome === 'introduction') ? 3200 : 900;
+$model = getenv('ANTHROPIC_MODEL') ?: 'claude-sonnet-5-5';
+
+// Sonnet 5.5 uses adaptive thinking that counts against max_tokens
+// Raise limits to prevent thinking from truncating output
+// Use low effort for these short creative calls to keep latency down
+$maxTokens = ($pace === 'roleplay' || $outcome === 'introduction') ? 8000 : 4000;
 
 $payload = [
     'model' => $model,
     'max_tokens' => $maxTokens,
-    'temperature' => 0.9,
     'system' => $system,
     'messages' => [
         ['role' => 'user', 'content' => $user],
     ],
 ];
 
+// Temperature is incompatible with Sonnet 5.5+ (adaptive thinking models)
+// Only add it for older models
+if (strpos($model, 'claude-sonnet-4') === 0 || strpos($model, 'claude-opus-4') === 0 || strpos($model, 'claude-haiku-4') === 0) {
+    $payload['temperature'] = 0.9;
+}
+
+// Set low effort for Sonnet 5.5+ to reduce latency on short creative calls
+// effort parameter only exists on models with adaptive thinking
+if (strpos($model, 'claude-sonnet-5') === 0 || strpos($model, 'claude-opus-5') === 0 || 
+    strpos($model, 'claude-haiku-5') === 0 || strpos($model, 'claude-fable-5') === 0) {
+    $payload['output_config'] = ['effort' => 'low'];
+}
+
 function anthropicRequest(array $payload, string $apiKey) {
     $body = json_encode($payload);
     $headers = [
         'Content-Type: application/json',
         'x-api-key: ' . $apiKey,
-        'anthropic-version: 2023-06-01',
+        'anthropic-version: 2026-10-21',
     ];
 
     // Prefer curl when available; fall back to fopen streams (this host's PHP
