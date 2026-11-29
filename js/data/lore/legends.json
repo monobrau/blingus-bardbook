@@ -2,6 +2,15 @@
   "version": 1,
   "tag": "legend",
   "description": "Older-campaign material, written in-world as tales and songs from earlier eras, for the character-app line generators. Hooks use character and PC names only. Never include real player names, emails, or private mail.",
+  "pronouns": {
+    "Sal Fenrock": "he/him",
+    "Yeff Silvervein": "he/him",
+    "Brick": "he/him",
+    "Greull": "he/him",
+    "Zruell": "he/him",
+    "Mya": "she/her",
+    "Laura of the Harp": "she/her"
+  },
   "sampler": {
     "rule": "Pull a legend hook only when the current selection is a storytelling beat and the hook's topics fit that selection. Never inject legends into ordinary combat lines, and never into every batch.",
     "maxPerBatch": 1,
