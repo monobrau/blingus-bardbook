@@ -18,10 +18,12 @@ window.BlingusFMCatalog = (function () {
       createCatalogUI();
     }
     
-    // Show if on spells section
+    // Show only if on spells/karaoke section, hide otherwise
     const currentSection = document.getElementById('sectionSelect')?.value;
     if (currentSection === 'spells') {
       show();
+    } else {
+      hide();
     }
   }
 
@@ -34,7 +36,7 @@ window.BlingusFMCatalog = (function () {
     catalogContainer = document.createElement('div');
     catalogContainer.id = 'blingusFMCatalog';
     catalogContainer.className = 'blingus-fm-catalog';
-    catalogContainer.style.display = 'none';
+    catalogContainer.style.display = 'none'; // Start hidden, show() will reveal on spells tab
     catalogContainer.innerHTML = `
       <div class="blingus-fm-catalog__list" id="blingusFMCatalogList">
         <p class="blingus-fm-catalog__loading">Loading catalog...</p>
