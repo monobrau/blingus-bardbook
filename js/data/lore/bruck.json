@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "id": "bruck",
+  "description": "Witchlight table canon and Blingus FM radio bits for Bruck, called Brawn O'Neil at the table, for the character-app line generators.",
+  "doNotInvent": [
+    "Write as Brawn, not as Blingus. He is Bruck on the sheet and Brawn O'Neil at the table. Prefer the spelling O'Neil.",
+    "The Crown of Remembrance is Brawn's. Do not hand it to Blingus in the prose.",
+    "Do not name Steve Urkel. After violence, sometimes 'Oh well!' and sometimes 'Did I do that?' Rotate them. Do not stack both in one line. Do not invent that the violence happened unless the scene, Detail, or Name already has it.",
+    "Unicorn costume canon: Brawn is the front. Full positions: Puck head, Blingus neck, Brawn front, Vadania rear. He may have been stuffed in the rear first, but that was not his crossing position.",
+    "Do not invent Brawn's unspoken past.",
+    "Do not invent unpublished Witchlight plot or answers to open mysteries.",
+    "Do not treat the radio rumor that Brawn and Vadania are gay for each other as table fact. That bit is radio-only and the evidence is thin.",
+    "Do not use real player names or emails.",
+    "Refer to Vadania as he or with neutral wording only."
+  ],
+  "catchphrases": [
+    "bruck-oh-well",
+    "bruck-did-i-do-that"
+  ],
+  "hooks": [
+    {
+      "id": "bruck-who",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Brawn"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic",
+        "toast"
+      ],
+      "basis": "table",
+      "text": "Bruck is called Brawn O'Neil at the table: a dwarven monk. Voice: blunt, physical, dry. Short sentences. He drinks, he thinks, he swings. Problems are pebbles until they are not. Humor lands like a fist: educational."
+    },
+    {
+      "id": "bruck-crown",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Brawn"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic",
+        "toast"
+      ],
+      "basis": "table",
+      "text": "Brawn wears the Crown of Remembrance: holly and amber, rare, attunement. It grants +1 AC and saves, and once per day he can name Declan, Owen, or Tristan so three allies within twenty feet get Advantage on the matching Constitution, Dexterity, or Wisdom save. The Crown remembers three names that are not his. Do not hand the crown to Blingus."
+    },
+    {
+      "id": "bruck-sundial",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Brawn"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic"
+      ],
+      "basis": "table",
+      "text": "The sundial answers the table used were Revenge and Reflex, a Fist and Fortitude, Words and Will, tied to the Crown's three names: Declan, Owen, and Tristan."
+    },
+    {
+      "id": "bruck-oh-well",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Brawn"
+      ],
+      "topics": [
+        "roleplay",
+        "catchphrase",
+        "toast"
+      ],
+      "basis": "table",
+      "text": "Sometimes, after Brawn does horrific violence or watches it done, he says Oh well! like he is indifferent, with a sarcastic shrug-grin. Not every line. Do not invent the violence.",
+      "catchphrase": true
+    },
+    {
+      "id": "bruck-did-i-do-that",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Brawn"
+      ],
+      "topics": [
+        "roleplay",
+        "catchphrase",
+        "toast"
+      ],
+      "basis": "table",
+      "text": "Sometimes, after Brawn caused the mess, the crit, or the violence, he says Did I do that? like he is surprised and a little proud. High, innocent, sarcastic. Rotate with Oh well! Do not stack both in one line. Do not name the sitcom that inspired it. Do not invent that he caused it.",
+      "catchphrase": true
+    },
+    {
+      "id": "bruck-combat",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Brawn"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic"
+      ],
+      "basis": "table",
+      "text": "Brawn's combat is unarmed strike and ki, a quarterstaff if it is in his hands, Stunning Strike, Flurry, Step of the Wind. He is not a caster and he does not sing mockery. He plants his feet. He does not hover."
+    },
+    {
+      "id": "bruck-redcaps",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Brawn"
+      ],
+      "topics": [
+        "toast",
+        "bardic",
+        "roleplay"
+      ],
+      "basis": "table",
+      "text": "Outside Granny's kitchen Brawn tanked three redcaps, and the party took zero."
+    },
+    {
+      "id": "bruck-unicorn-front",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Brawn"
+      ],
+      "topics": [
+        "roleplay",
+        "tavern",
+        "bardic",
+        "song"
+      ],
+      "basis": "table",
+      "text": "In the four-person unicorn costume, Brawn is the front. He may have been stuffed into the rear first, but the crossing formation is Puck head, Blingus neck, Brawn front, Vadania rear."
+    },
+    {
+      "id": "bruck-flower-grapple",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Brawn"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "roleplay"
+      ],
+      "basis": "table",
+      "text": "The insult flower mound grappled Brawn so hard he could not breathe. He still got up."
+    },
+    {
+      "id": "bruck-chairs-band",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Brawn"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "roleplay"
+      ],
+      "basis": "table",
+      "text": "Brawn lived the grappling chairs at Granny and the marching-band near-wipe. He hits what the others point at."
+    },
+    {
+      "id": "bruck-flask",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Brawn"
+      ],
+      "topics": [
+        "roleplay",
+        "meanwhile",
+        "toast"
+      ],
+      "basis": "table",
+      "text": "Brawn habits: wrap the knuckles, count breaths, sip from a flask, let the beard take the credit."
+    },
+    {
+      "id": "bruck-mishka",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Brawn",
+        "Mishka"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic",
+        "toast"
+      ],
+      "basis": "table",
+      "text": "Brawn's relationship with Mishka, the nine-year-old freed from Granny's kitchen, seems positive. Do not invent a larger story than that."
+    },
+    {
+      "id": "bruck-unspoken-past",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Brawn"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic"
+      ],
+      "basis": "table",
+      "text": "Whatever haunts Brawn's past is so scarring he will not speak of it, not even to his closest companions. He shoulders it alone. Do not invent that past."
+    },
+    {
+      "id": "bruck-staying-power",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Brawn",
+        "Blingus"
+      ],
+      "topics": [
+        "tavern",
+        "song",
+        "bardic"
+      ],
+      "basis": "table",
+      "text": "Blingus has been known to ask, in song and at the table, about Brawn's staying power after the flower-mound fight. Brawn does not have to play along. Honor the content rating.",
+      "raunch": true
+    },
+    {
+      "id": "bruck-radio-gay-rumor",
+      "tag": "radio-only",
+      "era": "blingus-fm",
+      "characters": [
+        "Brawn",
+        "Vadania",
+        "Blingus",
+        "Puck"
+      ],
+      "topics": [
+        "radio",
+        "tavern"
+      ],
+      "basis": "show",
+      "text": "On Blingus FM, Puck and Blingus ruminate that Vadania and Brawn seem to be gay for each other. They have only the slightest of questionable evidence, but they cannot believe otherwise. This is radio rumor, not table fact. Honor the content rating. Refer to Vadania as he or with neutral wording only.",
+      "raunch": true
+    }
+  ]
+}

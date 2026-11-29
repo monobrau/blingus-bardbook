@@ -281,7 +281,7 @@
         'Loomlurch leftovers (unresolved; do not invent answers): jar of moths in Granny\'s bedroom; rocking cradle contents; hinged sealed attic (Granny\'s hand did not open it); mirror trigger word (same kind as Bavlorna\'s; known to exist; never recovered; study books turned to dust in the Bag of Holding). Dollhouse password RumpleClump. Beetle from Granny\'s ashes said Endelyn\'s eclipse rule. Three redcaps outside the kitchen: party took zero; Brawn tanked. Cotton Eye Joe got stuck in everyone\'s head.',
         'Realms: Hither, Thither, and Yon were once one kingdom. A catastrophe sundered them. The ruined causeway in Hither was once in good repair.',
         'Coven: Bavlorna Blightstraw (Hither) still alive, party still needs her yarn. Skabatha defeated. Endelyn Moongrave (Yon) can only be killed during an eclipse; a symbolic eclipse or a drawing of one counts; Lamorna did not confirm further specifics. Tasha is the fourth, adopted sister of Baba Yaga, seen in Loomlurch portraits; believed to be Zybilna. Zybilna is an archfey imprisoned in time at the Palace of Heart\'s Desire. The stolen unicorn horn is the mechanism; recovering Elidon\'s horn is believed to free her.',
-        'Session 3: Will of the Feywild (Beyoncé / Foxy Cleopatra look) needs bog oil for Squirt the Oilcan and sent the party to the unicorn lake. Four-person unicorn costume is required to pass the mist (unicorns only). Brawn took the rear first; Vadania declined, then later took the rear. Insult shambling mound of flowers split into a flower swarm; Puck Careful Fireball. Same green dragon from the jack-in-the-box fled after a poison breath. Lamorna ("Lady of the Lake") on the island; mate Elidon; his stolen horn is the key to freeing Zybilna. Jabberwock prowls the palace and forest; lake mist keeps it off. Amadore the dandelion in Yon may guide to the palace. Palace 2nd-floor library holds Zybilna\'s most valuable tomes; do not invent other rooms. Cloaked figure wearing a horn (real or not, unknown) attacked Lamorna and was KO\'d; Blood-Slick Token found; identity and motive unknown. Hag Eye is in the Bag of Holding; destroying it hurts the remaining coven (extent unknown).',
+        'Session 3: Will of the Feywild (Beyoncé / Foxy Cleopatra look) needs bog oil for Squirt the Oilcan and sent the party to the unicorn lake. Four-person unicorn costume is required to pass the mist (unicorns only). Canonical formation: Puck head, Blingus neck, Brawn front, Vadania rear. Brawn took the rear first; Vadania declined, then later took the rear for the mist crossing. Insult shambling mound of flowers split into a flower swarm; Puck Careful Fireball. Same green dragon from the jack-in-the-box fled after a poison breath. Lamorna ("Lady of the Lake") on the island; mate Elidon; his stolen horn is the key to freeing Zybilna. Jabberwock prowls the palace and forest; lake mist keeps it off. Amadore the dandelion in Yon may guide to the palace. Palace 2nd-floor library holds Zybilna\'s most valuable tomes; do not invent other rooms. Cloaked figure wearing a horn (real or not, unknown) attacked Lamorna and was KO\'d; Blood-Slick Token found; identity and motive unknown. Hag Eye is in the Bag of Holding; destroying it hurts the remaining coven (extent unknown).',
         'Now (lake shore): decide what to do with the unconscious attacker; figure the token; travel to Yon for Amadore; recover Elidon\'s horn; reach the Palace; later Bavlorna and Endelyn. Blingus wanted to bathe (lake removes curses; he is curse-paranoid). Pixies from the whistle watched the swim for sharks. Do not invent the attacker\'s name or that the horn is real.',
         'Crown of Remembrance (Geoe, Brawn attuned): rare wondrous, attunement. Holly boughs, amber stone. +1 AC and saves. 1/day Action: name Declan (CON), Owen (DEX), or Tristan (WIS); three allies within twenty feet get Advantage on that next save before the start of Brawn\'s next turn.',
         'Riddle of Fortitude (Declan): Stand at his altar, remember my friend. He never faltered ere his end. In memory of Declan\'s name, we shall play a riddle game. What cannot be thrown when opened, what only may land when closed? What should not be given easily, and often strikes the nose?',
@@ -463,7 +463,7 @@
         'Party of Blingus the Wayfarer (Witchlight / Prismeer). Bo is an NPC who brought the party together, not a PC. Do not invent unpublished module plot.',
         'Opening rumor he heard: Zybilna (Zilbana / Fairy Godmother) is frozen in time.',
         'Crown of Remembrance is his. Sundial answers the table used: Revenge / Reflex, a Fist / Fortitude, Words / Will. Lived the grappling chairs at Granny and the marching-band near-wipe.',
-        'Session 3: tanked three redcaps, party took zero. First one stuffed in the unicorn-costume rear. Grappled and could not breathe vs the insult flower mound. After violence: "Oh well!" or "Did I do that?" Lamorna, Elidon\'s horn, Amadore, unconscious cloaked attacker on the shore. Do not invent unpublished Witchlight.',
+        'Session 3: tanked three redcaps, party took zero. Front of the unicorn costume (Puck head, Blingus neck, Brawn front, Vadania rear; stuffed in the rear first, then moved when Vadania took it). Grappled and could not breathe vs the insult flower mound. After violence: "Oh well!" or "Did I do that?" Lamorna, Elidon\'s horn, Amadore, unconscious cloaked attacker on the shore. Do not invent unpublished Witchlight.',
       ]),
     });
   }
@@ -842,7 +842,7 @@
 
   const SESSION3_VADANIA_NOTE = 'Session 3: declined the unicorn-costume rear at first, then took it for the lake mist. Fumbled the flower-mound fight and redeemed it with the bow. Lamorna, Elidon\'s horn, Amadore, unconscious cloaked attacker on the shore.';
 
-  const SESSION3_BRUCK_NOTE = 'Session 3: tanked three redcaps, party took zero. First in the unicorn-costume rear. Grappled by the insult flower mound. After violence: "Oh well!" or "Did I do that?"';
+  const SESSION3_BRUCK_NOTE = 'Session 3: tanked three redcaps, party took zero. Front of the unicorn costume (Puck head, Blingus neck, Brawn front, Vadania rear; stuffed in the rear first, then moved when Vadania took it). Grappled by the insult flower mound. After violence: "Oh well!" or "Did I do that?"';
 
   const SESSION3_PUCK_NOTE = 'Session 3: intimidated the ragdoll by threatening Granny\'s unconscious head. Careful Fireball on the flower mound. Witch Bolt as the green dragon fled. Unicorn costume head.';
 
@@ -860,7 +860,7 @@
     } else if (who === 'vadania') {
       next = ensureNoteBeat(next, /unicorn-costume rear/, SESSION3_VADANIA_NOTE);
     } else if (who === 'bruck') {
-      next = ensureNoteBeat(next, /unicorn-costume rear/, SESSION3_BRUCK_NOTE);
+      next = ensureNoteBeat(next, /unicorn.*costume|tanked three redcaps/, SESSION3_BRUCK_NOTE);
     } else if (who === 'puck') {
       next = ensureNoteBeat(next, /Careful Fireball|Careful Spell Fireball/, SESSION3_PUCK_NOTE);
     }
