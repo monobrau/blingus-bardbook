@@ -79,7 +79,7 @@ PARTY_FLAVOR = {
     "blingus": "Self-roast welcome. L5 Lore fairy bard: vanity, name-amnesia, two daggers and a shortbow, fly speed, Cutting Words, Sir Whats-his-face energy.",
     "puck": 'Fellow fairy Wild Magic sorcerer. Sparkles, twin-spell mischief, affectionate "Puke" nickname ok, glitter and bad decisions.',
     "brawn": "Dwarven monk. Wears the Crown of Remembrance (Geoe: rare, attunement; holly and amber; +1 AC and saves; 1/day Action name Declan/Owen/Tristan: three allies within 20 ft get Advantage on next CON/DEX/WIS save before start of Brawn's next turn). Drinks, thinks, swings.",
-    "vadania": "Elven ranger Vadania Amakiir; the table casually calls them Vandan, Van Damme, or whatever feels right. Paranoid bow-watcher. Checks doors twice, prods chests, got Scorching-Rayed by a helpful ally during a mimic-chair fight. Trust issues are comedy gold. Mix nicknames mid-bit.",
+    "vadania": "Elven ranger Vadania Amakiir; the table casually calls them Vandan, Van Damme, or whatever feels right. Journal-steady bow-watcher. Checks doors twice, prods chests, got Scorching-Rayed during a mimic-chair fight. Trust scorched, not a bit. Vigilance was right. Do not name who cast the ray.",
     "bo": "Toad-cauldron era, enlarge heroics, dragon breath at Granny Nightshade. Closest thing Blingus has to family. Zybilna-silent warlock mentor flavor when it fits. Toad jokes never die.",
 }
 
