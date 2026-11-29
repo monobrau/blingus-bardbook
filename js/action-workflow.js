@@ -180,7 +180,7 @@
 
   const OUTCOME_MODS = [
     { id: 'roleplay', label: '🎭 Roleplay', group: 'scene', hint: 'You chose to do something. A directed beat, not a speech. Use when you know what you are attempting.' },
-    { id: 'meanwhile', label: '🧚 Meanwhile', group: 'scene', hint: 'The DM asked what you are doing and you froze. An idle habit already in progress. Not a useful job.' },
+    { id: 'meanwhile', label: '👀 Meanwhile', group: 'scene', hint: 'The DM asked what you are doing and you froze. An idle habit already in progress. Not a useful job.' },
     { id: 'spell', label: '✨ Spell', group: 'scene', hint: 'You are casting the named spell on purpose. Not a skill check and not a weapon crit.' },
     { id: 'hit', label: '⚔️ Crit Hit', group: 'scene', hint: 'The crit landed. Narrate the hit on the target.' },
     { id: 'fail', label: '💥 Crit Fail', group: 'scene', hint: 'The crit fumbled. Narrate it going wrong.' },
@@ -193,13 +193,13 @@
     { id: 'focus', label: '👊 Focus', group: 'speech', hint: 'Monk ki spend: Flurry, Stunning Strike, Patient Defense, or Step of the Wind. Not a spell and not a pep talk.' },
     { id: 'surge', label: '🌀 Wild Surge', group: 'speech', hint: 'The weave pops. Use when Wild Magic is in play. Do not invent a full surge table unless the spark jumped.' },
     { id: 'insult', label: '💬 Insult', group: 'speech', hint: 'A witty jab. Not Vicious Mockery and not Cutting Words.' },
-    { id: 'compliment', label: '💬 Compliment', group: 'speech', hint: 'Warm praise in this character\'s voice. Not a toast and not a flirt.' },
+    { id: 'compliment', label: '💐 Compliment', group: 'speech', hint: 'Warm praise in this character\'s voice. Not a toast and not a flirt.' },
     { id: 'toast', label: '🥂 Toast', group: 'speech', hint: 'Glass up. A speakable toast for a person, win, place, or the dead. Not a compliment-only line.' },
-    { id: 'motivation', label: '📣 Motivational Speech', group: 'speech', hint: 'Pep talk or rally energy to the table. Not Battle Cry, not Inspiration spend, not cinematic Rally.' },
-    { id: 'introduction', label: '🎭 Chaucer Intro', group: 'speech', hint: 'Ornate herald presentation. Use to introduce someone. Not Showtime.' },
-    { id: 'feyGambit', label: '🧚 Fey Gambit', group: 'speech', hint: 'Bluff that fairy custom binds them: rule of three, reciprocity, true name, or octave. Selling mystique, not confirmed law.' },
+    { id: 'motivation', label: '💪 Motivational Speech', group: 'speech', hint: 'Pep talk or rally energy to the table. Not Battle Cry, not Inspiration spend, not cinematic Rally.' },
+    { id: 'introduction', label: '📜 Chaucer Intro', group: 'speech', hint: 'Ornate herald presentation. Use to introduce someone. Not Showtime.' },
+    { id: 'feyGambit', label: '🍄 Fey Gambit', group: 'speech', hint: 'Bluff that fairy custom binds them: rule of three, reciprocity, true name, or octave. Selling mystique, not confirmed law.' },
     { id: 'paulHarvey', label: '📻 Paul Harvey', group: 'speech', hint: 'Radio recap closer. And now you know the rest of the story. Table-known beats only.' },
-    { id: 'productPlacement', label: '📺 Product Placement', group: 'speech', hint: 'Sudden sincere sponsor read. A brand plug, not an infomercial and not Paul Harvey.' },
+    { id: 'productPlacement', label: '🛍️ Product Placement', group: 'speech', hint: 'Sudden sincere sponsor read. A brand plug, not an infomercial and not Paul Harvey.' },
     { id: 'infomercial', label: '📣 Infomercial', group: 'speech', hint: 'But wait, there is more. Operators standing by. Pitch voice. Not Product Placement.' },
     { id: 'wrongSoundtrack', label: '🎵 Wrong Soundtrack', group: 'speech', hint: 'Starts the wrong genre for this moment and will not apologize.' },
     { id: 'pharmaAd', label: '💊 Pharma Ad', group: 'speech', hint: 'Warm benefit pitch, then a deadpan side-effect rattle from the real spell or item.' },
@@ -211,7 +211,7 @@
     { id: 'showtime', label: '🎪 Showtime', group: 'speech', hint: 'Opens a performance and introduces himself to the actual audience. Not a Chaucer intro.' },
     { id: 'closer', label: '🌙 Closer', group: 'speech', hint: 'Good-night / walk-off. Opposite of Showtime.' },
     { id: 'inspiration', label: '🎲 Inspiration', group: 'speech', hint: 'Spend a Bardic Inspiration die. Spoken line to the named recipient. Not Motivational Speech and not Cutting Words.' },
-    { id: 'songOfRest', label: '🎵 Song of Rest', group: 'speech', hint: 'Short-rest recovery song. Not a Meanwhile tune-up.' },
+    { id: 'songOfRest', label: '🛌 Song of Rest', group: 'speech', hint: 'Short-rest recovery song. Not a Meanwhile tune-up.' },
     { id: 'storytime', label: '📖 Storytime', group: 'speech', hint: 'Invent a tale and tell it. Not Previously On, not Paul Harvey, not Showtime.' },
     { id: 'healBuff', label: '💚 Heal / Buff', group: 'speech', hint: 'Verbal component for Healing Word or a named buff. One breath in battle.' },
     { id: 'flirt', label: '💋 Flirt', group: 'speech', hint: 'Pickup, dedication, or across-the-room line. Not a Compliment.' },
@@ -224,6 +224,18 @@
     { id: 'previouslyOn', label: '📺 Previously On', group: 'speech', hint: 'Season recap. Table-known beats only. No unpublished spoilers.' },
     { id: 'natureDoc', label: '🌿 Nature Doc', group: 'speech', hint: 'Hushed wildlife narration. The party or mark is the footage.' },
   ];
+
+  /** Spoken-line sections on the picker (A-Z inside each). Unlisted ids land in Odd jobs. */
+  const SPEECH_SUBGROUPS = [
+    { id: 'combat', label: 'Combat & class', ids: ['mockery', 'cuttingWords', 'trailCall', 'focus', 'surge', 'battleCry', 'rally', 'healBuff', 'inspiration', 'downed'] },
+    { id: 'social', label: 'Social', ids: ['insult', 'compliment', 'flirt', 'toast', 'motivation', 'feyGambit', 'eulogy'] },
+    { id: 'stage', label: 'Show & stage', ids: ['showtime', 'closer', 'introduction', 'troyMcClure', 'standup', 'roast', 'storytime', 'songOfRest'] },
+    { id: 'tv', label: 'TV & radio bits', ids: ['paulHarvey', 'productPlacement', 'infomercial', 'pharmaAd', 'confessional', 'cliffhanger', 'previouslyOn', 'natureDoc', 'wrongSoundtrack'] },
+    { id: 'odd', label: 'Odd jobs', ids: ['yelpReview', 'graffiti', 'travelBanter'] },
+  ];
+  const RECENT_MAX = 6;
+  const PICK_MEMORY_KEY = 'blingusOutcomePickV1';
+  const PICK_RECENT_KEY = 'blingusOutcomeRecentV1';
 
   const BATTLE_LINE_COUNT = 5;
   const ROLEPLAY_LINE_COUNT = 5;
@@ -280,7 +292,7 @@
       section: 'outcomes',
       category: 'feyGambits',
       metaLabel: 'Fey Gambit',
-      modalPrefix: '🧚',
+      modalPrefix: '🍄',
     },
     insult: {
       section: 'outcomes',
@@ -292,7 +304,7 @@
       section: 'outcomes',
       category: 'compliments',
       metaLabel: 'Compliment',
-      modalPrefix: '💬',
+      modalPrefix: '💐',
     },
     toast: {
       section: 'outcomes',
@@ -304,13 +316,13 @@
       section: 'outcomes',
       category: 'motivations',
       metaLabel: 'Motivational Speech',
-      modalPrefix: '📣',
+      modalPrefix: '💪',
     },
     introduction: {
       section: 'outcomes',
       category: 'introductions',
       metaLabel: 'Chaucer Introduction',
-      modalPrefix: '🎭',
+      modalPrefix: '📜',
     },
     paulHarvey: {
       section: 'outcomes',
@@ -322,7 +334,7 @@
       section: 'outcomes',
       category: 'productPlacement',
       metaLabel: 'Product Placement',
-      modalPrefix: '📺',
+      modalPrefix: '🛍️',
     },
     infomercial: {
       section: 'outcomes',
@@ -418,7 +430,7 @@
       section: 'outcomes',
       category: 'songOfRest',
       metaLabel: 'Song of Rest',
-      modalPrefix: '🎵',
+      modalPrefix: '🛌',
     },
     storytime: {
       section: 'outcomes',
@@ -971,8 +983,8 @@
     return ({
       bard: '🧚 Meanwhile',
       ranger: '🌲 Meanwhile',
-      monk: '👊 Meanwhile',
-      sorcerer: '🌀 Meanwhile',
+      monk: '🧘 Meanwhile',
+      sorcerer: '🕯️ Meanwhile',
     }[speakerClassKey()] || '👀 Meanwhile');
   }
 
@@ -1352,13 +1364,66 @@
       section = 'outcomes';
     }
     activeSection = section;
-    // Fresh wizard each time you open Outcomes.
+    // Fresh wizard each time you open Outcomes, starting from this character's last picks.
     resetWizardState();
+    restorePickMemory();
     if (window.OutcomeGenerate?.clearLastResult) {
       window.OutcomeGenerate.clearLastResult();
     }
     renderPanel();
     notifyChange();
+  }
+
+  function memoryCharacterId() {
+    const id = window.OutcomeGenerate?.personalityId?.() || speakerCharacterId() || 'blingus';
+    return String(id).toLowerCase();
+  }
+
+  function readPickMemory() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(PICK_MEMORY_KEY + ':' + memoryCharacterId()) || 'null');
+      return raw && typeof raw === 'object' ? raw : {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function readRecentPicks() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(PICK_RECENT_KEY + ':' + memoryCharacterId()) || '[]');
+      return Array.isArray(raw) ? raw.filter((id) => typeof id === 'string').slice(0, RECENT_MAX) : [];
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function rememberPick(pace, outcomeMod) {
+    if (activeSection !== 'outcomes') return;
+    const who = memoryCharacterId();
+    try {
+      localStorage.setItem(PICK_MEMORY_KEY + ':' + who, JSON.stringify({ pace: pace || null, outcomeMod: outcomeMod || null }));
+      if (outcomeMod) {
+        const recent = [outcomeMod].concat(readRecentPicks().filter((id) => id !== outcomeMod)).slice(0, RECENT_MAX);
+        localStorage.setItem(PICK_RECENT_KEY + ':' + who, JSON.stringify(recent));
+      }
+    } catch (e) {
+      // Storage full or blocked: the picker still works, it just forgets.
+    }
+  }
+
+  /** Put back this character's last battle/roleplay choice and outcome type. */
+  function restorePickMemory() {
+    if (activeSection !== 'outcomes') return;
+    const saved = readPickMemory();
+    if (!saved.pace || !MODS_BY_PACE[saved.pace]) return;
+    state.pace = saved.pace;
+    expandedStep = 'outcome';
+    const mod = saved.outcomeMod;
+    if (mod && getOutcomeModsForSection().some((m) => m.id === mod)) {
+      state.outcomeMod = mod;
+      state.targets = (mod === 'mockery' || mod === 'cuttingWords') ? ['enemy'] : ['any'];
+      state.targets = sanitizeTargets(state.outcomeMod, state.targets);
+    }
   }
 
   function resetWizardState() {
@@ -2106,6 +2171,9 @@
     if (window.OutcomeGenerate?.clearLastResult) {
       window.OutcomeGenerate.clearLastResult();
     }
+    if (changingPace || changingOutcome) {
+      rememberPick(state.pace, state.outcomeMod);
+    }
     const advanceKeys = ['pace', 'outcomeMod', 'setting', 'location', 'attackType', 'subtype', 'castResult'];
     if (advanceKeys.some((key) => Object.prototype.hasOwnProperty.call(partial, key))) {
       advanceExpandedStep();
@@ -2316,7 +2384,7 @@
     }
   }
 
-  function renderChip(container, { id, label, active, disabled, onClick, title, manage }) {
+  function renderChip(container, { id, label, active, disabled, onClick, title, manage, tooltip = true }) {
     const chip = document.createElement('button');
     chip.type = 'button';
     chip.className = 'chip chip--pill'
@@ -2328,7 +2396,7 @@
     if (disabled) {
       chip.disabled = true;
       chip.title = title || 'Not applicable for this outcome type';
-    } else if (title) {
+    } else if (title && tooltip) {
       chip.title = title;
       chip.setAttribute('data-tooltip', title);
     }
@@ -2855,46 +2923,84 @@
     const mods = getOutcomeModsForSection();
     const sceneMods = mods.filter((m) => m.group !== 'speech');
     const speechMods = mods.filter((m) => m.group === 'speech');
+    const modById = new Map(mods.map((m) => [m.id, m]));
+    const plainLabel = (m) => String(m.label || '').replace(/^[^A-Za-z0-9]+/, '').trim();
+    const byLabel = (a, b) => plainLabel(a).localeCompare(plainLabel(b));
+    let descEl = null;
 
-    function appendOutcomeGroup(label, groupMods) {
-      if (!groupMods.length) return;
-      const block = document.createElement('div');
-      block.className = 'workflow__outcome-group';
-      const heading = document.createElement('div');
-      heading.className = 'workflow__scene-group-label';
-      heading.textContent = label;
-      block.appendChild(heading);
+    function describe(mod) {
+      if (!descEl) return;
+      const shown = mod || modById.get(state.outcomeMod);
+      descEl.hidden = !shown;
+      descEl.textContent = shown ? `${shown.label}: ${shown.hint || ''}` : '';
+    }
+
+    function appendChips(parent, groupMods, ariaLabel) {
       const chips = document.createElement('div');
       chips.className = 'chips chips--pills';
       chips.setAttribute('role', 'group');
-      chips.setAttribute('aria-label', label);
+      chips.setAttribute('aria-label', ariaLabel);
       groupMods.forEach((mod) => {
         renderChip(chips, {
           id: mod.id,
           label: mod.label,
           active: state.outcomeMod === mod.id,
           title: mod.hint || '',
+          tooltip: false,
           onClick: () => setState({ outcomeMod: mod.id }),
         });
+        const chip = chips.lastElementChild;
+        if (chip) {
+          chip.addEventListener('mouseenter', () => describe(mod));
+          chip.addEventListener('mouseleave', () => describe(null));
+          chip.addEventListener('focus', () => describe(mod));
+          chip.addEventListener('blur', () => describe(null));
+        }
       });
-      block.appendChild(chips);
+      parent.appendChild(chips);
+    }
+
+    function appendOutcomeGroup(label, groupMods, { sub = false, extraClass = '' } = {}) {
+      if (!groupMods.length) return null;
+      const block = document.createElement('div');
+      block.className = 'workflow__outcome-group' + (sub ? ' workflow__outcome-group--sub' : '') + (extraClass ? ' ' + extraClass : '');
+      const heading = document.createElement('div');
+      heading.className = sub ? 'workflow__outcome-sublabel' : 'workflow__scene-group-label';
+      heading.textContent = label;
+      block.appendChild(heading);
+      appendChips(block, groupMods, label);
       outcomeEl.appendChild(block);
+      return block;
+    }
+
+    const recentMods = readRecentPicks().map((id) => modById.get(id)).filter(Boolean);
+    if (recentMods.length) {
+      appendOutcomeGroup('Recent', recentMods, { extraClass: 'workflow__outcome-group--recent' });
     }
 
     if (speechMods.length && sceneMods.length) {
       appendOutcomeGroup('Scene outcomes', sceneMods);
-      appendOutcomeGroup('Spoken lines', speechMods);
-    } else {
-      mods.forEach((mod) => {
-        renderChip(outcomeEl, {
-          id: mod.id,
-          label: mod.label,
-          active: state.outcomeMod === mod.id,
-          title: mod.hint || '',
-          onClick: () => setState({ outcomeMod: mod.id }),
-        });
+      const heading = document.createElement('div');
+      heading.className = 'workflow__scene-group-label workflow__outcome-spoken-label';
+      heading.textContent = 'Spoken lines';
+      outcomeEl.appendChild(heading);
+      const known = new Set();
+      SPEECH_SUBGROUPS.forEach((group) => {
+        const ids = new Set(group.ids);
+        group.ids.forEach((id) => known.add(id));
+        appendOutcomeGroup(group.label, speechMods.filter((m) => ids.has(m.id)).sort(byLabel), { sub: true });
       });
+      const leftovers = speechMods.filter((m) => !known.has(m.id)).sort(byLabel);
+      if (leftovers.length) appendOutcomeGroup('More', leftovers, { sub: true });
+    } else {
+      appendChips(outcomeEl, mods, 'Outcome type');
     }
+
+    descEl = document.createElement('div');
+    descEl.className = 'workflow__outcome-desc';
+    descEl.setAttribute('aria-live', 'polite');
+    outcomeEl.appendChild(descEl);
+    describe(null);
 
     const showScene = Boolean(state.outcomeMod);
     if (sceneStepEl) sceneStepEl.hidden = !showScene;
@@ -3095,8 +3201,9 @@
 
     bindStepSummaries();
 
-    // Wizard starts blank — user answers questions top to bottom.
+    // Wizard starts from this character's last pace and outcome type, if any.
     resetWizardState();
+    restorePickMemory();
     if (!window.__blingusMoodListenerBound) {
       const onSessionSettingChange = (e) => {
         if (window.OutcomeGenerate?.clearLastResult) {
@@ -3128,6 +3235,10 @@
           window.OutcomeGenerate.clearLastResult();
         }
         window.OutcomeGenerate?.renderMoodChips?.();
+        if (activeSection === 'outcomes' && !state.setting) {
+          resetWizardState();
+          restorePickMemory();
+        }
         renderPanel();
         notifyChange();
       });

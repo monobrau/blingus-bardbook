@@ -195,8 +195,8 @@ $partyRoster = [
 
 /** Table-known hooks only (from session notes). No unrevealed module spoilers. */
 $partyFlavorByKey = [
-    'blingus' => 'Self-roast welcome. L5 Lore fairy bard: vanity, name-amnesia, two daggers and a shortbow, fly speed, Cutting Words, Sir Whats-his-face energy. Fairy-twin insult bit with Puck: they often impersonate each other and say nasty, perverted things about "themselves" in first person. Honor the rating.',
-    'puck' => 'Fellow fairy Wild Magic sorcerer. Sparkles, twin-spell mischief, affectionate "Puke" nickname ok, glitter and bad decisions. Named Witchlight Monarch at the carnival. Flew up with Blingus to Sir Talavar. Do not invent that he cast the Loomlurch Scorching Ray. Fairy-twin insult bit with Blingus: they often impersonate each other and say nasty, perverted things about "themselves" in first person. Honor the rating.',
+    'blingus' => 'Self-roast welcome. L5 Lore fairy bard: vanity, name-amnesia, two daggers and a shortbow, fly speed, Cutting Words, Sir Whats-his-face energy. Fairy-twin insult bit with Puck: they often impersonate each other in first person. The impersonation stays. How nasty it gets follows the content rating, and how comic it gets follows the humor slider.',
+    'puck' => 'Fellow fairy Wild Magic sorcerer. Sparkles, twin-spell mischief, affectionate "Puke" nickname ok, glitter and bad decisions. Named Witchlight Monarch at the carnival. Flew up with Blingus to Sir Talavar. Do not invent that he cast the Loomlurch Scorching Ray. Fairy-twin insult bit with Blingus: they often impersonate each other in first person. The impersonation stays. How nasty it gets follows the content rating, and how comic it gets follows the humor slider.',
     'brawn' => 'Dwarven monk. Wears the Crown of Remembrance (Geoe: rare, attunement; holly and amber; +1 AC and saves; 1/day Action name Declan/Owen/Tristan: three allies within 20 ft get Advantage on next CON/DEX/WIS save before start of Brawn\'s next turn). Sundial answers the table used: Revenge / Reflex, a Fist / Fortitude, Words / Will. Drinks, thinks, swings. Lived the grappling chairs and the marching-band near-wipe. After violence he did or watched: sometimes "Oh well!" (indifferent shrug-grin), sometimes "Did I do that?" (innocent-proud). Do not name Urkel. Do not invent the violence.',
     'vadania' => 'Elven ranger Vadania Amakiir; the table casually calls them Vandan, Van Damme, or whatever feels right. Journal-steady bow-watcher. Checks doors twice, prods chests, got Scorching-Rayed during a mimic-chair fight. Trust scorched, not a bit. Vigilance was right. Do not name who cast the ray.',
     'bo' => 'NPC who brought the party together, not a player character. Toad-cauldron era, enlarge heroics, dragon breath at Granny Nightshade. Mentor. Closest thing Blingus has to family. Zybilna-silent warlock flavor when it fits. Toad jokes never die.',
@@ -387,14 +387,14 @@ $castResultNote = $castResult === 'success'
 
 $ratingGuides = [
     'g' => $isBlingus
-        ? 'CONTENT RATING G (ACTIVE, overrides mood and party-raunch for adult content): All-ages family table. No sexual content, no innuendo, no crude slang, no graphic gore. Violence stays cartoon slapstick. Keep Blingus theatrical and funny without dirty jokes. A "lewd" mood at G is playful charm only.'
-        : 'CONTENT RATING G (ACTIVE, overrides mood and party-raunch for adult content): All-ages family table. No sexual content, no innuendo, no crude slang, no graphic gore. Violence stays cartoon slapstick. Stay funny in THIS character\'s voice without dirty jokes. A "lewd" mood at G is playful charm only.',
-    'pg' => 'CONTENT RATING PG (ACTIVE, overrides mood and party-raunch for adult content): Mild adventure table. Light language (darn, heck, occasional damn). The faintest wink of innuendo is the ceiling. No explicit sex, no graphic anatomy, no bedroom jokes. Violence stays PG action.',
-    'pg-13' => 'CONTENT RATING PG-13 (ACTIVE, overrides mood and party-raunch for adult content): Typical teen D&D table. Suggestive innuendo, damn/hell/ass, implied adult situations are fine. No explicit sex acts, no graphic anatomy, no porn-narration. Do not escalate to R.',
-    'r' => 'CONTENT RATING R (ACTIVE): Explicit sexual jokes, strong language, and crude body humor are welcome. Still a funny in-world table line, not a sex scene. Rated R table banter. Do not sanitize to PG-13.',
+        ? 'CONTENT RATING G (ACTIVE): Every line shows a ruder version was stopped, in character. He may say he is trying to keep this family friendly, kid friendly, or puppet-show appropriate. Do not describe or wink at the ruder version. A substitute that is still a sex joke has FAILED, including costume-position jokes, who was in front or behind in a shared costume, hooves or bodies, and a pickup line that still lands. Stop, swap in a ridiculous clean word, or blame the family-friendly version, then finish the outcome in words a kid at the table could repeat. No sexual content, no innuendo, no crude slang, no graphic gore. Violence stays cartoon slapstick. Humor 1 is one plain in-character stop, then the sincere beat. Humor 5 makes a full bit out of keeping it puppet-show appropriate, not out of the dirty joke. Keep the selected mood. The outcome still happens in full.'
+        : 'CONTENT RATING G (ACTIVE): Every line shows a ruder version was stopped, in character. They may say they are trying to keep this family friendly, kid friendly, or puppet-show appropriate. Do not describe or wink at the ruder version. A substitute that is still a sex joke has FAILED, including costume-position jokes, who was in front or behind in a shared costume, hooves or bodies, and a pickup line that still lands. Stop, swap in a ridiculous clean word, or blame the family-friendly version, then finish the outcome in words a kid at the table could repeat. No sexual content, no innuendo, no crude slang, no graphic gore. Violence stays cartoon slapstick. Humor 1 is one plain in-character stop, then the sincere beat. Humor 5 makes a full bit out of keeping it puppet-show appropriate, not out of the dirty joke. Keep the selected mood. The outcome still happens in full.',
+    'pg' => 'CONTENT RATING PG (ACTIVE): Almost allowed to say it, then they behave. Light language (darn, heck, an occasional damn). One faint wink is the ceiling, and it must stay faint. No bedroom jokes, no graphic anatomy, and no whole bit about the censor. Violence stays PG action. This rating caps vocabulary only. Keep the selected mood.',
+    'pg-13' => 'CONTENT RATING PG-13 (ACTIVE): Teen table. Suggestive innuendo, damn/hell/ass, and implied adult situations are fine. No explicit sex acts, no graphic anatomy, no porn-narration, and no Treasure Haul item filth. Do not escalate to R. This rating caps vocabulary only. Keep the selected mood.',
+    'r' => 'CONTENT RATING R (ACTIVE): Explicit sexual jokes, strong language, and crude body humor are welcome. Still a funny table line, not a sex scene, and not a verse of filthy magic-item names. Do not sanitize to PG-13. Do not climb to X. This rating caps vocabulary only. Keep the selected mood.',
     'x' => $isBlingus
-        ? 'CONTENT RATING X (ACTIVE): No ceiling. Graphic sexual content, filthy language, explicit acts, NC-17. Still characterful Blingus, not a medical manual. Do not sanitize or fade to black.'
-        : 'CONTENT RATING X (ACTIVE): No ceiling. Graphic sexual content, filthy language, explicit acts, NC-17. Still this character, not a medical manual. Do not sanitize or fade to black.',
+        ? 'CONTENT RATING X (ACTIVE): Match the explicitness of the Treasure Haul karaoke song and stop there. Crude sexual slang and filthy joke-names are welcome, the way that song names a plus-four cock ring, a staff of sexual healing, or a horn of ass blasting, as comedy, loot, or a sung bit. Explicit words are the joke. Still Blingus, not a described sex scene, not porn narration, and not a medical manual. Do not go past Treasure Haul. Do not fade to black. Do not sanitize down to R. This rating caps vocabulary only. Keep the selected mood.'
+        : 'CONTENT RATING X (ACTIVE): Match the explicitness of the Treasure Haul karaoke song and stop there. Crude sexual slang and filthy joke-names are welcome, the way that song names a plus-four cock ring, a staff of sexual healing, or a horn of ass blasting, as comedy, loot, or a sung bit. Explicit words are the joke. Still this character, not a described sex scene, not porn narration, and not a medical manual. Do not go past Treasure Haul. Do not fade to black. Do not sanitize down to R. This rating caps vocabulary only. Keep the selected mood.',
 ];
 
 $ratingBlock = '';
@@ -407,8 +407,9 @@ if ($rating !== '') {
 CONTENT RATING (mandatory for every line in this batch):
 Rating: {$ratingNote}
 {$ratingGuide}
-- Honor this rating even if mood is lewd, flirty, or petty, and even if the subject is a party member.
+- Honor this rating even if the mood is lewd, flirty, or petty, and even if the subject is a party member.
 - Do not exceed this rating. Do not ignore it.
+- Do not let this rating replace the CURRENT MOOD or the HUMOR SLIDER. Mood stays. Humor stays. Only how dirty the words may be changes.
 RATE;
 }
 
@@ -417,7 +418,9 @@ $humorGuides = [
     2 => 'HUMOR 2 (Dry): Small smirk only. Underplayed. The joke is a raised eyebrow, not a bit.',
     3 => 'HUMOR 3 (Table): Normal table wit. Funny without a forced punchline.',
     4 => 'HUMOR 4 (Big swing): Commit to the joke. Bigger gestures, clearer punch.',
-    5 => 'HUMOR 5 (Full bit): The joke is the point. A 3-foot fairy may deliver Pelennor oratory. Do not quote movie speeches.',
+    5 => $isBlingus
+        ? 'HUMOR 5 (Full bit): The joke is the point. A 3-foot fairy may deliver Pelennor oratory. Do not quote movie speeches. Stay Blingus.'
+        : 'HUMOR 5 (Full bit): The joke is the point. Go big in THIS character\'s own voice. Do not become a different character and do not quote movie speeches.',
 ];
 $humorGuide = $humorGuides[$humor];
 $humorBlock = <<<HUMO
@@ -425,9 +428,24 @@ $humorBlock = <<<HUMO
 HUMOR SLIDER (mandatory comic intensity for every line in this batch):
 Level: {$humor}
 {$humorGuide}
-- Mood picks the emotional register. Humor picks how hard the joke swings. Rating still caps adultness.
-- Do not ignore this slider.
+- Mood picks the emotional register. Humor picks how hard the joke swings. Rating only caps how adult the words may be.
+- Do not ignore this slider. Do not let the rating or the mood pick a different comic intensity.
+- Humor 1 stays sincere even at X. At G, humor 1 stops once, in character, then does the outcome. At G, humor 5 builds the bit out of the clean substitute. Do not skip the stop just because the outcome is not sexual. X does not force a bigger joke.
 HUMO;
+
+$precedenceBlock = <<<'KEEP'
+
+THESE CHOICES DO NOT REPLACE EACH OTHER:
+- Outcome type is what the line is. Situation / intent, when set, picks the beat inside that type. It does not change the place, the speaker, the mood, the humor, or the rating.
+- Scene, indoors or outdoors, weather, lighting, and environment tags are the place. Do not move the scene.
+- The active character speaks. Name / subject and target focus are who the line is about. Do not swap the speaker for the subject.
+- Detail, attack type, spell kind, and the saving-throw result are the mechanical beat. Do not swap the weapon, spell, or roll.
+- Mood is the emotion. Humor is how hard the joke swings. Rating is only how adult the words may be.
+- Personality, party flavor, fairy-twin bits, graffiti, and song parody do not raise the rating, change the mood, or change the humor level.
+- Pace sets length, except when that outcome itself says one breath even out of battle. In battle, the short length wins over longer speech defaults.
+- Yelp stars are the score for a Yelp review. Do not invent a different count.
+- The spoken line never uses the names of these settings. No letter grades, no sliders, no chips, and no control words from these instructions. If the character mentions holding back, use ordinary words such as family friendly, kid friendly, or puppet-show appropriate.
+KEEP;
 
 $partyModeBlock = '';
 $partySubjectNote = 'no';
@@ -438,8 +456,8 @@ if ($isPartySubject && $name !== '') {
     $partyAdult = $rating !== ''
         ? "- Adultness comes from the CONTENT RATING above, not from this party block. Do not escalate past that rating just because the subject is a PC.\n"
         : ($isBlingus
-            ? "- This table wants exceptionally raunchy, adult, filthy humor aimed at fellow PCs.\n- Lean hard into crude sexual innuendo, explicit jokes, bedroom/body humor, and shameless double entendres in Blingus's theatrical voice.\n- Do not sanitize, soften, or keep it PG-13. Rated R to NC-17 table banter is expected and welcome.\n"
-            : "- This table wants exceptionally raunchy, adult, filthy humor aimed at fellow PCs.\n- Lean hard into crude sexual innuendo, explicit jokes, bedroom/body humor, and shameless double entendres in THIS character's voice.\n- Do not sanitize, soften, or keep it PG-13. Rated R to NC-17 table banter is expected and welcome.\n");
+            ? "- No content rating chip is set, so party-subject vocabulary defaults to R table banter in Blingus's voice.\n- The CURRENT MOOD still picks the emotion. The HUMOR SLIDER still picks how hard it swings. Do not turn a Straight or Soft line into a sex joke just because the subject is a PC.\n- Do not climb to X unless the rating chip is X.\n"
+            : "- No content rating chip is set, so party-subject vocabulary defaults to R table banter in THIS character's voice.\n- The CURRENT MOOD still picks the emotion. The HUMOR SLIDER still picks how hard it swings. Do not turn a Straight or Soft line into a sex joke just because the subject is a PC.\n- Do not climb to X unless the rating chip is X.\n");
     $stayAs = $isBlingus ? 'Blingus' : 'this character';
     $partyModeBlock = <<<PARTYMODE
 
@@ -546,7 +564,7 @@ if ($outcome === 'mockery') {
 } elseif ($outcome === 'inspiration') {
     $classSpeechRule = '- Inspiration: spoken line when he spends a Bardic Inspiration die. Name is the recipient. Not Motivational Speech and not Cutting Words. First person, speakable. If a Situation chip is set, use THAT spend beat. In battle: one breath. Out of battle: 3-5 sentences.';
 } elseif ($outcome === 'songOfRest') {
-    $classSpeechRule = '- Song of Rest: short-rest recovery song the player can read aloud. Not a Meanwhile tune-up and not Showtime. Soft, stay-down-and-listen. If a Situation chip is set, use THAT rest beat. Out of battle: 3-5 sentences.';
+    $classSpeechRule = '- Song of Rest: short-rest recovery song the player can read aloud. Not a Meanwhile tune-up and not Showtime. The selected mood colors the delivery. Do not replace that mood with generic softness. If a Situation chip is set, use THAT rest beat. Out of battle: 3-5 sentences.';
 } elseif ($outcome === 'storytime') {
     $classSpeechRule = '- Storytime: invent a tale and tell it. These lines ARE the story the player reads aloud. Not Previously On (that recaps what happened), not Paul Harvey (that closes a true recap), not Showtime (that opens a set), not Song of Rest. Opening, a turn, and a moral or punch. If Name is set, the tale is about them or told to them. If a Situation chip is set (Once upon a time, Campfire, Tavern yarn, Tall tale, Cautionary, Bedtime, Excuse, About this place, About the mark, The moral), that is the kind of story. Table-known people may appear as fiction; do not present unpublished Witchlight as fact. In battle: one breath hook. Out of battle: 3-5 sentences that are the tale.';
 } elseif ($outcome === 'healBuff') {
@@ -555,10 +573,10 @@ if ($outcome === 'mockery') {
         : '- Heal / Buff: the verbal component while casting Healing Word or the Detail-named buff, in THIS character\'s voice. One breath. Do not invent a spell not on the sheet or in Detail. If a Situation chip is set, use THAT cast beat.';
 } elseif ($outcome === 'flirt') {
     $classSpeechRule = $isBlingus
-        ? '- Flirt: pickup, dedication, or across-the-room line. Honor the humor slider and content rating. Not a Compliment (that is sincere praise). If a Situation chip is set, use THAT approach. In battle: one breath. Out of battle: 3-5 sentences.'
-        : '- Flirt: pickup, dedication, or across-the-room line in THIS character\'s voice. Honor the humor slider and content rating. Not a Compliment. If a Situation chip is set, use THAT approach. In battle: one breath. Out of battle: 3-5 sentences.';
+        ? '- Flirt: pickup, dedication, or across-the-room line. Honor the humor slider and content rating. At G the flirt stops and the words that follow are actually clean, not the pickup in costume. Not a Compliment (that is sincere praise). If a Situation chip is set, use THAT approach. In battle: one breath. Out of battle: 3-5 sentences.'
+        : '- Flirt: pickup, dedication, or across-the-room line in THIS character\'s voice. Honor the humor slider and content rating. At G the flirt stops and the words that follow are actually clean, not the pickup in costume. Not a Compliment. If a Situation chip is set, use THAT approach. In battle: one breath. Out of battle: 3-5 sentences.';
 } elseif ($outcome === 'graffiti') {
-    $classSpeechRule = '- Graffiti: a written tag, 2-8 words. Not spoken. Rotate was-here, dirty rhymes, cryptic phrases, hearts/arrows, crude invitations. Honor the content rating. If a Situation chip is set, use THAT tag shape. Same length in battle and out.';
+    $classSpeechRule = '- Graffiti: a written tag, 2-8 words. Not spoken. Rotate was-here, cryptic phrases, and hearts/arrows. Dirtiness follows the content rating: at G there is no dirty rhyme and no crude invitation. If a Situation chip is set, use THAT tag shape. Same length in battle and out.';
 } elseif ($outcome === 'travelBanter') {
     $classSpeechRule = $isBlingus
         ? '- Travel Banter: overworld companion bark while walking. Random thought, fun fact (maybe wrong), Gold Box/SSI furniture (Attack or Wait/Flee, party travels), or BG1/2 bark cadence (we should rest, Sword Coast). One breath, 8-18 words. Not Meanwhile, not Nature Doc. Do not quote companion lines verbatim. No BG3 plot. No unpublished Witchlight. If a Situation chip is set, use THAT bark engine.'
@@ -586,7 +604,7 @@ $fairyTwinInsult = (
 $fairyTwinInsultRule = '';
 if ($fairyTwinInsult && in_array($outcome, ['insult', 'roast', 'mockery'], true)) {
     $asWho = ($targetFlavorKey === 'puck') ? 'Puck' : 'Blingus';
-    $fairyTwinInsultRule = "\n- Fairy-twin insult bit (ACTIVE): a lot of the time you two do this. Pretend you ARE {$asWho}. Speak first person as {$asWho} and say nasty, perverted things about \"yourself\" (meaning {$asWho}). Honor the content rating. This is an impersonation roast, not you narrating as yourself.";
+    $fairyTwinInsultRule = "\n- Fairy-twin insult bit (ACTIVE): a lot of the time you two do this. Pretend you ARE {$asWho}. Speak first person as {$asWho}. How nasty the roast gets follows the content rating. How comic it gets follows the humor slider. At G, the impersonation stays clean and does not get perverted. This is an impersonation roast, not you narrating as yourself.";
 }
 $detailKindBySpeaker = [
     'blingus' => 'weapon / bard spell / skill',
@@ -599,9 +617,11 @@ $detailKind = $detailKindBySpeaker[$speakerId] ?? 'weapon / spell / skill';
 $moodNote = $mood !== '' ? $mood : 'playful';
 $moodGuide = $moodPrompt !== ''
     ? $moodPrompt
-    : ($isBlingus
-        ? 'Match a playful theatrical Blingus register unless the outcome type requires otherwise.'
-        : 'Match this character\'s standing personality unless the outcome type requires otherwise.');
+    : ($mood !== ''
+        ? 'Stay in the "' . $mood . '" register for every line. Do not drift into a different mood, and do not fall back to generic playful.'
+        : ($isBlingus
+            ? 'Match a playful theatrical Blingus register unless the outcome type requires otherwise.'
+            : 'Match this character\'s standing personality unless the outcome type requires otherwise.'));
 
 $sheetBlock = '';
 if ($characterBlock !== '') {
@@ -638,7 +658,8 @@ FORCE SONG PARODY MODE (ACTIVE, overrides the occasional parody rule):
 - Still match the requested outcome type exactly. The parody serves the hit, fail, roast, toast, roleplay, or meanwhile beat; it does not replace it.
 - Lean hard on very well-known 80s and 90s rap/hip-hop the whole table would recognize (Jump Around, Ice Ice Baby, U Can't Touch This, Gangsta's Paradise, California Love, Baby Got Back, Mama Said Knock You Out, It's Tricky, Bust a Move, Hip Hop Hooray, Gettin' Jiggy Wit It, Insane in the Brain, Whoomp! There It Is, Regulate, No Diggity, This Is How We Do It, It Takes Two, The Humpty Dance, Informer, Still D.R.E.). Mix in karaoke-classic pop/rock. Avoid deep cuts.
 - Vary the source songs across the batch. Do not reuse the same hook in every line.
-- The joke is the collision: a familiar chorus twisted into this exact table moment, delivered in Blingus's theatrical voice.
+- The joke is the collision: a familiar chorus twisted into this exact table moment, in the active speaker's voice.
+- Still obey the content rating and the humor slider. The parody does not get dirtier or funnier than those settings, and it does not change the mood.
 PARODY;
 }
 
@@ -682,6 +703,9 @@ Mood id: {$moodNote}
 {$moodGuide}
 - Every line must fit this mood. Do not drift into a conflicting emotional register.
 - Mood colors delivery and attitude; it does not change the requested outcome type.
+- The content rating only caps how adult the words may be. It must not replace this mood.
+- At G, keep this mood. The stop stays in character. The humor slider decides whether that stop is one clause or a full clean bit.
+- At X, keep this mood. Treasure Haul is the vocabulary ceiling, not a new emotion and not a funnier joke.
 
 HOUSE RULES:
 - Return ONLY a JSON array of exactly {$count} strings. No markdown fences, no commentary.
@@ -734,6 +758,7 @@ HOUSE RULES:
 {$kitMatchBlock}
 {$ratingBlock}
 {$humorBlock}
+{$precedenceBlock}
 {$partyModeBlock}
 {$forceParodyBlock}
 {$loreBlock}

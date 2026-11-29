@@ -235,6 +235,46 @@
     return node;
   }
 
+  // Group order: Favorites, then categories in their saved order, then any other
+  // named groups as they appear, with Uncategorized last.
+  function orderedGroups(all) {
+    const seen = [];
+    all.forEach((pad) => {
+      if (seen.indexOf(pad.group) === -1) seen.push(pad.group);
+    });
+    const catOrder = (Array.isArray(categories) ? categories.slice() : [])
+      .sort((a, b) => (Number(a.order) || 0) - (Number(b.order) || 0))
+      .map((c) => c && c.name)
+      .filter(Boolean);
+    const rank = (name) => {
+      if (name === 'Favorites') return -1;
+      if (name === 'Uncategorized') return 100000;
+      const i = catOrder.indexOf(name);
+      return i === -1 ? 1000 + seen.indexOf(name) : i;
+    };
+    return seen.sort((a, b) => rank(a) - rank(b));
+  }
+
+  // Collapsed groups are remembered per character in this browser.
+  function collapsedKey(characterId) {
+    return 'blingusSoundboardCollapsedV1:' + (characterId || 'blingus');
+  }
+
+  function readCollapsed(characterId) {
+    try {
+      const list = JSON.parse(localStorage.getItem(collapsedKey(characterId)) || '[]');
+      return Array.isArray(list) ? list.filter((x) => typeof x === 'string') : [];
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function setCollapsed(characterId, name, isCollapsed) {
+    const list = readCollapsed(characterId).filter((x) => x !== name);
+    if (isCollapsed) list.push(name);
+    try { localStorage.setItem(collapsedKey(characterId), JSON.stringify(list)); } catch (e) { /* ignore */ }
+  }
+
   function paint(host, clipsData) {
     if (!host) return;
     lastHost = host;
@@ -295,15 +335,35 @@
     root.appendChild(head);
 
     const all = pads();
-    const groups = [];
-    all.forEach((pad) => {
-      if (groups.indexOf(pad.group) === -1) groups.push(pad.group);
-    });
-    groups.forEach((name) => {
+    const groups = orderedGroups(all);
+    const collapsed = readCollapsed(characterId);
+    groups.forEach((name, groupIndex) => {
+      const members = all.filter((p) => p.group === name);
       const card = el('section', 'sheet-card soundboard__group');
-      card.appendChild(el('h3', 'sheet-card__title', name));
+      const isCollapsed = collapsed.indexOf(name) !== -1;
+      card.classList.toggle('is-collapsed', isCollapsed);
+      const title = el('h3', 'sheet-card__title soundboard__group-title');
+      const toggle = el('button', 'soundboard__group-toggle');
+      toggle.type = 'button';
+      const gridId = 'sb-group-' + characterId + '-' + groupIndex;
+      toggle.setAttribute('aria-controls', gridId);
+      toggle.setAttribute('aria-expanded', isCollapsed ? 'false' : 'true');
+      toggle.appendChild(el('span', 'soundboard__group-chevron', '▾'));
+      toggle.appendChild(el('span', 'soundboard__group-name', name));
+      toggle.appendChild(el('span', 'soundboard__group-count', String(members.length)));
+      title.appendChild(toggle);
+      card.appendChild(title);
       const grid = el('div', 'soundboard__grid');
-      all.filter((p) => p.group === name).forEach((pad) => {
+      grid.id = gridId;
+      if (isCollapsed) grid.hidden = true;
+      toggle.addEventListener('click', () => {
+        const nowCollapsed = !grid.hidden;
+        grid.hidden = nowCollapsed;
+        card.classList.toggle('is-collapsed', nowCollapsed);
+        toggle.setAttribute('aria-expanded', nowCollapsed ? 'false' : 'true');
+        setCollapsed(characterId, name, nowCollapsed);
+      });
+      members.forEach((pad) => {
         const btn = el('button', 'soundboard__pad', '');
         btn.type = 'button';
         btn.setAttribute('data-sound-id', pad.id);
