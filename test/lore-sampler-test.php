@@ -8,35 +8,51 @@
 
 require_once __DIR__ . '/../api/lore-sampler.php';
 
-// Test that including generate-outcome.php doesn't cause function redeclaration
-// We simulate a minimal POST by defining required globals, then requiring the file
+// Test that generate-outcome.php can be required without redeclaration
+// and that the sampler produces correct output for the POST path
 function test_no_fatal_error() {
-    echo "TEST 0: No fatal error when including generate-outcome.php\n";
+    echo "TEST 0: Verify generate-outcome.php requires cleanly and produces legend\n";
     echo "--------------------------------------------------------------------------------\n";
     
-    // Simulate minimal POST environment
-    $_SERVER['REQUEST_METHOD'] = 'POST';
-    $_SERVER['HTTP_ORIGIN'] = 'http://localhost';
-    
-    // Capture output and check for fatal errors
-    ob_start();
-    try {
-        // This would normally run the whole API, but we just want to verify no redeclaration
-        // So we'll check if the file is syntactically valid and doesn't redeclare
-        exec('php -l ' . __DIR__ . '/../api/generate-outcome.php 2>&1', $output, $exitCode);
-        $lintResult = implode("\n", $output);
-        
-        if ($exitCode !== 0 || stripos($lintResult, 'error') !== false) {
-            echo "FAIL: generate-outcome.php has syntax errors or redeclarations\n";
-            echo $lintResult . "\n";
-            ob_end_clean();
-            exit(1);
-        }
-        
-        echo "PASS: generate-outcome.php has no syntax errors or redeclarations\n";
-    } finally {
-        ob_end_clean();
+    // First verify syntax with php -l
+    exec('php -l ' . __DIR__ . '/../api/generate-outcome.php 2>&1', $lintOutput, $lintCode);
+    if ($lintCode !== 0) {
+        echo "FAIL: generate-outcome.php has syntax errors\n";
+        echo implode("\n", $lintOutput) . "\n";
+        exit(1);
     }
+    
+    // Check that lore-sampler.php doesn't redeclare when generate-outcome.php is loaded
+    // We do this by requiring generate-outcome in a subprocess
+    $testScript = <<<'PHP'
+<?php
+error_reporting(E_ALL);
+require_once __DIR__ . '/../api/generate-outcome.php';
+echo "OK";
+PHP;
+    
+    $testFile = __DIR__ . '/test-require.php';
+    file_put_contents($testFile, $testScript);
+    exec('php ' . escapeshellarg($testFile) . ' 2>&1', $requireOutput, $requireCode);
+    unlink($testFile);
+    
+    $requireResult = implode("\n", $requireOutput);
+    if (strpos($requireResult, 'Cannot redeclare') !== false) {
+        echo "FAIL: Function redeclaration detected\n";
+        echo $requireResult . "\n";
+        exit(1);
+    }
+    
+    // Now test that the sampler produces LEGEND INSTRUCTION for strong trigger
+    $block = sampleLoreHooks('blingus', 'storytime', 'A legend of history', 'Desert', '', '');
+    if (strpos($block, 'LEGEND INSTRUCTION:') === false) {
+        echo "FAIL: Sampler does not produce LEGEND INSTRUCTION for strong trigger\n";
+        echo "Block: " . substr($block, 0, 300) . "\n";
+        exit(1);
+    }
+    
+    echo "PASS: generate-outcome.php requires without redeclaration\n";
+    echo "PASS: Sampler produces LEGEND INSTRUCTION for strong trigger\n";
     echo "\n";
 }
 
@@ -78,17 +94,42 @@ function has_party_history(string $block): bool {
     return strpos($block, 'PARTY HISTORY:') !== false;
 }
 
-function mentions_radio_show(string $block): bool {
-    return (bool) preg_match('/Producer\'s Corner|radio-only/i', $block);
+function has_radio_hook(string $block): bool {
+    // Check if block contains a radio-only hook by checking all lore files
+    // Radio hooks are tagged as 'radio-only'
+    $files = ['blingus.json', 'puck.json', 'bruck.json', 'vadania.json', 'shared.json', 'legends.json'];
+    
+    foreach ($files as $file) {
+        $data = loadLoreFile($file);
+        if ($data === null || !isset($data['hooks'])) {
+            continue;
+        }
+        
+        // Check if any radio-only hook text appears in the block
+        foreach ($data['hooks'] as $hook) {
+            if (isset($hook['tag']) && $hook['tag'] === 'radio-only' && isset($hook['text'])) {
+                if (strpos($block, $hook['text']) !== false) {
+                    return true;
+                }
+            }
+        }
+    }
+    return false;
 }
 
-function contains_raunch_text(string $block): bool {
-    // Check for common raunch indicators in legend text
-    $raunchKeywords = ['brothel', 'prostitut', 'orgy', 'erotic', 'sexual', ' sex ', 'fucking', 'cock'];
-    $lower = strtolower($block);
-    foreach ($raunchKeywords as $keyword) {
-        if (strpos($lower, $keyword) !== false) {
-            return true;
+function contains_raunch_hook(string $block): bool {
+    // Check if block contains a legend hook with raunch flag set
+    $legendsData = loadLoreFile('legends.json');
+    if ($legendsData === null || !isset($legendsData['hooks'])) {
+        return false;
+    }
+    
+    // Check if any raunch-flagged hook text appears in the block
+    foreach ($legendsData['hooks'] as $hook) {
+        if (!empty($hook['raunch']) && isset($hook['text'])) {
+            if (strpos($block, $hook['text']) !== false) {
+                return true;
+            }
         }
     }
     return false;
@@ -219,11 +260,11 @@ echo "--------------------------------------------------------------------------
 $raunchCount = 0;
 for ($i = 0; $i < 200; $i++) {
     $block = sampleLoreHooks('blingus', 'storytime', 'A legend of history', 'Desert', '', 'pg-13');
-    if (contains_raunch_text($block)) {
+    if (contains_raunch_hook($block)) {
         $raunchCount++;
     }
 }
-assert_equals(0, $raunchCount, 'Zero raunch legends with PG-13 rating across 200 trials');
+assert_equals(0, $raunchCount, 'Zero raunch hooks with PG-13 rating across 200 trials');
 echo "\n";
 
 // Test 15: Plain storytime legend rate is 10-40% over 400 trials
@@ -247,12 +288,12 @@ echo "--------------------------------------------------------------------------
 $radioCount = 0;
 for ($i = 0; $i < 40; $i++) {
     $block = sampleLoreHooks('blingus', 'storytime', '', 'Blingus FM studio', '', '');
-    if (mentions_radio_show($block)) {
+    if (has_radio_hook($block)) {
         $radioCount++;
     }
 }
 echo "Radio hooks appeared in $radioCount/40 studio storytimes\n";
-assert_true($radioCount > 0, 'At least one radio hook across 40 trials');
+assert_true($radioCount >= 25, 'At least 25 of 40 studio storytimes contain a radio hook');
 echo "\n";
 
 // Test 17: subjectIsParty word boundaries
