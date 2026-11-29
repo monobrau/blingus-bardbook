@@ -2110,6 +2110,15 @@
     content.classList.remove('content--character');
     content.classList.remove('content--soundboard');
     
+    // Show/hide Blingus FM catalog based on section
+    if (window.BlingusFMCatalog) {
+      if (section === 'spells') {
+        window.BlingusFMCatalog.show();
+      } else {
+        window.BlingusFMCatalog.hide();
+      }
+    }
+    
     // If there's a search query, use global search across all sections
     if (q) {
       renderGlobalSearch(q);

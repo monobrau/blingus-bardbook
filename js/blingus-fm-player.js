@@ -1,0 +1,681 @@
+/**
+ * Blingus FM Karaoke Player
+ * Real karaoke player with synced lyrics, transport controls, and guide vocal mixing
+ */
+window.BlingusFMPlayer = (function () {
+  'use strict';
+
+  const MANIFEST_URL = '/data/karaoke/blingus-fm/manifest.json';
+  const BASE_PATH = '/data/karaoke/blingus-fm/';
+  
+  let manifest = [];
+  let currentTrack = null;
+  let instrumentalAudio = null;
+  let vocalsAudio = null;
+  let lyrics = [];
+  let words = null;
+  let currentLineIndex = -1;
+  let isPlaying = false;
+  let guideVocalVolume = 0; // 0-100, default 0 (true karaoke)
+  let syncInterval = null;
+  let isFullscreen = false;
+
+  // DOM elements (initialized on demand)
+  let playerModal, playerContent, playerTitle, playerClose;
+  let trackInfo, transportControls, lyricsContainer, lyricsScroller;
+  let playBtn, pauseBtn, stopBtn, rewindBtn, ffBtn;
+  let seekBar, currentTimeLabel, totalTimeLabel;
+  let guideVocalSlider, guideVocalLabel, fullscreenBtn;
+  let missingAudioMessage;
+
+  function toast(msg) {
+    if (window.UIUtils && window.UIUtils.showToast) {
+      window.UIUtils.showToast(msg);
+    } else {
+      console.log('[BlingusFM]', msg);
+    }
+  }
+
+  function formatTime(seconds) {
+    if (!seconds && seconds !== 0) return '0:00';
+    const m = Math.floor(seconds / 60);
+    const s = Math.floor(seconds % 60);
+    return m + ':' + String(s).padStart(2, '0');
+  }
+
+  function parseLRC(lrcText) {
+    const lines = [];
+    const lrcLines = lrcText.split(/\r?\n/);
+    
+    for (const line of lrcLines) {
+      const match = line.match(/^\[(\d+):(\d+)\.(\d+)\](.*)$/);
+      if (match) {
+        const minutes = parseInt(match[1], 10);
+        const seconds = parseInt(match[2], 10);
+        const centiseconds = parseInt(match[3], 10);
+        const text = match[4];
+        const time = minutes * 60 + seconds + centiseconds / 100;
+        lines.push({ time, text });
+      }
+    }
+    
+    return lines.sort((a, b) => a.time - b.time);
+  }
+
+  async function loadManifest() {
+    try {
+      const res = await fetch(MANIFEST_URL);
+      if (!res.ok) throw new Error('Manifest not found');
+      manifest = await res.json();
+      return true;
+    } catch (e) {
+      console.error('Failed to load Blingus FM manifest:', e);
+      return false;
+    }
+  }
+
+  async function loadTrackData(track) {
+    const trackPath = BASE_PATH + track.dir + '/';
+    
+    try {
+      // Load lyrics
+      const lrcRes = await fetch(trackPath + 'lyrics.lrc');
+      if (!lrcRes.ok) throw new Error('Lyrics not found');
+      const lrcText = await lrcRes.text();
+      lyrics = parseLRC(lrcText);
+      
+      // Load words if available
+      if (track.hasWords) {
+        try {
+          const wordsRes = await fetch(trackPath + 'words.json');
+          if (wordsRes.ok) {
+            words = await wordsRes.json();
+          }
+        } catch (e) {
+          words = null;
+        }
+      } else {
+        words = null;
+      }
+      
+      return true;
+    } catch (e) {
+      console.error('Failed to load track data:', e);
+      return false;
+    }
+  }
+
+  function checkAudioFiles(track) {
+    const trackPath = BASE_PATH + track.dir + '/';
+    
+    return new Promise((resolve) => {
+      const instrumental = new Audio();
+      const vocals = new Audio();
+      
+      let instrumentalOk = false;
+      let vocalsOk = false;
+      let checked = 0;
+      
+      function checkComplete() {
+        checked++;
+        if (checked === 2) {
+          resolve(instrumentalOk && vocalsOk);
+        }
+      }
+      
+      instrumental.addEventListener('canplay', () => {
+        instrumentalOk = true;
+        checkComplete();
+      }, { once: true });
+      
+      instrumental.addEventListener('error', () => {
+        checkComplete();
+      }, { once: true });
+      
+      vocals.addEventListener('canplay', () => {
+        vocalsOk = true;
+        checkComplete();
+      }, { once: true });
+      
+      vocals.addEventListener('error', () => {
+        checkComplete();
+      }, { once: true });
+      
+      instrumental.src = trackPath + 'instrumental.mp3';
+      vocals.src = trackPath + 'vocals.mp3';
+    });
+  }
+
+  function initPlayerElements() {
+    if (playerModal) return; // Already initialized
+    
+    playerModal = document.getElementById('blingusFMPlayerModal');
+    if (!playerModal) {
+      createPlayerModal();
+    }
+    
+    playerModal = document.getElementById('blingusFMPlayerModal');
+    playerContent = document.getElementById('blingusFMPlayerContent');
+    playerTitle = document.getElementById('blingusFMPlayerTitle');
+    playerClose = document.getElementById('blingusFMPlayerClose');
+    trackInfo = document.getElementById('blingusFMTrackInfo');
+    transportControls = document.getElementById('blingusFMTransportControls');
+    lyricsContainer = document.getElementById('blingusFMLyricsContainer');
+    lyricsScroller = document.getElementById('blingusFMLyricsScroller');
+    playBtn = document.getElementById('blingusFMPlayBtn');
+    pauseBtn = document.getElementById('blingusFMPauseBtn');
+    stopBtn = document.getElementById('blingusFMStopBtn');
+    rewindBtn = document.getElementById('blingusFMRewindBtn');
+    ffBtn = document.getElementById('blingusFMFFBtn');
+    seekBar = document.getElementById('blingusFMSeekBar');
+    currentTimeLabel = document.getElementById('blingusFMCurrentTime');
+    totalTimeLabel = document.getElementById('blingusFMTotalTime');
+    guideVocalSlider = document.getElementById('blingusFMGuideVocalSlider');
+    guideVocalLabel = document.getElementById('blingusFMGuideVocalLabel');
+    fullscreenBtn = document.getElementById('blingusFMFullscreenBtn');
+    missingAudioMessage = document.getElementById('blingusFMMissingAudio');
+    
+    setupEventListeners();
+  }
+
+  function createPlayerModal() {
+    const modal = document.createElement('div');
+    modal.id = 'blingusFMPlayerModal';
+    modal.className = 'modal blingus-fm-player-modal';
+    modal.setAttribute('role', 'dialog');
+    modal.setAttribute('aria-labelledby', 'blingusFMPlayerTitle');
+    modal.setAttribute('aria-hidden', 'true');
+    
+    modal.innerHTML = `
+      <div id="blingusFMPlayerContent" class="modal__content blingus-fm-player">
+        <div class="modal__header blingus-fm-player__header">
+          <h2 id="blingusFMPlayerTitle">🎤 Blingus FM</h2>
+          <button class="modal__close" id="blingusFMPlayerClose" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal__body blingus-fm-player__body">
+          <div id="blingusFMMissingAudio" class="blingus-fm-missing-audio" hidden>
+            <p>⚠️ Audio files not yet available</p>
+            <p>Lyrics preview mode — audio will be added when production is complete.</p>
+          </div>
+          <div id="blingusFMTrackInfo" class="blingus-fm-track-info"></div>
+          <div id="blingusFMTransportControls" class="blingus-fm-transport">
+            <div class="blingus-fm-transport__buttons">
+              <button id="blingusFMStopBtn" class="btn btn--transport" title="Stop (back to start)" aria-label="Stop">⏹️</button>
+              <button id="blingusFMRewindBtn" class="btn btn--transport" title="Rewind 10s (←)" aria-label="Rewind 10 seconds">⏪</button>
+              <button id="blingusFMPlayBtn" class="btn btn--transport btn--transport-primary" title="Play (Space)" aria-label="Play">▶️</button>
+              <button id="blingusFMPauseBtn" class="btn btn--transport btn--transport-primary" title="Pause (Space)" aria-label="Pause" hidden>⏸️</button>
+              <button id="blingusFMFFBtn" class="btn btn--transport" title="Fast-forward 10s (→)" aria-label="Fast-forward 10 seconds">⏩</button>
+              <button id="blingusFMFullscreenBtn" class="btn btn--transport" title="Fullscreen mode" aria-label="Toggle fullscreen">⛶</button>
+            </div>
+            <div class="blingus-fm-transport__seek">
+              <span id="blingusFMCurrentTime" class="blingus-fm-time">0:00</span>
+              <input type="range" id="blingusFMSeekBar" class="blingus-fm-seekbar" min="0" max="100" value="0" step="0.1" aria-label="Seek position" />
+              <span id="blingusFMTotalTime" class="blingus-fm-time">0:00</span>
+            </div>
+            <div class="blingus-fm-transport__guide-vocal">
+              <label for="blingusFMGuideVocalSlider">
+                <span id="blingusFMGuideVocalLabel">Guide Vocal: 0%</span>
+              </label>
+              <input type="range" id="blingusFMGuideVocalSlider" class="blingus-fm-guide-vocal-slider" min="0" max="100" value="0" step="1" aria-label="Guide vocal volume" />
+            </div>
+          </div>
+          <div id="blingusFMLyricsContainer" class="blingus-fm-lyrics-container">
+            <div id="blingusFMLyricsScroller" class="blingus-fm-lyrics-scroller"></div>
+          </div>
+        </div>
+      </div>
+    `;
+    
+    document.body.appendChild(modal);
+  }
+
+  function setupEventListeners() {
+    if (!playerModal) return;
+    
+    playerClose.addEventListener('click', closePlayer);
+    playerModal.addEventListener('click', (e) => {
+      if (e.target === playerModal) closePlayer();
+    });
+    
+    playBtn.addEventListener('click', play);
+    pauseBtn.addEventListener('click', pause);
+    stopBtn.addEventListener('click', stop);
+    rewindBtn.addEventListener('click', () => seek(-10));
+    ffBtn.addEventListener('click', () => seek(10));
+    
+    seekBar.addEventListener('input', handleSeekBarInput);
+    seekBar.addEventListener('change', handleSeekBarChange);
+    
+    guideVocalSlider.addEventListener('input', handleGuideVocalChange);
+    
+    fullscreenBtn.addEventListener('click', toggleFullscreen);
+    
+    // Keyboard shortcuts
+    document.addEventListener('keydown', handleKeyPress);
+    
+    // Fullscreen change events
+    document.addEventListener('fullscreenchange', handleFullscreenChange);
+    document.addEventListener('webkitfullscreenchange', handleFullscreenChange);
+  }
+
+  function handleKeyPress(e) {
+    if (!playerModal || playerModal.getAttribute('aria-hidden') === 'true') return;
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    
+    switch(e.key) {
+      case ' ':
+        e.preventDefault();
+        if (isPlaying) pause();
+        else play();
+        break;
+      case 'ArrowLeft':
+        e.preventDefault();
+        seek(-10);
+        break;
+      case 'ArrowRight':
+        e.preventDefault();
+        seek(10);
+        break;
+      case 'Escape':
+        if (isFullscreen) {
+          exitFullscreen();
+        } else {
+          closePlayer();
+        }
+        break;
+    }
+  }
+
+  function handleSeekBarInput(e) {
+    if (!instrumentalAudio) return;
+    const time = (e.target.value / 100) * instrumentalAudio.duration;
+    updateCurrentTime(time);
+  }
+
+  function handleSeekBarChange(e) {
+    if (!instrumentalAudio) return;
+    const time = (e.target.value / 100) * instrumentalAudio.duration;
+    seekTo(time);
+  }
+
+  function handleGuideVocalChange(e) {
+    guideVocalVolume = parseInt(e.target.value, 10);
+    guideVocalLabel.textContent = `Guide Vocal: ${guideVocalVolume}%`;
+    
+    if (vocalsAudio) {
+      vocalsAudio.volume = guideVocalVolume / 100;
+    }
+  }
+
+  function handleFullscreenChange() {
+    isFullscreen = !!(document.fullscreenElement || document.webkitFullscreenElement);
+    if (playerContent) {
+      playerContent.classList.toggle('blingus-fm-player--fullscreen', isFullscreen);
+    }
+  }
+
+  async function openPlayer(track) {
+    initPlayerElements();
+    
+    currentTrack = track;
+    playerTitle.textContent = `🎤 ${track.title}`;
+    trackInfo.textContent = `Track ${track.trackNumber} • ${formatTime(track.durationSec)}`;
+    
+    // Load track data
+    const dataLoaded = await loadTrackData(track);
+    if (!dataLoaded) {
+      toast('Failed to load track lyrics');
+      return;
+    }
+    
+    // Check if audio files exist
+    const audioAvailable = await checkAudioFiles(track);
+    
+    if (!audioAvailable) {
+      // Show lyrics-only mode
+      missingAudioMessage.hidden = false;
+      transportControls.hidden = true;
+      renderLyrics();
+      showModal();
+      return;
+    }
+    
+    missingAudioMessage.hidden = true;
+    transportControls.hidden = false;
+    
+    // Initialize audio elements
+    const trackPath = BASE_PATH + track.dir + '/';
+    
+    instrumentalAudio = new Audio(trackPath + 'instrumental.mp3');
+    vocalsAudio = new Audio(trackPath + 'vocals.mp3');
+    
+    instrumentalAudio.volume = 1.0;
+    vocalsAudio.volume = guideVocalVolume / 100;
+    
+    instrumentalAudio.addEventListener('loadedmetadata', () => {
+      totalTimeLabel.textContent = formatTime(instrumentalAudio.duration);
+      seekBar.max = 100;
+    });
+    
+    instrumentalAudio.addEventListener('ended', handlePlaybackEnded);
+    instrumentalAudio.addEventListener('timeupdate', syncPlayback);
+    
+    renderLyrics();
+    showModal();
+    
+    // Preload both tracks
+    instrumentalAudio.load();
+    vocalsAudio.load();
+  }
+
+  function showModal() {
+    playerModal.classList.add('show');
+    playerModal.setAttribute('aria-hidden', 'false');
+  }
+
+  function closePlayer() {
+    stop();
+    
+    if (playerModal) {
+      playerModal.classList.remove('show');
+      playerModal.setAttribute('aria-hidden', 'true');
+    }
+    
+    if (isFullscreen) {
+      exitFullscreen();
+    }
+    
+    if (instrumentalAudio) {
+      instrumentalAudio.src = '';
+      instrumentalAudio = null;
+    }
+    
+    if (vocalsAudio) {
+      vocalsAudio.src = '';
+      vocalsAudio = null;
+    }
+    
+    lyrics = [];
+    words = null;
+    currentLineIndex = -1;
+    currentTrack = null;
+  }
+
+  function play() {
+    if (!instrumentalAudio || !vocalsAudio) return;
+    
+    // Sync both audio elements before playing
+    if (Math.abs(instrumentalAudio.currentTime - vocalsAudio.currentTime) > 0.1) {
+      vocalsAudio.currentTime = instrumentalAudio.currentTime;
+    }
+    
+    instrumentalAudio.play().catch(e => {
+      console.error('Failed to play instrumental:', e);
+      toast('Failed to play audio');
+    });
+    
+    vocalsAudio.play().catch(e => {
+      console.error('Failed to play vocals:', e);
+    });
+    
+    isPlaying = true;
+    playBtn.hidden = true;
+    pauseBtn.hidden = false;
+    
+    startSyncInterval();
+  }
+
+  function pause() {
+    if (!instrumentalAudio || !vocalsAudio) return;
+    
+    instrumentalAudio.pause();
+    vocalsAudio.pause();
+    
+    isPlaying = false;
+    playBtn.hidden = false;
+    pauseBtn.hidden = true;
+    
+    stopSyncInterval();
+  }
+
+  function stop() {
+    pause();
+    
+    if (instrumentalAudio) {
+      instrumentalAudio.currentTime = 0;
+    }
+    if (vocalsAudio) {
+      vocalsAudio.currentTime = 0;
+    }
+    
+    seekBar.value = 0;
+    currentTimeLabel.textContent = '0:00';
+    currentLineIndex = -1;
+    updateLyricsHighlight();
+  }
+
+  function seek(deltaSeconds) {
+    if (!instrumentalAudio) return;
+    
+    const newTime = Math.max(0, Math.min(instrumentalAudio.duration, instrumentalAudio.currentTime + deltaSeconds));
+    seekTo(newTime);
+  }
+
+  function seekTo(time) {
+    if (!instrumentalAudio || !vocalsAudio) return;
+    
+    const wasPlaying = isPlaying;
+    if (wasPlaying) pause();
+    
+    instrumentalAudio.currentTime = time;
+    vocalsAudio.currentTime = time;
+    
+    updateCurrentTime(time);
+    updateLyricsHighlight();
+    
+    if (wasPlaying) {
+      setTimeout(() => play(), 50);
+    }
+  }
+
+  function updateCurrentTime(time) {
+    currentTimeLabel.textContent = formatTime(time);
+    if (instrumentalAudio && instrumentalAudio.duration) {
+      seekBar.value = (time / instrumentalAudio.duration) * 100;
+    }
+  }
+
+  function syncPlayback() {
+    if (!instrumentalAudio || !vocalsAudio) return;
+    
+    const currentTime = instrumentalAudio.currentTime;
+    updateCurrentTime(currentTime);
+    updateLyricsHighlight();
+    
+    // Keep vocals in sync
+    const drift = Math.abs(vocalsAudio.currentTime - currentTime);
+    if (drift > 0.3) {
+      vocalsAudio.currentTime = currentTime;
+    }
+  }
+
+  function startSyncInterval() {
+    stopSyncInterval();
+    syncInterval = setInterval(syncPlayback, 100);
+  }
+
+  function stopSyncInterval() {
+    if (syncInterval) {
+      clearInterval(syncInterval);
+      syncInterval = null;
+    }
+  }
+
+  function handlePlaybackEnded() {
+    stop();
+  }
+
+  function renderLyrics() {
+    if (!lyricsScroller) return;
+    
+    lyricsScroller.innerHTML = '';
+    
+    lyrics.forEach((line, index) => {
+      const lineEl = document.createElement('div');
+      lineEl.className = 'blingus-fm-lyric-line';
+      lineEl.dataset.index = index;
+      lineEl.dataset.time = line.time;
+      
+      // Check if line is spoken/optional (in parentheses)
+      const isSpoken = line.text.match(/^\(.*\)$/);
+      if (isSpoken) {
+        lineEl.classList.add('blingus-fm-lyric-line--spoken');
+      }
+      
+      // Check for section markers [Chorus], [Verse], etc.
+      const isSection = line.text.match(/^\[.*\]$/);
+      if (isSection) {
+        lineEl.classList.add('blingus-fm-lyric-line--section');
+      }
+      
+      // If we have per-word timing for this line, render words individually
+      if (words && words[index] && words[index].words) {
+        const lineWords = words[index].words;
+        lineWords.forEach((wordData, wordIndex) => {
+          const wordSpan = document.createElement('span');
+          wordSpan.className = 'blingus-fm-lyric-word';
+          wordSpan.dataset.wordIndex = wordIndex;
+          wordSpan.dataset.startTime = wordData.start;
+          wordSpan.dataset.endTime = wordData.end;
+          wordSpan.textContent = wordData.w;
+          lineEl.appendChild(wordSpan);
+          
+          // Add space after word (unless it ends with punctuation that connects)
+          if (wordIndex < lineWords.length - 1 && !wordData.w.match(/[-']$/)) {
+            lineEl.appendChild(document.createTextNode(' '));
+          }
+        });
+      } else {
+        // No per-word timing, just render the line text
+        lineEl.textContent = line.text;
+      }
+      
+      // Make clickable for seeking
+      lineEl.addEventListener('click', () => {
+        if (instrumentalAudio) {
+          seekTo(line.time);
+        }
+      });
+      
+      lyricsScroller.appendChild(lineEl);
+    });
+  }
+
+  function updateLyricsHighlight() {
+    if (!instrumentalAudio || lyrics.length === 0) return;
+    
+    const currentTime = instrumentalAudio.currentTime;
+    
+    // Find current line
+    let newLineIndex = -1;
+    for (let i = lyrics.length - 1; i >= 0; i--) {
+      if (currentTime >= lyrics[i].time) {
+        newLineIndex = i;
+        break;
+      }
+    }
+    
+    if (newLineIndex !== currentLineIndex) {
+      currentLineIndex = newLineIndex;
+      
+      // Update highlights
+      const lines = lyricsScroller.querySelectorAll('.blingus-fm-lyric-line');
+      lines.forEach((line, index) => {
+        line.classList.remove('blingus-fm-lyric-line--current', 'blingus-fm-lyric-line--previous', 'blingus-fm-lyric-line--next');
+        
+        if (index === currentLineIndex) {
+          line.classList.add('blingus-fm-lyric-line--current');
+        } else if (index === currentLineIndex - 1) {
+          line.classList.add('blingus-fm-lyric-line--previous');
+        } else if (index === currentLineIndex + 1) {
+          line.classList.add('blingus-fm-lyric-line--next');
+        }
+      });
+      
+      // Auto-scroll to current line
+      if (currentLineIndex >= 0 && lines[currentLineIndex]) {
+        lines[currentLineIndex].scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }
+    
+    // Update per-word highlighting if available
+    if (words && currentLineIndex >= 0) {
+      const currentLine = lyricsScroller.querySelectorAll('.blingus-fm-lyric-line')[currentLineIndex];
+      if (currentLine) {
+        const wordSpans = currentLine.querySelectorAll('.blingus-fm-lyric-word');
+        wordSpans.forEach(span => {
+          const startTime = parseFloat(span.dataset.startTime);
+          const endTime = parseFloat(span.dataset.endTime);
+          
+          if (currentTime >= startTime && currentTime < endTime) {
+            span.classList.add('blingus-fm-lyric-word--current');
+          } else {
+            span.classList.remove('blingus-fm-lyric-word--current');
+          }
+        });
+      }
+    }
+  }
+
+  function toggleFullscreen() {
+    if (!isFullscreen) {
+      enterFullscreen();
+    } else {
+      exitFullscreen();
+    }
+  }
+
+  function enterFullscreen() {
+    const elem = playerContent || playerModal;
+    if (!elem) return;
+    
+    if (elem.requestFullscreen) {
+      elem.requestFullscreen();
+    } else if (elem.webkitRequestFullscreen) {
+      elem.webkitRequestFullscreen();
+    }
+  }
+
+  function exitFullscreen() {
+    if (document.exitFullscreen) {
+      document.exitFullscreen();
+    } else if (document.webkitExitFullscreen) {
+      document.webkitExitFullscreen();
+    }
+  }
+
+  async function getManifest() {
+    if (manifest.length === 0) {
+      await loadManifest();
+    }
+    return manifest;
+  }
+
+  function init() {
+    loadManifest();
+  }
+
+  // Initialize on DOM ready
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+
+  return {
+    getManifest,
+    openPlayer,
+    closePlayer,
+    isPlaying: () => isPlaying,
+  };
+})();
