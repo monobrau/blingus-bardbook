@@ -4207,6 +4207,41 @@ body.dark-mode .blingus-fm-transport {
   border: none;
 }
 
+/* Backup Singers Toggle */
+.blingus-fm-transport__backup-singers {
+  margin-top: 12px;
+  padding: 8px 0;
+  border-top: 1px solid rgba(139, 74, 43, 0.2);
+}
+
+.blingus-fm-backup-singers-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--ink);
+  cursor: pointer;
+  user-select: none;
+}
+
+.blingus-fm-backup-singers-label input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.blingus-fm-backup-singers--disabled {
+  opacity: 0.5;
+}
+
+.blingus-fm-backup-singers--disabled .blingus-fm-backup-singers-label {
+  cursor: not-allowed;
+}
+
+.blingus-fm-backup-singers--disabled input[type="checkbox"] {
+  cursor: not-allowed;
+}
+
 /* Lyrics Container */
 .blingus-fm-lyrics-container {
   flex: 1 1 auto;
