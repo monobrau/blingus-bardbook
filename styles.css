@@ -3943,42 +3943,116 @@ body.dark-mode .soundboard__pad {
   gap: 16px;
 }
 
-.blingus-fm-catalog__track {
-  padding: 20px;
+/* Grid layout for tracks */
+.blingus-fm-catalog__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  padding: 8px 0;
+}
+
+/* Compact track card */
+.blingus-fm-catalog__track-card {
+  position: relative;
+  padding: 16px;
+  background: var(--paper);
+  border: 2px solid var(--burnt);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
   display: flex;
   flex-direction: column;
   gap: 8px;
-  align-items: center;
-  text-align: center;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  min-height: 110px;
 }
 
-.blingus-fm-catalog__track:hover {
+.blingus-fm-catalog__track-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 4px 12px rgba(139, 74, 43, 0.15);
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px var(--shadow);
 }
 
-.blingus-fm-catalog__track-number {
-  font-size: 12px;
+.blingus-fm-catalog__track-card:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+body.dark-mode .blingus-fm-catalog__track-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(139, 74, 43, 0.5);
+}
+
+body.dark-mode .blingus-fm-catalog__track-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: var(--accent);
+}
+
+.blingus-fm-catalog__track-num {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  font-size: 11px;
+  font-weight: bold;
+  color: var(--burnt);
+  background: rgba(139, 74, 43, 0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
   opacity: 0.7;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
 }
 
 .blingus-fm-catalog__track-title {
-  font-size: 20px;
+  font-size: 16px;
   font-weight: bold;
-  color: var(--accent);
+  color: var(--ink);
+  line-height: 1.3;
+  padding-right: 36px;
+  flex: 1;
+}
+
+.blingus-fm-catalog__track-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--burnt);
+  opacity: 0.8;
 }
 
 .blingus-fm-catalog__track-duration {
-  font-size: 14px;
-  opacity: 0.6;
+  font-weight: 500;
 }
 
-.blingus-fm-catalog__play-btn {
-  margin-top: 8px;
-  width: 100%;
+.blingus-fm-catalog__backup-badge {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Responsive grid adjustments */
+@media (max-width: 768px) {
+  .blingus-fm-catalog__grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 12px;
+  }
+  
+  .blingus-fm-catalog__track-card {
+    padding: 14px;
+    min-height: 100px;
+  }
+}
+
+@media (max-width: 480px) {
+  .blingus-fm-catalog__grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .blingus-fm-catalog__track-card {
+    padding: 16px;
+  }
+  
+  .blingus-fm-catalog__track-title {
+    font-size: 15px;
+  }
 }
 
 .blingus-fm-catalog__loading,
