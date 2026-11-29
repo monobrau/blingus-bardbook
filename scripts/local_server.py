@@ -163,6 +163,10 @@ def elevenlabs_error_message(raw: str, status: int) -> str:
 
 CHARACTER_VOICES = {
     "blingus": "NJf2N7XT2iBE8xJ0XHlo",
+    "puck": "vNSaYRzV8XCZt12y9cL0",
+}
+CHARACTER_MODELS = {
+    "puck": "eleven_v4",
 }
 
 
@@ -177,10 +181,11 @@ def call_elevenlabs(text: str, speaker: str = "") -> bytes:
     key = load_secret_file("ELEVENLABS_API_KEY", ".elevenlabs_key")
     if not key:
         raise RuntimeError("ElevenLabs API key not configured. Set ELEVENLABS_API_KEY or create api/.elevenlabs_key")
+    speaker = re.sub(r"[^a-z0-9]", "", (speaker or "").strip().lower())[:32]
     voice = voice_for_speaker(speaker)
     if not re.fullmatch(r"[A-Za-z0-9]{8,40}", voice):
         raise RuntimeError("Invalid ElevenLabs voice id")
-    model = (os.environ.get("ELEVENLABS_MODEL") or "eleven_multilingual_v2").strip()
+    model = CHARACTER_MODELS.get(speaker) or (os.environ.get("ELEVENLABS_MODEL") or "eleven_multilingual_v2").strip()
     if not re.fullmatch(r"[A-Za-z0-9_]{3,64}", model):
         model = "eleven_multilingual_v2"
     payload = json.dumps({"text": text, "model_id": model}).encode("utf-8")
