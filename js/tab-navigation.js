@@ -177,6 +177,16 @@
       tab.setAttribute('aria-selected', isActive);
     });
 
+    // Show/hide Blingus FM catalog based on section
+    // Catalog should only be visible on the karaoke tab (which uses section 'spells')
+    if (window.BlingusFMCatalog) {
+      if (section === 'spells') {
+        window.BlingusFMCatalog.show();
+      } else {
+        window.BlingusFMCatalog.hide();
+      }
+    }
+
     // Sync with hidden select
     const sectionSelect = document.getElementById('sectionSelect');
     if (sectionSelect && sectionSelect.value !== section) {
