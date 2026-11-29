@@ -302,14 +302,16 @@ window.BlingusFMPlayer = (function () {
   }
 
   function handleSeekBarInput(e) {
-    if (!instrumentalAudio) return;
-    const time = (e.target.value / 100) * instrumentalAudio.duration;
+    const activeInstrumental = getActiveInstrumental();
+    if (!activeInstrumental) return;
+    const time = (e.target.value / 100) * activeInstrumental.duration;
     updateCurrentTime(time);
   }
 
   function handleSeekBarChange(e) {
-    if (!instrumentalAudio) return;
-    const time = (e.target.value / 100) * instrumentalAudio.duration;
+    const activeInstrumental = getActiveInstrumental();
+    if (!activeInstrumental) return;
+    const time = (e.target.value / 100) * activeInstrumental.duration;
     seekTo(time);
   }
 
@@ -590,6 +592,15 @@ window.BlingusFMPlayer = (function () {
     stopSyncInterval();
   }
 
+  function getActiveInstrumental() {
+    // Returns the currently active instrumental track
+    // Same rule as play(): backups when enabled, guide vocal off, and backups exist
+    if (backupSingersEnabled && guideVocalVolume === 0 && instrumentalBackupsAudio) {
+      return instrumentalBackupsAudio;
+    }
+    return instrumentalAudio;
+  }
+
   function stop() {
     pause();
     
@@ -610,9 +621,10 @@ window.BlingusFMPlayer = (function () {
   }
 
   function seek(deltaSeconds) {
-    if (!instrumentalAudio) return;
+    const activeInstrumental = getActiveInstrumental();
+    if (!activeInstrumental) return;
     
-    const newTime = Math.max(0, Math.min(instrumentalAudio.duration, instrumentalAudio.currentTime + deltaSeconds));
+    const newTime = Math.max(0, Math.min(activeInstrumental.duration, activeInstrumental.currentTime + deltaSeconds));
     seekTo(newTime);
   }
 
@@ -622,6 +634,7 @@ window.BlingusFMPlayer = (function () {
     const wasPlaying = isPlaying;
     if (wasPlaying) pause();
     
+    // Set currentTime on ALL tracks so inactive tracks never go stale
     instrumentalAudio.currentTime = time;
     if (instrumentalBackupsAudio) {
       instrumentalBackupsAudio.currentTime = time;
@@ -638,22 +651,33 @@ window.BlingusFMPlayer = (function () {
 
   function updateCurrentTime(time) {
     currentTimeLabel.textContent = formatTime(time);
-    if (instrumentalAudio && instrumentalAudio.duration) {
-      seekBar.value = (time / instrumentalAudio.duration) * 100;
+    const activeInstrumental = getActiveInstrumental();
+    if (activeInstrumental && activeInstrumental.duration) {
+      seekBar.value = (time / activeInstrumental.duration) * 100;
     }
   }
 
   function syncPlayback() {
-    if (!instrumentalAudio || !vocalsAudio) return;
+    const activeInstrumental = getActiveInstrumental();
+    if (!activeInstrumental || !vocalsAudio) return;
     
-    const currentTime = instrumentalAudio.currentTime;
+    const currentTime = activeInstrumental.currentTime;
     updateCurrentTime(currentTime);
     updateLyricsHighlight();
     
-    // Keep vocals in sync
+    // Keep vocals in sync with active instrumental
     const drift = Math.abs(vocalsAudio.currentTime - currentTime);
     if (drift > 0.3) {
       vocalsAudio.currentTime = currentTime;
+    }
+    
+    // Keep inactive instrumental synced to prevent staleness
+    const inactiveInstrumental = activeInstrumental === instrumentalAudio ? instrumentalBackupsAudio : instrumentalAudio;
+    if (inactiveInstrumental) {
+      const inactiveDrift = Math.abs(inactiveInstrumental.currentTime - currentTime);
+      if (inactiveDrift > 0.3) {
+        inactiveInstrumental.currentTime = currentTime;
+      }
     }
   }
 
@@ -720,7 +744,8 @@ window.BlingusFMPlayer = (function () {
       
       // Make clickable for seeking
       lineEl.addEventListener('click', () => {
-        if (instrumentalAudio) {
+        const activeInstrumental = getActiveInstrumental();
+        if (activeInstrumental) {
           seekTo(line.time);
         }
       });
@@ -730,9 +755,10 @@ window.BlingusFMPlayer = (function () {
   }
 
   function updateLyricsHighlight() {
-    if (!instrumentalAudio || lyrics.length === 0) return;
+    const activeInstrumental = getActiveInstrumental();
+    if (!activeInstrumental || lyrics.length === 0) return;
     
-    const currentTime = instrumentalAudio.currentTime;
+    const currentTime = activeInstrumental.currentTime;
     
     // Find current line
     let newLineIndex = -1;
