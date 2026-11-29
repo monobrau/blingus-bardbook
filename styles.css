@@ -3938,9 +3938,8 @@ body.dark-mode .soundboard__pad {
 }
 
 .blingus-fm-catalog__list {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 16px;
+  display: block;
+  width: 100%;
 }
 
 /* Grid layout for tracks */
@@ -4426,10 +4425,6 @@ body.dark-mode .blingus-fm-lyrics-container {
 
 /* Mobile Responsive */
 @media (max-width: 768px) {
-  .blingus-fm-catalog__list {
-    grid-template-columns: 1fr;
-  }
-  
   .blingus-fm-player {
     width: 95vw;
     height: 90vh;
