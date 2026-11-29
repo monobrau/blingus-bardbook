@@ -36,10 +36,6 @@ window.BlingusFMCatalog = (function () {
     catalogContainer.className = 'blingus-fm-catalog';
     catalogContainer.style.display = 'none';
     catalogContainer.innerHTML = `
-      <div class="blingus-fm-catalog__header">
-        <h2>🎤 Blingus FM Original Tracks</h2>
-        <p>Proper karaoke with synced lyrics, guide vocals, and transport controls</p>
-      </div>
       <div class="blingus-fm-catalog__list" id="blingusFMCatalogList">
         <p class="blingus-fm-catalog__loading">Loading catalog...</p>
       </div>
@@ -81,6 +77,9 @@ window.BlingusFMCatalog = (function () {
     
     list.innerHTML = '';
     
+    // Create track list container
+    const trackListContainer = document.createElement('div');
+    
     tracks.forEach(track => {
       const card = document.createElement('div');
       card.className = 'blingus-fm-catalog__track card';
@@ -98,8 +97,21 @@ window.BlingusFMCatalog = (function () {
         window.BlingusFMPlayer.openPlayer(track);
       });
       
-      list.appendChild(card);
+      trackListContainer.appendChild(card);
     });
+    
+    // Wrap in collapsible section if CollapsibleSections is available
+    if (window.CollapsibleSections) {
+      const collapsibleSection = window.CollapsibleSections.create(
+        'blingus-fm-tracks',
+        '🎤 Blingus FM Original Tracks',
+        trackListContainer
+      );
+      list.appendChild(collapsibleSection);
+    } else {
+      // Fallback: just append without collapsible wrapper
+      list.appendChild(trackListContainer);
+    }
   }
 
   function formatDuration(seconds) {

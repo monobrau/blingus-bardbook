@@ -18,6 +18,7 @@ $moduleFiles = [
   'whats-new.js', // v1.16.0: Favorites feature entry
   'tab-navigation.js',
   'keyboard-shortcuts.js',
+  'collapsible-sections.js',
   'action-workflow.js',
   'outcome-generate.js',
   'outcome-favorites.js', // v1.16.0: Favorites API client
@@ -588,6 +589,9 @@ $defaultTab = $showKaraoke ? 'spells' : ($showSongbook ? 'songs' : ($showKit ? '
 
   <!-- Keyboard shortcuts -->
   <script src="js/keyboard-shortcuts.js?v=<?php echo $versions['keyboard-shortcuts.js']; ?>"></script>
+
+  <!-- Collapsible sections utility -->
+  <script src="js/collapsible-sections.js?v=<?php echo $versions['collapsible-sections.js']; ?>"></script>
 
   <!-- Karaoke (search, download, local playback) -->
   <script src="js/karaoke-manager.js?v=<?php echo $versions['karaoke-manager.js']; ?>"></script>
