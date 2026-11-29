@@ -41,10 +41,6 @@ function hasLegendSynonyms(string $text): bool {
             return true;
         }
     }
-    // Special check for 'history' as a word on its own (not prehistory, etc.)
-    if (preg_match('/\bhistory\b/', $lower)) {
-        return true;
-    }
     return false;
 }
 
@@ -428,7 +424,7 @@ function sampleLoreHooks(
     }
     
     // Reserve room for radio hooks on radio scenes
-    $maxTableReal = $sceneTriggersRadio ? 4 : 5;
+    $maxTableReal = $isRadioRequest ? 4 : 5;
     
     foreach ($eligibleHooks as $hook) {
         $tag = $hook['tag'] ?? '';
