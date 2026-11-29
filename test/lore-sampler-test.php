@@ -175,6 +175,7 @@ assert_equals('sal fenrock', $mentioned, 'Sal Fenrock recognized');
 assert_equals('strong', $trigger, 'Strong trigger for named figure');
 assert_equals(1, count_legends($block), 'Exactly 1 legend');
 assert_true(has_instruction($block), 'LEGEND INSTRUCTION present');
+assert_true(strpos($block, 'he/him') !== false, 'Sal Fenrock pronouns (he/him) present in block');
 echo "\n";
 
 // Test 4: Short name - Yeff
