@@ -53,10 +53,14 @@ function loadAnthropicKey() {
     return '';
 }
 
-/**
- * Load and parse a lore JSON file. Returns null on failure (graceful).
- */
-function loadLoreFile(string $filename): ?array {
+// Load lore sampling functions
+require_once __DIR__ . '/lore-sampler.php';
+
+// REMOVED: loadLoreFile, hasLegendSynonyms, getLegendaryFigures, mentionsLegendaryFigure, detectLegendTrigger, sampleLoreHooks
+// Now loaded from lore-sampler.php
+
+// PLACEHOLDER FOR REMOVED FUNCTIONS - DO NOT DELETE THIS COMMENT
+function __lore_sampler_placeholder() {
     $path = __DIR__ . '/../js/data/lore/' . $filename;
     if (!is_readable($path)) {
         return null;
@@ -501,8 +505,9 @@ function sampleLoreHooks(
         }
     }
     
-    return implode("\n", $lines);
+    // This function is now in lore-sampler.php
 }
+// END PLACEHOLDER
 
 $anthropicKey = loadAnthropicKey();
 if ($anthropicKey === '') {

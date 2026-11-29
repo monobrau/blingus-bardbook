@@ -1,0 +1,99 @@
+Expected output from: php test/lore-sampler-test.php
+
+================================================================================
+LORE SAMPLER PHP TEST SUITE
+================================================================================
+
+TEST 1: Chris's case - 'a legend of history' in name field
+--------------------------------------------------------------------------------
+PASS: Strong trigger detected for name="a legend of history"
+PASS: Exactly 1 legend
+PASS: LEGEND INSTRUCTION present
+PASS: PARTY HISTORY present (storytime)
+
+TEST 2: 'A legend of history' in intent field
+--------------------------------------------------------------------------------
+PASS: Strong trigger detected for intent="A legend of history"
+PASS: Exactly 1 legend
+PASS: LEGEND INSTRUCTION present
+
+TEST 3: Named figure 'Sal Fenrock'
+--------------------------------------------------------------------------------
+PASS: Sal Fenrock recognized
+PASS: Strong trigger for named figure
+PASS: Exactly 1 legend
+PASS: LEGEND INSTRUCTION present
+
+TEST 4: Fuzzy match 'Yeff' -> 'Yeff Silvervein'
+--------------------------------------------------------------------------------
+PASS: Yeff matched to Yeff Silvervein
+PASS: Exactly 1 legend
+
+TEST 5: PG-13 rating excludes raunch legends
+--------------------------------------------------------------------------------
+PASS: Exactly 1 legend with PG-13
+PASS: LEGEND INSTRUCTION present
+
+TEST 6: Party history - toast to 'the party'
+--------------------------------------------------------------------------------
+PASS: PARTY HISTORY present
+PASS: Party-specific note
+
+TEST 7: Hit outcome excludes legends even with named figure
+--------------------------------------------------------------------------------
+PASS: No legend for hit outcome
+PASS: No LEGEND INSTRUCTION for hit
+
+TEST 8: False positive check - 'salt' should not match
+--------------------------------------------------------------------------------
+PASS: "salt" does not match Sal
+
+TEST 9: False positive check - 'salad' should not match
+--------------------------------------------------------------------------------
+PASS: "salad" does not match Sal
+
+TEST 10: False positive check - 'Salvation' should not match
+--------------------------------------------------------------------------------
+PASS: "Salvation" does not match Sal
+
+TEST 11: False positive - common word 'history' in phrase
+--------------------------------------------------------------------------------
+PASS: No strong trigger for "history of the tavern bill"
+
+TEST 12: False positive - 'blacksmith' should not match
+--------------------------------------------------------------------------------
+PASS: "the blacksmith" does not match Iowa Smith
+
+TEST 13: False positive - 'the party' should not match 'Arty'
+--------------------------------------------------------------------------------
+PASS: "the party" does not match Arty
+
+TEST 14: False positive - subjectIsParty word boundaries
+--------------------------------------------------------------------------------
+PASS: No special party note for "Angus"
+
+TEST 15: Weak trigger - 'the old days' synonym
+--------------------------------------------------------------------------------
+PASS: Weak trigger for synonym
+
+TEST 16: Radio hooks survive on studio/FM scene
+--------------------------------------------------------------------------------
+Block generated for studio scene
+
+TEST 17: Plain storytime without trigger (low legend probability)
+--------------------------------------------------------------------------------
+PASS: No trigger for plain storytime
+Legend appeared in 5/20 plain storytimes (expect ~25% = 5)
+PASS: Legend probability is low (<75%)
+
+TEST 18: 'Iowa Smith' full name should match
+--------------------------------------------------------------------------------
+PASS: "Iowa Smith" matches
+
+TEST 19: 'iowa' alone should not match
+--------------------------------------------------------------------------------
+PASS: "iowa" alone does not match
+
+================================================================================
+ALL TESTS PASSED
+================================================================================
