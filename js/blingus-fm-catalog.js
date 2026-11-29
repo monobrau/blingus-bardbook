@@ -1,0 +1,130 @@
+/**
+ * Blingus FM Catalog
+ * Shows the Blingus FM track list in the Karaoke tab
+ */
+window.BlingusFMCatalog = (function () {
+  'use strict';
+
+  let catalogContainer = null;
+  let isInitialized = false;
+
+  function init() {
+    if (isInitialized) return;
+    isInitialized = true;
+    
+    // Check if we're on a Blingus site
+    const isBlingus = document.body.classList.contains('book-blingus');
+    if (!isBlingus) return;
+    
+    createCatalogUI();
+  }
+
+  function createCatalogUI() {
+    // Find the content area
+    const content = document.getElementById('content');
+    if (!content) return;
+    
+    // Create Blingus FM catalog container (initially hidden)
+    catalogContainer = document.createElement('div');
+    catalogContainer.id = 'blingusFMCatalog';
+    catalogContainer.className = 'blingus-fm-catalog';
+    catalogContainer.style.display = 'none';
+    catalogContainer.innerHTML = `
+      <div class="blingus-fm-catalog__header">
+        <h2>🎤 Blingus FM Original Tracks</h2>
+        <p>Proper karaoke with synced lyrics, guide vocals, and transport controls</p>
+      </div>
+      <div class="blingus-fm-catalog__list" id="blingusFMCatalogList">
+        <p class="blingus-fm-catalog__loading">Loading catalog...</p>
+      </div>
+    `;
+    
+    // Insert at the beginning of content
+    content.insertBefore(catalogContainer, content.firstChild);
+    
+    // Load and render tracks
+    loadCatalog();
+  }
+
+  async function loadCatalog() {
+    try {
+      const manifest = await window.BlingusFMPlayer.getManifest();
+      renderCatalog(manifest);
+    } catch (e) {
+      console.error('Failed to load Blingus FM catalog:', e);
+      const list = document.getElementById('blingusFMCatalogList');
+      if (list) {
+        list.innerHTML = '<p class="blingus-fm-catalog__error">Failed to load catalog. Check console for details.</p>';
+      }
+    }
+  }
+
+  function renderCatalog(tracks) {
+    const list = document.getElementById('blingusFMCatalogList');
+    if (!list) return;
+    
+    if (tracks.length === 0) {
+      list.innerHTML = '<p class="blingus-fm-catalog__empty">No tracks available yet.</p>';
+      return;
+    }
+    
+    list.innerHTML = '';
+    
+    tracks.forEach(track => {
+      const card = document.createElement('div');
+      card.className = 'blingus-fm-catalog__track card';
+      card.innerHTML = `
+        <div class="blingus-fm-catalog__track-number">Track ${track.trackNumber}</div>
+        <div class="blingus-fm-catalog__track-title">${escapeHtml(track.title)}</div>
+        <div class="blingus-fm-catalog__track-duration">${formatDuration(track.durationSec)}</div>
+        <button class="btn btn--primary blingus-fm-catalog__play-btn" data-track-id="${track.id}">
+          🎤 Open Karaoke Player
+        </button>
+      `;
+      
+      const playBtn = card.querySelector('.blingus-fm-catalog__play-btn');
+      playBtn.addEventListener('click', () => {
+        window.BlingusFMPlayer.openPlayer(track);
+      });
+      
+      list.appendChild(card);
+    });
+  }
+
+  function formatDuration(seconds) {
+    const m = Math.floor(seconds / 60);
+    const s = Math.floor(seconds % 60);
+    return m + ':' + String(s).padStart(2, '0');
+  }
+
+  function escapeHtml(text) {
+    const div = document.createElement('div');
+    div.textContent = text;
+    return div.innerHTML;
+  }
+
+  function show() {
+    if (catalogContainer) {
+      catalogContainer.style.display = 'block';
+    }
+  }
+
+  function hide() {
+    if (catalogContainer) {
+      catalogContainer.style.display = 'none';
+    }
+  }
+
+  // Initialize when DOM is ready
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+
+  return {
+    show,
+    hide,
+    reload: loadCatalog,
+  };
+})();
