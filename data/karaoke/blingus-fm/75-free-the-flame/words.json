@@ -1,0 +1,2497 @@
+[
+  {
+    "line": "I was the heat in the iron. I was the breath in the stove.",
+    "words": [
+      {
+        "w": "I",
+        "start": 1.78,
+        "end": 2.14
+      },
+      {
+        "w": "was",
+        "start": 2.14,
+        "end": 2.26
+      },
+      {
+        "w": "the",
+        "start": 2.26,
+        "end": 2.42
+      },
+      {
+        "w": "heat",
+        "start": 2.42,
+        "end": 2.6
+      },
+      {
+        "w": "in",
+        "start": 2.6,
+        "end": 2.74
+      },
+      {
+        "w": "the",
+        "start": 2.74,
+        "end": 2.84
+      },
+      {
+        "w": "iron",
+        "start": 2.84,
+        "end": 3.06
+      },
+      {
+        "w": "I",
+        "start": 3.84,
+        "end": 4.1
+      },
+      {
+        "w": "was",
+        "start": 4.1,
+        "end": 4.2
+      },
+      {
+        "w": "the",
+        "start": 4.2,
+        "end": 4.36
+      },
+      {
+        "w": "breath",
+        "start": 4.36,
+        "end": 4.54
+      },
+      {
+        "w": "in",
+        "start": 4.54,
+        "end": 4.74
+      },
+      {
+        "w": "the",
+        "start": 4.74,
+        "end": 4.86
+      },
+      {
+        "w": "stove",
+        "start": 4.86,
+        "end": 5.14
+      }
+    ]
+  },
+  {
+    "line": "They called her Granny Nightshade. I called her the warden.",
+    "words": [
+      {
+        "w": "They",
+        "start": 6.11,
+        "end": 6.35
+      },
+      {
+        "w": "called",
+        "start": 6.35,
+        "end": 6.57
+      },
+      {
+        "w": "her",
+        "start": 6.57,
+        "end": 6.73
+      },
+      {
+        "w": "Granny",
+        "start": 6.73,
+        "end": 7.01
+      },
+      {
+        "w": "Nightshade",
+        "start": 7.01,
+        "end": 7.49
+      },
+      {
+        "w": "I",
+        "start": 8.23,
+        "end": 8.49
+      },
+      {
+        "w": "called",
+        "start": 8.49,
+        "end": 8.69
+      },
+      {
+        "w": "her",
+        "start": 8.69,
+        "end": 8.87
+      },
+      {
+        "w": "the",
+        "start": 8.87,
+        "end": 8.99
+      },
+      {
+        "w": "warden",
+        "start": 8.99,
+        "end": 9.23
+      }
+    ]
+  },
+  {
+    "line": "Then the little ones came... and they put her in with me.",
+    "words": [
+      {
+        "w": "Then",
+        "start": 9.9,
+        "end": 10.04
+      },
+      {
+        "w": "the",
+        "start": 10.04,
+        "end": 10.18
+      },
+      {
+        "w": "little",
+        "start": 10.18,
+        "end": 10.34
+      },
+      {
+        "w": "ones",
+        "start": 10.34,
+        "end": 10.58
+      },
+      {
+        "w": "came",
+        "start": 10.58,
+        "end": 11.9
+      },
+      {
+        "w": "and",
+        "start": 11.9,
+        "end": 12.08
+      },
+      {
+        "w": "they",
+        "start": 12.08,
+        "end": 12.22
+      },
+      {
+        "w": "put",
+        "start": 12.22,
+        "end": 12.36
+      },
+      {
+        "w": "her",
+        "start": 12.36,
+        "end": 12.46
+      },
+      {
+        "w": "in",
+        "start": 12.46,
+        "end": 12.6
+      },
+      {
+        "w": "with",
+        "start": 12.6,
+        "end": 12.76
+      },
+      {
+        "w": "me",
+        "start": 12.76,
+        "end": 13.22
+      }
+    ]
+  },
+  {
+    "line": "Long time I been burnin' in a black iron box",
+    "words": [
+      {
+        "w": "Long",
+        "start": 16.79,
+        "end": 17.35
+      },
+      {
+        "w": "time",
+        "start": 17.35,
+        "end": 17.71
+      },
+      {
+        "w": "I",
+        "start": 17.71,
+        "end": 17.93
+      },
+      {
+        "w": "been",
+        "start": 17.93,
+        "end": 18.17
+      },
+      {
+        "w": "burnin'",
+        "start": 18.17,
+        "end": 18.75
+      },
+      {
+        "w": "in",
+        "start": 18.75,
+        "end": 18.95
+      },
+      {
+        "w": "a",
+        "start": 18.95,
+        "end": 19.09
+      },
+      {
+        "w": "black",
+        "start": 19.09,
+        "end": 19.33
+      },
+      {
+        "w": "iron",
+        "start": 19.33,
+        "end": 19.67
+      },
+      {
+        "w": "box",
+        "start": 19.67,
+        "end": 20.07
+      }
+    ]
+  },
+  {
+    "line": "Granny Nightshade's kitchen, turnin' keys in the locks",
+    "words": [
+      {
+        "w": "Granny",
+        "start": 19.72,
+        "end": 20.32
+      },
+      {
+        "w": "Nightshade's",
+        "start": 20.32,
+        "end": 21.16
+      },
+      {
+        "w": "kitchen",
+        "start": 21.16,
+        "end": 21.48
+      },
+      {
+        "w": "turnin'",
+        "start": 21.64,
+        "end": 21.96
+      },
+      {
+        "w": "keys",
+        "start": 21.96,
+        "end": 22.18
+      },
+      {
+        "w": "in",
+        "start": 22.18,
+        "end": 22.4
+      },
+      {
+        "w": "the",
+        "start": 22.4,
+        "end": 22.58
+      },
+      {
+        "w": "locks",
+        "start": 22.58,
+        "end": 22.9
+      }
+    ]
+  },
+  {
+    "line": "She bound me to the oven, she worked me to the coal",
+    "words": [
+      {
+        "w": "She",
+        "start": 22.9,
+        "end": 23.52
+      },
+      {
+        "w": "bound",
+        "start": 23.52,
+        "end": 23.76
+      },
+      {
+        "w": "me",
+        "start": 23.76,
+        "end": 23.94
+      },
+      {
+        "w": "to",
+        "start": 23.94,
+        "end": 24.16
+      },
+      {
+        "w": "the",
+        "start": 24.16,
+        "end": 24.4
+      },
+      {
+        "w": "oven",
+        "start": 24.4,
+        "end": 24.7
+      },
+      {
+        "w": "she",
+        "start": 25.04,
+        "end": 25.14
+      },
+      {
+        "w": "worked",
+        "start": 25.14,
+        "end": 25.36
+      },
+      {
+        "w": "me",
+        "start": 25.36,
+        "end": 25.54
+      },
+      {
+        "w": "to",
+        "start": 25.54,
+        "end": 25.76
+      },
+      {
+        "w": "the",
+        "start": 25.76,
+        "end": 25.94
+      },
+      {
+        "w": "coal",
+        "start": 25.94,
+        "end": 26.28
+      }
+    ]
+  },
+  {
+    "line": "Bake the bread, heat the kettle, never mind my soul",
+    "words": [
+      {
+        "w": "Bake",
+        "start": 26.28,
+        "end": 26.52
+      },
+      {
+        "w": "the",
+        "start": 26.52,
+        "end": 26.74
+      },
+      {
+        "w": "bread",
+        "start": 26.74,
+        "end": 27.02
+      },
+      {
+        "w": "heat",
+        "start": 27.2,
+        "end": 27.36
+      },
+      {
+        "w": "the",
+        "start": 27.36,
+        "end": 27.56
+      },
+      {
+        "w": "kettle",
+        "start": 27.56,
+        "end": 27.84
+      },
+      {
+        "w": "never",
+        "start": 28.04,
+        "end": 28.28
+      },
+      {
+        "w": "mind",
+        "start": 28.28,
+        "end": 28.58
+      },
+      {
+        "w": "my",
+        "start": 28.58,
+        "end": 28.84
+      },
+      {
+        "w": "soul",
+        "start": 28.84,
+        "end": 29.22
+      }
+    ]
+  },
+  {
+    "line": "Prisoners in the pantry, little Mishka by the door",
+    "words": [
+      {
+        "w": "Prisoners",
+        "start": 29.22,
+        "end": 30.4
+      },
+      {
+        "w": "in",
+        "start": 30.4,
+        "end": 30.6
+      },
+      {
+        "w": "the",
+        "start": 30.6,
+        "end": 30.78
+      },
+      {
+        "w": "pantry",
+        "start": 30.78,
+        "end": 31.44
+      },
+      {
+        "w": "little",
+        "start": 32.06,
+        "end": 32.3
+      },
+      {
+        "w": "Mishka",
+        "start": 32.3,
+        "end": 32.92
+      },
+      {
+        "w": "by",
+        "start": 32.92,
+        "end": 33.34
+      },
+      {
+        "w": "the",
+        "start": 33.34,
+        "end": 33.76
+      },
+      {
+        "w": "door",
+        "start": 33.76,
+        "end": 34.12
+      }
+    ]
+  },
+  {
+    "line": "A dwarf named Elkhorn, and a handful more",
+    "words": [
+      {
+        "w": "A",
+        "start": 34.12,
+        "end": 36.34
+      },
+      {
+        "w": "dwarf",
+        "start": 36.34,
+        "end": 36.64
+      },
+      {
+        "w": "named",
+        "start": 36.64,
+        "end": 37.16
+      },
+      {
+        "w": "Elkhorn",
+        "start": 37.16,
+        "end": 37.92
+      },
+      {
+        "w": "and",
+        "start": 39.04,
+        "end": 39.42
+      },
+      {
+        "w": "a",
+        "start": 39.42,
+        "end": 39.58
+      },
+      {
+        "w": "handful",
+        "start": 39.58,
+        "end": 40.02
+      },
+      {
+        "w": "more",
+        "start": 40.02,
+        "end": 40.74
+      }
+    ]
+  },
+  {
+    "line": "I heard 'em, I couldn't help 'em, I was chained to the grate",
+    "words": [
+      {
+        "w": "I",
+        "start": 42.21,
+        "end": 42.85
+      },
+      {
+        "w": "heard",
+        "start": 42.85,
+        "end": 43.21
+      },
+      {
+        "w": "'em",
+        "start": 43.239,
+        "end": 43.4
+      },
+      {
+        "w": "I",
+        "start": 43.59,
+        "end": 43.65
+      },
+      {
+        "w": "couldn't",
+        "start": 43.65,
+        "end": 44.03
+      },
+      {
+        "w": "help",
+        "start": 44.03,
+        "end": 44.39
+      },
+      {
+        "w": "'em",
+        "start": 44.422,
+        "end": 44.6
+      },
+      {
+        "w": "I",
+        "start": 44.81,
+        "end": 46.23
+      },
+      {
+        "w": "was",
+        "start": 46.23,
+        "end": 46.39
+      },
+      {
+        "w": "chained",
+        "start": 46.39,
+        "end": 46.71
+      },
+      {
+        "w": "to",
+        "start": 46.71,
+        "end": 47.03
+      },
+      {
+        "w": "the",
+        "start": 47.03,
+        "end": 47.23
+      },
+      {
+        "w": "grate",
+        "start": 47.23,
+        "end": 47.57
+      }
+    ]
+  },
+  {
+    "line": "A fire with a master is a terrible fate",
+    "words": [
+      {
+        "w": "A",
+        "start": 47.1,
+        "end": 49.1
+      },
+      {
+        "w": "fire",
+        "start": 49.1,
+        "end": 49.48
+      },
+      {
+        "w": "with",
+        "start": 49.48,
+        "end": 49.78
+      },
+      {
+        "w": "a",
+        "start": 49.78,
+        "end": 49.96
+      },
+      {
+        "w": "master",
+        "start": 49.96,
+        "end": 50.5
+      },
+      {
+        "w": "is",
+        "start": 50.5,
+        "end": 51.38
+      },
+      {
+        "w": "a",
+        "start": 51.38,
+        "end": 51.64
+      },
+      {
+        "w": "terrible",
+        "start": 51.64,
+        "end": 52.24
+      },
+      {
+        "w": "fate",
+        "start": 52.24,
+        "end": 53.36
+      }
+    ]
+  },
+  {
+    "line": "Free the flame, free the flame",
+    "words": [
+      {
+        "w": "Free",
+        "start": 53.36,
+        "end": 56.16
+      },
+      {
+        "w": "the",
+        "start": 56.16,
+        "end": 56.34
+      },
+      {
+        "w": "flame",
+        "start": 56.34,
+        "end": 56.76
+      },
+      {
+        "w": "free",
+        "start": 57.34,
+        "end": 57.44
+      },
+      {
+        "w": "the",
+        "start": 57.44,
+        "end": 57.74
+      },
+      {
+        "w": "flame",
+        "start": 57.74,
+        "end": 58.22
+      }
+    ]
+  },
+  {
+    "line": "I ain't nobody's oven, I don't answer to a name",
+    "words": [
+      {
+        "w": "I",
+        "start": 58.22,
+        "end": 58.8
+      },
+      {
+        "w": "ain't",
+        "start": 58.8,
+        "end": 59.0
+      },
+      {
+        "w": "nobody's",
+        "start": 59.0,
+        "end": 59.7
+      },
+      {
+        "w": "oven",
+        "start": 59.7,
+        "end": 59.88
+      },
+      {
+        "w": "I",
+        "start": 59.88,
+        "end": 60.2
+      },
+      {
+        "w": "don't",
+        "start": 60.2,
+        "end": 60.4
+      },
+      {
+        "w": "answer",
+        "start": 60.4,
+        "end": 60.7
+      },
+      {
+        "w": "to",
+        "start": 60.7,
+        "end": 61.0
+      },
+      {
+        "w": "a",
+        "start": 61.0,
+        "end": 61.18
+      },
+      {
+        "w": "name",
+        "start": 61.18,
+        "end": 61.62
+      }
+    ]
+  },
+  {
+    "line": "Free the flame, free the flame",
+    "words": [
+      {
+        "w": "Free",
+        "start": 61.62,
+        "end": 62.56
+      },
+      {
+        "w": "the",
+        "start": 62.56,
+        "end": 62.74
+      },
+      {
+        "w": "flame",
+        "start": 62.74,
+        "end": 63.2
+      },
+      {
+        "w": "free",
+        "start": 63.48,
+        "end": 63.86
+      },
+      {
+        "w": "the",
+        "start": 63.86,
+        "end": 64.14
+      },
+      {
+        "w": "flame",
+        "start": 64.14,
+        "end": 64.62
+      }
+    ]
+  },
+  {
+    "line": "Granny went in the fire, and the fire felt no shame",
+    "words": [
+      {
+        "w": "Granny",
+        "start": 64.62,
+        "end": 65.12
+      },
+      {
+        "w": "went",
+        "start": 65.12,
+        "end": 65.46
+      },
+      {
+        "w": "in",
+        "start": 65.46,
+        "end": 65.78
+      },
+      {
+        "w": "the",
+        "start": 65.78,
+        "end": 65.94
+      },
+      {
+        "w": "fire",
+        "start": 65.94,
+        "end": 66.28
+      },
+      {
+        "w": "and",
+        "start": 66.28,
+        "end": 66.6
+      },
+      {
+        "w": "the",
+        "start": 66.6,
+        "end": 66.76
+      },
+      {
+        "w": "fire",
+        "start": 66.76,
+        "end": 67.08
+      },
+      {
+        "w": "felt",
+        "start": 67.08,
+        "end": 67.34
+      },
+      {
+        "w": "no",
+        "start": 67.34,
+        "end": 67.58
+      },
+      {
+        "w": "shame",
+        "start": 67.58,
+        "end": 68.0
+      }
+    ]
+  },
+  {
+    "line": "Free the flame, mon, free the flame",
+    "words": [
+      {
+        "w": "Free",
+        "start": 68.0,
+        "end": 68.96
+      },
+      {
+        "w": "the",
+        "start": 68.96,
+        "end": 69.14
+      },
+      {
+        "w": "flame",
+        "start": 69.14,
+        "end": 69.52
+      },
+      {
+        "w": "mon",
+        "start": 69.8,
+        "end": 69.82
+      },
+      {
+        "w": "free",
+        "start": 70.1,
+        "end": 70.22
+      },
+      {
+        "w": "the",
+        "start": 70.22,
+        "end": 70.56
+      },
+      {
+        "w": "flame",
+        "start": 70.56,
+        "end": 71.02
+      }
+    ]
+  },
+  {
+    "line": "Skabatha Nightshade, you should've known the game",
+    "words": [
+      {
+        "w": "Skabatha",
+        "start": 71.02,
+        "end": 71.86
+      },
+      {
+        "w": "Nightshade",
+        "start": 71.86,
+        "end": 72.58
+      },
+      {
+        "w": "you",
+        "start": 72.66,
+        "end": 72.74
+      },
+      {
+        "w": "should've",
+        "start": 72.74,
+        "end": 73.16
+      },
+      {
+        "w": "known",
+        "start": 73.16,
+        "end": 73.44
+      },
+      {
+        "w": "the",
+        "start": 73.44,
+        "end": 73.76
+      },
+      {
+        "w": "game",
+        "start": 73.76,
+        "end": 74.2
+      }
+    ]
+  },
+  {
+    "line": "You kept me in the iron, now I'm dancin' in the air",
+    "words": [
+      {
+        "w": "You",
+        "start": 74.2,
+        "end": 74.74
+      },
+      {
+        "w": "kept",
+        "start": 74.74,
+        "end": 74.96
+      },
+      {
+        "w": "me",
+        "start": 74.96,
+        "end": 75.2
+      },
+      {
+        "w": "in",
+        "start": 75.2,
+        "end": 75.4
+      },
+      {
+        "w": "the",
+        "start": 75.4,
+        "end": 75.62
+      },
+      {
+        "w": "iron",
+        "start": 75.62,
+        "end": 75.84
+      },
+      {
+        "w": "now",
+        "start": 75.84,
+        "end": 76.2
+      },
+      {
+        "w": "I'm",
+        "start": 76.2,
+        "end": 76.4
+      },
+      {
+        "w": "dancin'",
+        "start": 76.4,
+        "end": 76.82
+      },
+      {
+        "w": "in",
+        "start": 76.82,
+        "end": 77.02
+      },
+      {
+        "w": "the",
+        "start": 77.02,
+        "end": 77.18
+      },
+      {
+        "w": "air",
+        "start": 77.18,
+        "end": 77.7
+      }
+    ]
+  },
+  {
+    "line": "Free the flame, free the flame, I am finally there",
+    "words": [
+      {
+        "w": "Free",
+        "start": 77.7,
+        "end": 78.56
+      },
+      {
+        "w": "the",
+        "start": 78.56,
+        "end": 78.76
+      },
+      {
+        "w": "flame",
+        "start": 78.76,
+        "end": 79.08
+      },
+      {
+        "w": "free",
+        "start": 79.22,
+        "end": 79.36
+      },
+      {
+        "w": "the",
+        "start": 79.36,
+        "end": 79.56
+      },
+      {
+        "w": "flame",
+        "start": 79.56,
+        "end": 79.96
+      },
+      {
+        "w": "I",
+        "start": 80.1,
+        "end": 80.2
+      },
+      {
+        "w": "am",
+        "start": 80.2,
+        "end": 80.34
+      },
+      {
+        "w": "finally",
+        "start": 80.34,
+        "end": 80.76
+      },
+      {
+        "w": "there",
+        "start": 80.76,
+        "end": 81.66
+      }
+    ]
+  },
+  {
+    "line": "Then a fairy and a fairy and a dwarf and an elf",
+    "words": [
+      {
+        "w": "Then",
+        "start": 87.99,
+        "end": 88.53
+      },
+      {
+        "w": "a",
+        "start": 88.53,
+        "end": 88.79
+      },
+      {
+        "w": "fairy",
+        "start": 88.79,
+        "end": 89.21
+      },
+      {
+        "w": "and",
+        "start": 89.21,
+        "end": 90.27
+      },
+      {
+        "w": "a",
+        "start": 90.27,
+        "end": 90.39
+      },
+      {
+        "w": "fairy",
+        "start": 90.39,
+        "end": 90.71
+      },
+      {
+        "w": "and",
+        "start": 90.71,
+        "end": 90.71
+      },
+      {
+        "w": "a",
+        "start": 90.71,
+        "end": 90.71
+      },
+      {
+        "w": "dwarf",
+        "start": 90.71,
+        "end": 90.71
+      },
+      {
+        "w": "and",
+        "start": 90.71,
+        "end": 90.93
+      },
+      {
+        "w": "an",
+        "start": 90.93,
+        "end": 91.21
+      },
+      {
+        "w": "elf",
+        "start": 91.21,
+        "end": 91.47
+      }
+    ]
+  },
+  {
+    "line": "Came strollin' through Loomlurch to free more than themselves",
+    "words": [
+      {
+        "w": "Came",
+        "start": 91.45,
+        "end": 91.91
+      },
+      {
+        "w": "strollin'",
+        "start": 91.91,
+        "end": 92.29
+      },
+      {
+        "w": "through",
+        "start": 92.29,
+        "end": 92.71
+      },
+      {
+        "w": "Loomlurch",
+        "start": 92.71,
+        "end": 93.41
+      },
+      {
+        "w": "to",
+        "start": 93.41,
+        "end": 93.51
+      },
+      {
+        "w": "free",
+        "start": 93.51,
+        "end": 93.77
+      },
+      {
+        "w": "more",
+        "start": 93.77,
+        "end": 93.97
+      },
+      {
+        "w": "than",
+        "start": 93.97,
+        "end": 94.21
+      },
+      {
+        "w": "themselves",
+        "start": 94.21,
+        "end": 94.73
+      }
+    ]
+  },
+  {
+    "line": "They cracked the old kitchen, they opened the cages",
+    "words": [
+      {
+        "w": "They",
+        "start": 100.9,
+        "end": 101.16
+      },
+      {
+        "w": "cracked",
+        "start": 101.16,
+        "end": 101.36
+      },
+      {
+        "w": "the",
+        "start": 101.36,
+        "end": 101.62
+      },
+      {
+        "w": "old",
+        "start": 101.62,
+        "end": 101.92
+      },
+      {
+        "w": "kitchen",
+        "start": 101.92,
+        "end": 102.32
+      },
+      {
+        "w": "they",
+        "start": 102.56,
+        "end": 102.76
+      },
+      {
+        "w": "opened",
+        "start": 102.76,
+        "end": 103.14
+      },
+      {
+        "w": "the",
+        "start": 103.14,
+        "end": 103.4
+      },
+      {
+        "w": "cages",
+        "start": 103.4,
+        "end": 103.8
+      }
+    ]
+  },
+  {
+    "line": "They looked at the oven, and they turned a few pages",
+    "words": [
+      {
+        "w": "They",
+        "start": 103.8,
+        "end": 104.34
+      },
+      {
+        "w": "looked",
+        "start": 104.34,
+        "end": 104.56
+      },
+      {
+        "w": "at",
+        "start": 104.56,
+        "end": 104.88
+      },
+      {
+        "w": "the",
+        "start": 104.88,
+        "end": 105.2
+      },
+      {
+        "w": "oven",
+        "start": 105.2,
+        "end": 105.58
+      },
+      {
+        "w": "and",
+        "start": 105.58,
+        "end": 105.78
+      },
+      {
+        "w": "they",
+        "start": 105.78,
+        "end": 105.98
+      },
+      {
+        "w": "turned",
+        "start": 105.98,
+        "end": 106.24
+      },
+      {
+        "w": "a",
+        "start": 106.24,
+        "end": 106.38
+      },
+      {
+        "w": "few",
+        "start": 106.38,
+        "end": 106.7
+      },
+      {
+        "w": "pages",
+        "start": 106.7,
+        "end": 107.16
+      }
+    ]
+  },
+  {
+    "line": "I don't know who shoved her, I don't know who planned",
+    "words": [
+      {
+        "w": "I",
+        "start": 107.16,
+        "end": 107.54
+      },
+      {
+        "w": "don't",
+        "start": 107.54,
+        "end": 107.94
+      },
+      {
+        "w": "know",
+        "start": 107.94,
+        "end": 108.06
+      },
+      {
+        "w": "who",
+        "start": 108.06,
+        "end": 108.4
+      },
+      {
+        "w": "shoved",
+        "start": 108.4,
+        "end": 108.58
+      },
+      {
+        "w": "her",
+        "start": 108.58,
+        "end": 108.82
+      },
+      {
+        "w": "I",
+        "start": 109.12,
+        "end": 109.16
+      },
+      {
+        "w": "don't",
+        "start": 109.16,
+        "end": 109.44
+      },
+      {
+        "w": "know",
+        "start": 109.44,
+        "end": 109.64
+      },
+      {
+        "w": "who",
+        "start": 109.64,
+        "end": 110.0
+      },
+      {
+        "w": "planned",
+        "start": 110.0,
+        "end": 110.26
+      }
+    ]
+  },
+  {
+    "line": "I just know she came in, and I did what I can",
+    "words": [
+      {
+        "w": "I",
+        "start": 110.26,
+        "end": 110.56
+      },
+      {
+        "w": "just",
+        "start": 110.56,
+        "end": 110.72
+      },
+      {
+        "w": "know",
+        "start": 110.72,
+        "end": 110.94
+      },
+      {
+        "w": "she",
+        "start": 110.94,
+        "end": 111.14
+      },
+      {
+        "w": "came",
+        "start": 111.14,
+        "end": 111.54
+      },
+      {
+        "w": "in",
+        "start": 111.54,
+        "end": 111.64
+      },
+      {
+        "w": "and",
+        "start": 111.64,
+        "end": 112.18
+      },
+      {
+        "w": "I",
+        "start": 112.18,
+        "end": 112.36
+      },
+      {
+        "w": "did",
+        "start": 112.36,
+        "end": 112.58
+      },
+      {
+        "w": "what",
+        "start": 112.58,
+        "end": 112.9
+      },
+      {
+        "w": "I",
+        "start": 112.9,
+        "end": 113.14
+      },
+      {
+        "w": "can",
+        "start": 113.14,
+        "end": 113.54
+      }
+    ]
+  },
+  {
+    "line": "The warden hit the embers and the embers hit back",
+    "words": [
+      {
+        "w": "The",
+        "start": 113.9,
+        "end": 113.96
+      },
+      {
+        "w": "warden",
+        "start": 113.96,
+        "end": 114.3
+      },
+      {
+        "w": "hit",
+        "start": 114.3,
+        "end": 114.56
+      },
+      {
+        "w": "the",
+        "start": 114.56,
+        "end": 114.84
+      },
+      {
+        "w": "embers",
+        "start": 114.84,
+        "end": 115.18
+      },
+      {
+        "w": "and",
+        "start": 115.18,
+        "end": 115.4
+      },
+      {
+        "w": "the",
+        "start": 115.4,
+        "end": 115.6
+      },
+      {
+        "w": "embers",
+        "start": 115.6,
+        "end": 116.0
+      },
+      {
+        "w": "hit",
+        "start": 116.0,
+        "end": 116.24
+      },
+      {
+        "w": "back",
+        "start": 116.24,
+        "end": 116.68
+      }
+    ]
+  },
+  {
+    "line": "Granny Nightshade went to ashes, and I slipped through the crack",
+    "words": [
+      {
+        "w": "Granny",
+        "start": 116.68,
+        "end": 117.12
+      },
+      {
+        "w": "Nightshade",
+        "start": 117.12,
+        "end": 117.56
+      },
+      {
+        "w": "went",
+        "start": 117.56,
+        "end": 117.74
+      },
+      {
+        "w": "to",
+        "start": 117.74,
+        "end": 118.0
+      },
+      {
+        "w": "ashes",
+        "start": 118.0,
+        "end": 118.26
+      },
+      {
+        "w": "and",
+        "start": 118.26,
+        "end": 118.6
+      },
+      {
+        "w": "I",
+        "start": 118.6,
+        "end": 118.76
+      },
+      {
+        "w": "slipped",
+        "start": 118.76,
+        "end": 118.96
+      },
+      {
+        "w": "through",
+        "start": 118.96,
+        "end": 119.32
+      },
+      {
+        "w": "the",
+        "start": 119.32,
+        "end": 119.56
+      },
+      {
+        "w": "crack",
+        "start": 119.56,
+        "end": 119.86
+      }
+    ]
+  },
+  {
+    "line": "Free the flame, free the flame",
+    "words": [
+      {
+        "w": "Free",
+        "start": 119.86,
+        "end": 120.18
+      },
+      {
+        "w": "the",
+        "start": 120.18,
+        "end": 120.34
+      },
+      {
+        "w": "flame",
+        "start": 120.34,
+        "end": 120.7
+      },
+      {
+        "w": "free",
+        "start": 121.26,
+        "end": 121.4
+      },
+      {
+        "w": "the",
+        "start": 121.4,
+        "end": 121.74
+      },
+      {
+        "w": "flame",
+        "start": 121.74,
+        "end": 122.22
+      }
+    ]
+  },
+  {
+    "line": "I ain't nobody's oven, I don't answer to a name",
+    "words": [
+      {
+        "w": "I",
+        "start": 122.22,
+        "end": 122.8
+      },
+      {
+        "w": "ain't",
+        "start": 122.8,
+        "end": 122.98
+      },
+      {
+        "w": "nobody's",
+        "start": 122.98,
+        "end": 123.7
+      },
+      {
+        "w": "oven",
+        "start": 123.7,
+        "end": 123.92
+      },
+      {
+        "w": "I",
+        "start": 124.1,
+        "end": 124.2
+      },
+      {
+        "w": "don't",
+        "start": 124.2,
+        "end": 124.38
+      },
+      {
+        "w": "answer",
+        "start": 124.38,
+        "end": 124.72
+      },
+      {
+        "w": "to",
+        "start": 124.72,
+        "end": 125.0
+      },
+      {
+        "w": "a",
+        "start": 125.0,
+        "end": 125.18
+      },
+      {
+        "w": "name",
+        "start": 125.18,
+        "end": 125.64
+      }
+    ]
+  },
+  {
+    "line": "Free the flame, free the flame",
+    "words": [
+      {
+        "w": "Free",
+        "start": 125.64,
+        "end": 126.56
+      },
+      {
+        "w": "the",
+        "start": 126.56,
+        "end": 126.74
+      },
+      {
+        "w": "flame",
+        "start": 126.74,
+        "end": 127.12
+      },
+      {
+        "w": "free",
+        "start": 127.5,
+        "end": 127.84
+      },
+      {
+        "w": "the",
+        "start": 127.84,
+        "end": 128.14
+      },
+      {
+        "w": "flame",
+        "start": 128.14,
+        "end": 128.62
+      }
+    ]
+  },
+  {
+    "line": "Granny went in the fire, and the fire felt no shame",
+    "words": [
+      {
+        "w": "Granny",
+        "start": 128.62,
+        "end": 129.12
+      },
+      {
+        "w": "went",
+        "start": 129.12,
+        "end": 129.46
+      },
+      {
+        "w": "in",
+        "start": 129.46,
+        "end": 129.8
+      },
+      {
+        "w": "the",
+        "start": 129.8,
+        "end": 129.96
+      },
+      {
+        "w": "fire",
+        "start": 129.96,
+        "end": 130.26
+      },
+      {
+        "w": "and",
+        "start": 130.28,
+        "end": 130.6
+      },
+      {
+        "w": "the",
+        "start": 130.6,
+        "end": 130.76
+      },
+      {
+        "w": "fire",
+        "start": 130.76,
+        "end": 131.04
+      },
+      {
+        "w": "felt",
+        "start": 131.04,
+        "end": 131.34
+      },
+      {
+        "w": "no",
+        "start": 131.34,
+        "end": 131.6
+      },
+      {
+        "w": "shame",
+        "start": 131.6,
+        "end": 132.02
+      }
+    ]
+  },
+  {
+    "line": "Free the flame, mon, free the flame",
+    "words": [
+      {
+        "w": "Free",
+        "start": 132.02,
+        "end": 132.96
+      },
+      {
+        "w": "the",
+        "start": 132.96,
+        "end": 133.14
+      },
+      {
+        "w": "flame",
+        "start": 133.14,
+        "end": 133.52
+      },
+      {
+        "w": "mon",
+        "start": 133.78,
+        "end": 133.84
+      },
+      {
+        "w": "free",
+        "start": 134.04,
+        "end": 134.24
+      },
+      {
+        "w": "the",
+        "start": 134.24,
+        "end": 134.56
+      },
+      {
+        "w": "flame",
+        "start": 134.56,
+        "end": 135.06
+      }
+    ]
+  },
+  {
+    "line": "Skabatha Nightshade, you should've known the game",
+    "words": [
+      {
+        "w": "Skabatha",
+        "start": 135.06,
+        "end": 135.82
+      },
+      {
+        "w": "Nightshade",
+        "start": 135.82,
+        "end": 136.56
+      },
+      {
+        "w": "you",
+        "start": 136.72,
+        "end": 136.74
+      },
+      {
+        "w": "should've",
+        "start": 136.74,
+        "end": 137.14
+      },
+      {
+        "w": "known",
+        "start": 137.14,
+        "end": 137.38
+      },
+      {
+        "w": "the",
+        "start": 137.38,
+        "end": 137.76
+      },
+      {
+        "w": "game",
+        "start": 137.76,
+        "end": 138.18
+      }
+    ]
+  },
+  {
+    "line": "You kept me in the iron, now I'm dancin' in the air",
+    "words": [
+      {
+        "w": "You",
+        "start": 138.18,
+        "end": 138.74
+      },
+      {
+        "w": "kept",
+        "start": 138.74,
+        "end": 138.96
+      },
+      {
+        "w": "me",
+        "start": 138.96,
+        "end": 139.22
+      },
+      {
+        "w": "in",
+        "start": 139.22,
+        "end": 139.42
+      },
+      {
+        "w": "the",
+        "start": 139.42,
+        "end": 139.64
+      },
+      {
+        "w": "iron",
+        "start": 139.64,
+        "end": 139.84
+      },
+      {
+        "w": "now",
+        "start": 139.9,
+        "end": 140.22
+      },
+      {
+        "w": "I'm",
+        "start": 140.22,
+        "end": 140.42
+      },
+      {
+        "w": "dancin'",
+        "start": 140.42,
+        "end": 140.8
+      },
+      {
+        "w": "in",
+        "start": 140.82,
+        "end": 141.02
+      },
+      {
+        "w": "the",
+        "start": 141.02,
+        "end": 141.18
+      },
+      {
+        "w": "air",
+        "start": 141.18,
+        "end": 141.54
+      }
+    ]
+  },
+  {
+    "line": "Free the flame, free the flame, I am finally there",
+    "words": [
+      {
+        "w": "Free",
+        "start": 141.54,
+        "end": 142.54
+      },
+      {
+        "w": "the",
+        "start": 142.54,
+        "end": 142.74
+      },
+      {
+        "w": "flame",
+        "start": 142.74,
+        "end": 143.12
+      },
+      {
+        "w": "free",
+        "start": 143.34,
+        "end": 143.38
+      },
+      {
+        "w": "the",
+        "start": 143.38,
+        "end": 143.56
+      },
+      {
+        "w": "flame",
+        "start": 143.56,
+        "end": 143.94
+      },
+      {
+        "w": "I",
+        "start": 144.18,
+        "end": 144.2
+      },
+      {
+        "w": "am",
+        "start": 144.2,
+        "end": 144.38
+      },
+      {
+        "w": "finally",
+        "start": 144.38,
+        "end": 144.88
+      },
+      {
+        "w": "there",
+        "start": 144.88,
+        "end": 145.68
+      }
+    ]
+  },
+  {
+    "line": "Don't you weep for Granny, she was wicked to the bone",
+    "words": [
+      {
+        "w": "Don't",
+        "start": 151.96,
+        "end": 152.56
+      },
+      {
+        "w": "you",
+        "start": 152.56,
+        "end": 152.72
+      },
+      {
+        "w": "weep",
+        "start": 152.72,
+        "end": 152.96
+      },
+      {
+        "w": "for",
+        "start": 152.96,
+        "end": 153.38
+      },
+      {
+        "w": "Granny",
+        "start": 153.38,
+        "end": 153.82
+      },
+      {
+        "w": "she",
+        "start": 153.9,
+        "end": 154.06
+      },
+      {
+        "w": "was",
+        "start": 154.06,
+        "end": 154.28
+      },
+      {
+        "w": "wicked",
+        "start": 154.28,
+        "end": 154.54
+      },
+      {
+        "w": "to",
+        "start": 154.54,
+        "end": 154.9
+      },
+      {
+        "w": "the",
+        "start": 154.9,
+        "end": 155.1
+      },
+      {
+        "w": "bone",
+        "start": 155.1,
+        "end": 155.46
+      }
+    ]
+  },
+  {
+    "line": "She cooked in this kitchen and she made it a prison home",
+    "words": [
+      {
+        "w": "She",
+        "start": 155.14,
+        "end": 155.54
+      },
+      {
+        "w": "cooked",
+        "start": 155.54,
+        "end": 155.82
+      },
+      {
+        "w": "in",
+        "start": 155.82,
+        "end": 156.2
+      },
+      {
+        "w": "this",
+        "start": 156.2,
+        "end": 156.38
+      },
+      {
+        "w": "kitchen",
+        "start": 156.38,
+        "end": 156.72
+      },
+      {
+        "w": "and",
+        "start": 156.72,
+        "end": 156.96
+      },
+      {
+        "w": "she",
+        "start": 156.96,
+        "end": 157.16
+      },
+      {
+        "w": "made",
+        "start": 157.16,
+        "end": 157.54
+      },
+      {
+        "w": "it",
+        "start": 157.54,
+        "end": 157.78
+      },
+      {
+        "w": "a",
+        "start": 157.78,
+        "end": 157.98
+      },
+      {
+        "w": "prison",
+        "start": 157.98,
+        "end": 158.3
+      },
+      {
+        "w": "home",
+        "start": 158.3,
+        "end": 158.72
+      }
+    ]
+  },
+  {
+    "line": "Hag of Thither, sister of the coven three",
+    "words": [
+      {
+        "w": "Hag",
+        "start": 158.72,
+        "end": 159.14
+      },
+      {
+        "w": "of",
+        "start": 160.54,
+        "end": 161.0
+      },
+      {
+        "w": "Thither",
+        "start": 161.003,
+        "end": 161.02
+      },
+      {
+        "w": "sister",
+        "start": 160.16,
+        "end": 160.54
+      },
+      {
+        "w": "of",
+        "start": 160.575,
+        "end": 160.77
+      },
+      {
+        "w": "the",
+        "start": 161.0,
+        "end": 161.26
+      },
+      {
+        "w": "coven",
+        "start": 161.26,
+        "end": 162.0
+      },
+      {
+        "w": "three",
+        "start": 162.003,
+        "end": 162.02
+      }
+    ]
+  },
+  {
+    "line": "You made me do the burnin'... then you burned in front of me",
+    "words": [
+      {
+        "w": "You",
+        "start": 164.18,
+        "end": 164.78
+      },
+      {
+        "w": "made",
+        "start": 164.78,
+        "end": 165.04
+      },
+      {
+        "w": "me",
+        "start": 165.04,
+        "end": 165.24
+      },
+      {
+        "w": "do",
+        "start": 165.24,
+        "end": 165.46
+      },
+      {
+        "w": "the",
+        "start": 165.46,
+        "end": 165.66
+      },
+      {
+        "w": "burnin'",
+        "start": 165.66,
+        "end": 166.8
+      },
+      {
+        "w": "then",
+        "start": 166.8,
+        "end": 167.06
+      },
+      {
+        "w": "you",
+        "start": 167.06,
+        "end": 167.24
+      },
+      {
+        "w": "burned",
+        "start": 167.24,
+        "end": 167.62
+      },
+      {
+        "w": "in",
+        "start": 167.62,
+        "end": 168.0
+      },
+      {
+        "w": "front",
+        "start": 168.0,
+        "end": 168.26
+      },
+      {
+        "w": "of",
+        "start": 168.26,
+        "end": 168.62
+      },
+      {
+        "w": "me",
+        "start": 168.62,
+        "end": 169.34
+      }
+    ]
+  },
+  {
+    "line": "Free the flame, free the flame",
+    "words": [
+      {
+        "w": "Free",
+        "start": 168.86,
+        "end": 171.36
+      },
+      {
+        "w": "the",
+        "start": 171.36,
+        "end": 171.54
+      },
+      {
+        "w": "flame",
+        "start": 171.54,
+        "end": 171.96
+      },
+      {
+        "w": "free",
+        "start": 172.24,
+        "end": 172.64
+      },
+      {
+        "w": "the",
+        "start": 172.64,
+        "end": 172.94
+      },
+      {
+        "w": "flame",
+        "start": 172.94,
+        "end": 173.46
+      }
+    ]
+  },
+  {
+    "line": "I ain't nobody's oven, I don't answer to a name",
+    "words": [
+      {
+        "w": "I",
+        "start": 173.46,
+        "end": 174.0
+      },
+      {
+        "w": "ain't",
+        "start": 174.0,
+        "end": 174.18
+      },
+      {
+        "w": "nobody's",
+        "start": 174.18,
+        "end": 174.9
+      },
+      {
+        "w": "oven",
+        "start": 174.9,
+        "end": 175.12
+      },
+      {
+        "w": "I",
+        "start": 175.12,
+        "end": 175.38
+      },
+      {
+        "w": "don't",
+        "start": 175.38,
+        "end": 175.6
+      },
+      {
+        "w": "answer",
+        "start": 175.6,
+        "end": 175.9
+      },
+      {
+        "w": "to",
+        "start": 175.9,
+        "end": 176.2
+      },
+      {
+        "w": "a",
+        "start": 176.2,
+        "end": 176.4
+      },
+      {
+        "w": "name",
+        "start": 176.4,
+        "end": 176.86
+      }
+    ]
+  },
+  {
+    "line": "Free the flame, free the flame",
+    "words": [
+      {
+        "w": "Free",
+        "start": 176.86,
+        "end": 177.76
+      },
+      {
+        "w": "the",
+        "start": 177.76,
+        "end": 177.94
+      },
+      {
+        "w": "flame",
+        "start": 177.94,
+        "end": 178.34
+      },
+      {
+        "w": "free",
+        "start": 178.7,
+        "end": 179.04
+      },
+      {
+        "w": "the",
+        "start": 179.04,
+        "end": 179.34
+      },
+      {
+        "w": "flame",
+        "start": 179.34,
+        "end": 179.84
+      }
+    ]
+  },
+  {
+    "line": "Granny went in the fire, and the fire felt no shame",
+    "words": [
+      {
+        "w": "Granny",
+        "start": 179.84,
+        "end": 180.34
+      },
+      {
+        "w": "went",
+        "start": 180.34,
+        "end": 180.64
+      },
+      {
+        "w": "in",
+        "start": 180.64,
+        "end": 180.98
+      },
+      {
+        "w": "the",
+        "start": 180.98,
+        "end": 181.16
+      },
+      {
+        "w": "fire",
+        "start": 181.16,
+        "end": 181.48
+      },
+      {
+        "w": "and",
+        "start": 181.48,
+        "end": 181.82
+      },
+      {
+        "w": "the",
+        "start": 181.82,
+        "end": 181.96
+      },
+      {
+        "w": "fire",
+        "start": 181.96,
+        "end": 182.26
+      },
+      {
+        "w": "felt",
+        "start": 182.26,
+        "end": 182.54
+      },
+      {
+        "w": "no",
+        "start": 182.54,
+        "end": 182.8
+      },
+      {
+        "w": "shame",
+        "start": 182.8,
+        "end": 183.24
+      }
+    ]
+  },
+  {
+    "line": "Free the flame, mon, free the flame",
+    "words": [
+      {
+        "w": "Free",
+        "start": 183.24,
+        "end": 184.16
+      },
+      {
+        "w": "the",
+        "start": 184.16,
+        "end": 184.34
+      },
+      {
+        "w": "flame",
+        "start": 184.34,
+        "end": 184.68
+      },
+      {
+        "w": "mon",
+        "start": 184.98,
+        "end": 185.04
+      },
+      {
+        "w": "free",
+        "start": 185.22,
+        "end": 185.44
+      },
+      {
+        "w": "the",
+        "start": 185.44,
+        "end": 185.74
+      },
+      {
+        "w": "flame",
+        "start": 185.74,
+        "end": 186.28
+      }
+    ]
+  },
+  {
+    "line": "Tell Bavlorna, tell Endelyn, tell the trees, tell the sky",
+    "words": [
+      {
+        "w": "Tell",
+        "start": 186.28,
+        "end": 186.76
+      },
+      {
+        "w": "Bavlorna",
+        "start": 186.806,
+        "end": 187.07
+      },
+      {
+        "w": "tell",
+        "start": 187.38,
+        "end": 187.6
+      },
+      {
+        "w": "Endelyn",
+        "start": 187.655,
+        "end": 187.97
+      },
+      {
+        "w": "tell",
+        "start": 188.34,
+        "end": 188.38
+      },
+      {
+        "w": "the",
+        "start": 188.38,
+        "end": 188.54
+      },
+      {
+        "w": "trees",
+        "start": 188.54,
+        "end": 188.72
+      },
+      {
+        "w": "tell",
+        "start": 188.96,
+        "end": 188.96
+      },
+      {
+        "w": "the",
+        "start": 188.96,
+        "end": 189.12
+      },
+      {
+        "w": "sky",
+        "start": 189.12,
+        "end": 189.52
+      }
+    ]
+  },
+  {
+    "line": "The oven is empty, and the fire learned to fly",
+    "words": [
+      {
+        "w": "The",
+        "start": 189.52,
+        "end": 190.18
+      },
+      {
+        "w": "oven",
+        "start": 190.18,
+        "end": 190.5
+      },
+      {
+        "w": "is",
+        "start": 190.5,
+        "end": 190.78
+      },
+      {
+        "w": "empty",
+        "start": 190.78,
+        "end": 191.08
+      },
+      {
+        "w": "and",
+        "start": 191.08,
+        "end": 191.4
+      },
+      {
+        "w": "the",
+        "start": 191.4,
+        "end": 191.54
+      },
+      {
+        "w": "fire",
+        "start": 191.54,
+        "end": 191.82
+      },
+      {
+        "w": "learned",
+        "start": 191.82,
+        "end": 192.14
+      },
+      {
+        "w": "to",
+        "start": 192.14,
+        "end": 192.34
+      },
+      {
+        "w": "fly",
+        "start": 192.34,
+        "end": 192.8
+      }
+    ]
+  },
+  {
+    "line": "Free the flame, free the flame, I am finally free",
+    "words": [
+      {
+        "w": "Free",
+        "start": 192.8,
+        "end": 193.74
+      },
+      {
+        "w": "the",
+        "start": 193.74,
+        "end": 193.94
+      },
+      {
+        "w": "flame",
+        "start": 193.94,
+        "end": 194.26
+      },
+      {
+        "w": "free",
+        "start": 194.5,
+        "end": 194.54
+      },
+      {
+        "w": "the",
+        "start": 194.54,
+        "end": 194.72
+      },
+      {
+        "w": "flame",
+        "start": 194.72,
+        "end": 195.12
+      },
+      {
+        "w": "I",
+        "start": 195.36,
+        "end": 195.4
+      },
+      {
+        "w": "am",
+        "start": 195.4,
+        "end": 195.58
+      },
+      {
+        "w": "finally",
+        "start": 195.58,
+        "end": 196.04
+      },
+      {
+        "w": "free",
+        "start": 196.04,
+        "end": 196.68
+      }
+    ]
+  }
+]

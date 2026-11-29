@@ -277,44 +277,67 @@
       if (section === 'spells' && window.BlingusData?.getSpellTree) {
         const tree = window.BlingusData.getSpellTree();
         const optionByValue = new Map(options.map((o) => [o.value, o]));
+        
+        // Add collapse all / expand all controls if CollapsibleSections utility is available
+        if (window.CollapsibleSections) {
+          const controls = window.CollapsibleSections.createControls('categoryChips');
+          categoryChipsContainer.appendChild(controls);
+        }
+        
         let chipIndex = 0;
         tree.forEach((group) => {
           const ids = (group.ids || []).filter((id) => optionByValue.has(id));
           if (!ids.length) return;
-          const block = document.createElement('div');
-          block.className = 'spell-tree__group';
-          const toggle = document.createElement('button');
-          toggle.type = 'button';
-          toggle.className = 'spell-tree__toggle';
-          const collapsed = collapsedSpellGroups.has(group.id || group.label);
-          toggle.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
-          toggle.textContent = group.label;
+          
+          // Create chips container for this group
           const chips = document.createElement('div');
           chips.className = 'chips spell-tree__chips';
           chips.setAttribute('role', 'group');
           chips.setAttribute('aria-label', group.label);
-          if (collapsed) {
-            block.classList.add('spell-tree__group--collapsed');
-            chips.hidden = true;
-          }
-          toggle.addEventListener('click', (e) => {
-            e.preventDefault();
-            e.stopPropagation();
-            const open = toggle.getAttribute('aria-expanded') !== 'true';
-            toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-            block.classList.toggle('spell-tree__group--collapsed', !open);
-            chips.hidden = !open;
-            const key = group.id || group.label;
-            if (open) collapsedSpellGroups.delete(key);
-            else collapsedSpellGroups.add(key);
-          });
+          
           ids.forEach((id) => {
             addChip(chips, optionByValue.get(id), chipIndex);
             chipIndex += 1;
           });
-          block.appendChild(toggle);
-          block.appendChild(chips);
-          categoryChipsContainer.appendChild(block);
+          
+          // Wrap in collapsible section if utility is available
+          if (window.CollapsibleSections) {
+            const sectionId = `spell-level-${group.id || group.label.replace(/\s+/g, '-').toLowerCase()}`;
+            const collapsibleSection = window.CollapsibleSections.create(
+              sectionId,
+              group.label,
+              chips
+            );
+            categoryChipsContainer.appendChild(collapsibleSection);
+          } else {
+            // Fallback to old spell-tree toggle system
+            const block = document.createElement('div');
+            block.className = 'spell-tree__group';
+            const toggle = document.createElement('button');
+            toggle.type = 'button';
+            toggle.className = 'spell-tree__toggle';
+            const collapsed = collapsedSpellGroups.has(group.id || group.label);
+            toggle.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+            toggle.textContent = group.label;
+            if (collapsed) {
+              block.classList.add('spell-tree__group--collapsed');
+              chips.hidden = true;
+            }
+            toggle.addEventListener('click', (e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              const open = toggle.getAttribute('aria-expanded') !== 'true';
+              toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+              block.classList.toggle('spell-tree__group--collapsed', !open);
+              chips.hidden = !open;
+              const key = group.id || group.label;
+              if (open) collapsedSpellGroups.delete(key);
+              else collapsedSpellGroups.add(key);
+            });
+            block.appendChild(toggle);
+            block.appendChild(chips);
+            categoryChipsContainer.appendChild(block);
+          }
         });
         if (!currentCategory && options[0]) currentCategory = options[0].value;
       } else {

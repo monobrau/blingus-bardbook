@@ -1,0 +1,1847 @@
+[
+  {
+    "line": "Live from the dungeon, it's the most dangerous game in the realms!",
+    "words": [
+      {
+        "w": "Live",
+        "start": 7.39,
+        "end": 7.697
+      },
+      {
+        "w": "from",
+        "start": 7.697,
+        "end": 8.003
+      },
+      {
+        "w": "the",
+        "start": 8.003,
+        "end": 8.31
+      },
+      {
+        "w": "dungeon,",
+        "start": 8.31,
+        "end": 8.617
+      },
+      {
+        "w": "it's",
+        "start": 8.617,
+        "end": 8.923
+      },
+      {
+        "w": "the",
+        "start": 8.923,
+        "end": 9.23
+      },
+      {
+        "w": "most",
+        "start": 9.23,
+        "end": 9.537
+      },
+      {
+        "w": "dangerous",
+        "start": 9.537,
+        "end": 9.843
+      },
+      {
+        "w": "game",
+        "start": 9.843,
+        "end": 10.15
+      },
+      {
+        "w": "in",
+        "start": 10.15,
+        "end": 10.457
+      },
+      {
+        "w": "the",
+        "start": 10.457,
+        "end": 10.763
+      },
+      {
+        "w": "realms!",
+        "start": 10.763,
+        "end": 11.07
+      }
+    ]
+  },
+  {
+    "line": "Here's your host, the most overpowered wizard in Second Edition...",
+    "words": [
+      {
+        "w": "Here's",
+        "start": 11.07,
+        "end": 11.398
+      },
+      {
+        "w": "your",
+        "start": 11.398,
+        "end": 11.726
+      },
+      {
+        "w": "host,",
+        "start": 11.726,
+        "end": 12.054
+      },
+      {
+        "w": "the",
+        "start": 12.054,
+        "end": 12.382
+      },
+      {
+        "w": "most",
+        "start": 12.382,
+        "end": 12.71
+      },
+      {
+        "w": "overpowered",
+        "start": 12.71,
+        "end": 13.038
+      },
+      {
+        "w": "wizard",
+        "start": 13.038,
+        "end": 13.366
+      },
+      {
+        "w": "in",
+        "start": 13.366,
+        "end": 13.694
+      },
+      {
+        "w": "Second",
+        "start": 13.694,
+        "end": 14.022
+      },
+      {
+        "w": "Edition...",
+        "start": 14.022,
+        "end": 14.35
+      }
+    ]
+  },
+  {
+    "line": "MANDRAKE!",
+    "words": [
+      {
+        "w": "MANDRAKE!",
+        "start": 14.35,
+        "end": 15.22
+      }
+    ]
+  },
+  {
+    "line": "Welcome, contestants, step right up and take your place",
+    "words": [
+      {
+        "w": "Welcome,",
+        "start": 15.22,
+        "end": 15.532
+      },
+      {
+        "w": "contestants,",
+        "start": 15.532,
+        "end": 15.844
+      },
+      {
+        "w": "step",
+        "start": 15.844,
+        "end": 16.157
+      },
+      {
+        "w": "right",
+        "start": 16.157,
+        "end": 16.469
+      },
+      {
+        "w": "up",
+        "start": 16.469,
+        "end": 16.781
+      },
+      {
+        "w": "and",
+        "start": 16.781,
+        "end": 17.093
+      },
+      {
+        "w": "take",
+        "start": 17.093,
+        "end": 17.406
+      },
+      {
+        "w": "your",
+        "start": 17.406,
+        "end": 17.718
+      },
+      {
+        "w": "place",
+        "start": 17.718,
+        "end": 18.03
+      }
+    ]
+  },
+  {
+    "line": "The DM let me write my spells, so lava's in your face",
+    "words": [
+      {
+        "w": "The",
+        "start": 18.03,
+        "end": 18.347
+      },
+      {
+        "w": "DM",
+        "start": 18.347,
+        "end": 18.663
+      },
+      {
+        "w": "let",
+        "start": 18.663,
+        "end": 18.98
+      },
+      {
+        "w": "me",
+        "start": 18.98,
+        "end": 19.297
+      },
+      {
+        "w": "write",
+        "start": 19.297,
+        "end": 19.613
+      },
+      {
+        "w": "my",
+        "start": 19.613,
+        "end": 19.93
+      },
+      {
+        "w": "spells,",
+        "start": 19.93,
+        "end": 20.247
+      },
+      {
+        "w": "so",
+        "start": 20.247,
+        "end": 20.563
+      },
+      {
+        "w": "lava's",
+        "start": 20.563,
+        "end": 20.88
+      },
+      {
+        "w": "in",
+        "start": 20.88,
+        "end": 21.197
+      },
+      {
+        "w": "your",
+        "start": 21.197,
+        "end": 21.513
+      },
+      {
+        "w": "face",
+        "start": 21.513,
+        "end": 21.83
+      }
+    ]
+  },
+  {
+    "line": "Alteration magic, baby, reasonable radius, too",
+    "words": [
+      {
+        "w": "Alteration",
+        "start": 21.83,
+        "end": 22.457
+      },
+      {
+        "w": "magic,",
+        "start": 22.457,
+        "end": 23.083
+      },
+      {
+        "w": "baby,",
+        "start": 23.083,
+        "end": 23.71
+      },
+      {
+        "w": "reasonable",
+        "start": 23.71,
+        "end": 24.337
+      },
+      {
+        "w": "radius,",
+        "start": 24.337,
+        "end": 24.963
+      },
+      {
+        "w": "too",
+        "start": 24.963,
+        "end": 25.59
+      }
+    ]
+  },
+  {
+    "line": "A giant pit of molten fun is opening up for you",
+    "words": [
+      {
+        "w": "A",
+        "start": 25.59,
+        "end": 25.969
+      },
+      {
+        "w": "giant",
+        "start": 25.969,
+        "end": 26.348
+      },
+      {
+        "w": "pit",
+        "start": 26.348,
+        "end": 26.727
+      },
+      {
+        "w": "of",
+        "start": 26.727,
+        "end": 27.106
+      },
+      {
+        "w": "molten",
+        "start": 27.106,
+        "end": 27.485
+      },
+      {
+        "w": "fun",
+        "start": 27.485,
+        "end": 27.864
+      },
+      {
+        "w": "is",
+        "start": 27.864,
+        "end": 28.243
+      },
+      {
+        "w": "opening",
+        "start": 28.243,
+        "end": 28.622
+      },
+      {
+        "w": "up",
+        "start": 28.622,
+        "end": 29.001
+      },
+      {
+        "w": "for",
+        "start": 29.001,
+        "end": 29.38
+      },
+      {
+        "w": "you",
+        "start": 29.38,
+        "end": 29.759
+      }
+    ]
+  },
+  {
+    "line": "Roll Dex!",
+    "words": [
+      {
+        "w": "Roll",
+        "start": 29.759,
+        "end": 30.733
+      },
+      {
+        "w": "Dex!",
+        "start": 30.733,
+        "end": 31.706
+      }
+    ]
+  },
+  {
+    "line": "Roll Dex!",
+    "words": [
+      {
+        "w": "Roll",
+        "start": 31.706,
+        "end": 33.538
+      },
+      {
+        "w": "Dex!",
+        "start": 33.538,
+        "end": 35.37
+      }
+    ]
+  },
+  {
+    "line": "It's Mandrake's Pit o' Fun! Come on down, come on in!",
+    "words": [
+      {
+        "w": "It's",
+        "start": 35.37,
+        "end": 35.71
+      },
+      {
+        "w": "Mandrake's",
+        "start": 35.71,
+        "end": 36.05
+      },
+      {
+        "w": "Pit",
+        "start": 36.05,
+        "end": 36.39
+      },
+      {
+        "w": "o'",
+        "start": 36.39,
+        "end": 36.73
+      },
+      {
+        "w": "Fun!",
+        "start": 36.73,
+        "end": 37.07
+      },
+      {
+        "w": "Come",
+        "start": 37.07,
+        "end": 37.41
+      },
+      {
+        "w": "on",
+        "start": 37.41,
+        "end": 37.75
+      },
+      {
+        "w": "down,",
+        "start": 37.75,
+        "end": 38.09
+      },
+      {
+        "w": "come",
+        "start": 38.09,
+        "end": 38.43
+      },
+      {
+        "w": "on",
+        "start": 38.43,
+        "end": 38.77
+      },
+      {
+        "w": "in!",
+        "start": 38.77,
+        "end": 39.11
+      }
+    ]
+  },
+  {
+    "line": "Make your Dexterity check, or you're cookin' in your skin!",
+    "words": [
+      {
+        "w": "Make",
+        "start": 39.11,
+        "end": 39.524
+      },
+      {
+        "w": "your",
+        "start": 39.524,
+        "end": 39.938
+      },
+      {
+        "w": "Dexterity",
+        "start": 39.938,
+        "end": 40.352
+      },
+      {
+        "w": "check,",
+        "start": 40.352,
+        "end": 40.766
+      },
+      {
+        "w": "or",
+        "start": 40.766,
+        "end": 41.18
+      },
+      {
+        "w": "you're",
+        "start": 41.18,
+        "end": 41.594
+      },
+      {
+        "w": "cookin'",
+        "start": 41.594,
+        "end": 42.008
+      },
+      {
+        "w": "in",
+        "start": 42.008,
+        "end": 42.422
+      },
+      {
+        "w": "your",
+        "start": 42.422,
+        "end": 42.836
+      },
+      {
+        "w": "skin!",
+        "start": 42.836,
+        "end": 43.25
+      }
+    ]
+  },
+  {
+    "line": "Hot, hot lava, and the pit's for everyone",
+    "words": [
+      {
+        "w": "Hot,",
+        "start": 43.25,
+        "end": 43.597
+      },
+      {
+        "w": "hot",
+        "start": 43.597,
+        "end": 43.945
+      },
+      {
+        "w": "lava,",
+        "start": 43.945,
+        "end": 44.293
+      },
+      {
+        "w": "and",
+        "start": 44.293,
+        "end": 44.64
+      },
+      {
+        "w": "the",
+        "start": 44.64,
+        "end": 44.987
+      },
+      {
+        "w": "pit's",
+        "start": 44.987,
+        "end": 45.335
+      },
+      {
+        "w": "for",
+        "start": 45.335,
+        "end": 45.683
+      },
+      {
+        "w": "everyone",
+        "start": 45.683,
+        "end": 46.03
+      }
+    ]
+  },
+  {
+    "line": "It's Mandrake's... Pit... o' Fun!",
+    "words": [
+      {
+        "w": "It's",
+        "start": 46.03,
+        "end": 46.816
+      },
+      {
+        "w": "Mandrake's...",
+        "start": 46.816,
+        "end": 47.602
+      },
+      {
+        "w": "Pit...",
+        "start": 47.602,
+        "end": 48.388
+      },
+      {
+        "w": "o'",
+        "start": 48.388,
+        "end": 49.174
+      },
+      {
+        "w": "Fun!",
+        "start": 49.174,
+        "end": 49.96
+      }
+    ]
+  },
+  {
+    "line": "Ding ding ding!",
+    "words": [
+      {
+        "w": "Ding",
+        "start": 49.96,
+        "end": 50.06
+      },
+      {
+        "w": "ding",
+        "start": 50.06,
+        "end": 50.16
+      },
+      {
+        "w": "ding!",
+        "start": 50.16,
+        "end": 50.26
+      }
+    ]
+  },
+  {
+    "line": "Now here's our bonus round, folks, the twist you won't forget",
+    "words": [
+      {
+        "w": "Now",
+        "start": 50.02,
+        "end": 50.338
+      },
+      {
+        "w": "here's",
+        "start": 50.338,
+        "end": 50.656
+      },
+      {
+        "w": "our",
+        "start": 50.656,
+        "end": 50.975
+      },
+      {
+        "w": "bonus",
+        "start": 50.975,
+        "end": 51.293
+      },
+      {
+        "w": "round,",
+        "start": 51.293,
+        "end": 51.611
+      },
+      {
+        "w": "folks,",
+        "start": 51.611,
+        "end": 51.929
+      },
+      {
+        "w": "the",
+        "start": 51.929,
+        "end": 52.247
+      },
+      {
+        "w": "twist",
+        "start": 52.247,
+        "end": 52.565
+      },
+      {
+        "w": "you",
+        "start": 52.565,
+        "end": 52.884
+      },
+      {
+        "w": "won't",
+        "start": 52.884,
+        "end": 53.202
+      },
+      {
+        "w": "forget",
+        "start": 53.202,
+        "end": 53.52
+      }
+    ]
+  },
+  {
+    "line": "It's Almost a Pit o' Fun, my illusion's finest yet",
+    "words": [
+      {
+        "w": "It's",
+        "start": 53.52,
+        "end": 53.902
+      },
+      {
+        "w": "Almost",
+        "start": 53.902,
+        "end": 54.284
+      },
+      {
+        "w": "a",
+        "start": 54.284,
+        "end": 54.666
+      },
+      {
+        "w": "Pit",
+        "start": 54.666,
+        "end": 55.048
+      },
+      {
+        "w": "o'",
+        "start": 55.048,
+        "end": 55.43
+      },
+      {
+        "w": "Fun,",
+        "start": 55.43,
+        "end": 55.812
+      },
+      {
+        "w": "my",
+        "start": 55.812,
+        "end": 56.194
+      },
+      {
+        "w": "illusion's",
+        "start": 56.194,
+        "end": 56.576
+      },
+      {
+        "w": "finest",
+        "start": 56.576,
+        "end": 56.958
+      },
+      {
+        "w": "yet",
+        "start": 56.958,
+        "end": 57.34
+      }
+    ]
+  },
+  {
+    "line": "If you ever burned in the real one, you'll believe it every time",
+    "words": [
+      {
+        "w": "If",
+        "start": 57.34,
+        "end": 57.637
+      },
+      {
+        "w": "you",
+        "start": 57.637,
+        "end": 57.934
+      },
+      {
+        "w": "ever",
+        "start": 57.934,
+        "end": 58.231
+      },
+      {
+        "w": "burned",
+        "start": 58.231,
+        "end": 58.528
+      },
+      {
+        "w": "in",
+        "start": 58.528,
+        "end": 58.825
+      },
+      {
+        "w": "the",
+        "start": 58.825,
+        "end": 59.122
+      },
+      {
+        "w": "real",
+        "start": 59.122,
+        "end": 59.418
+      },
+      {
+        "w": "one,",
+        "start": 59.418,
+        "end": 59.715
+      },
+      {
+        "w": "you'll",
+        "start": 59.715,
+        "end": 60.012
+      },
+      {
+        "w": "believe",
+        "start": 60.012,
+        "end": 60.309
+      },
+      {
+        "w": "it",
+        "start": 60.309,
+        "end": 60.606
+      },
+      {
+        "w": "every",
+        "start": 60.606,
+        "end": 60.903
+      },
+      {
+        "w": "time",
+        "start": 60.903,
+        "end": 61.2
+      }
+    ]
+  },
+  {
+    "line": "And your brain will cook your body, and that ain't even a crime",
+    "words": [
+      {
+        "w": "And",
+        "start": 61.2,
+        "end": 61.646
+      },
+      {
+        "w": "your",
+        "start": 61.646,
+        "end": 62.092
+      },
+      {
+        "w": "brain",
+        "start": 62.092,
+        "end": 62.538
+      },
+      {
+        "w": "will",
+        "start": 62.538,
+        "end": 62.985
+      },
+      {
+        "w": "cook",
+        "start": 62.985,
+        "end": 63.431
+      },
+      {
+        "w": "your",
+        "start": 63.431,
+        "end": 63.877
+      },
+      {
+        "w": "body,",
+        "start": 63.877,
+        "end": 64.323
+      },
+      {
+        "w": "and",
+        "start": 64.323,
+        "end": 64.769
+      },
+      {
+        "w": "that",
+        "start": 64.769,
+        "end": 65.215
+      },
+      {
+        "w": "ain't",
+        "start": 65.215,
+        "end": 65.662
+      },
+      {
+        "w": "even",
+        "start": 65.662,
+        "end": 66.108
+      },
+      {
+        "w": "a",
+        "start": 66.108,
+        "end": 66.554
+      },
+      {
+        "w": "crime",
+        "start": 66.554,
+        "end": 67.0
+      }
+    ]
+  },
+  {
+    "line": "Is it real?",
+    "words": [
+      {
+        "w": "Is",
+        "start": 67.0,
+        "end": 67.63
+      },
+      {
+        "w": "it",
+        "start": 67.63,
+        "end": 68.26
+      },
+      {
+        "w": "real?",
+        "start": 68.26,
+        "end": 68.89
+      }
+    ]
+  },
+  {
+    "line": "Is it real?",
+    "words": [
+      {
+        "w": "Is",
+        "start": 68.89,
+        "end": 69.607
+      },
+      {
+        "w": "it",
+        "start": 69.607,
+        "end": 70.323
+      },
+      {
+        "w": "real?",
+        "start": 70.323,
+        "end": 71.04
+      }
+    ]
+  },
+  {
+    "line": "Doesn't matter! You believe it, it hurts!",
+    "words": [
+      {
+        "w": "Doesn't",
+        "start": 71.04,
+        "end": 71.554
+      },
+      {
+        "w": "matter!",
+        "start": 71.554,
+        "end": 72.069
+      },
+      {
+        "w": "You",
+        "start": 72.069,
+        "end": 72.583
+      },
+      {
+        "w": "believe",
+        "start": 72.583,
+        "end": 73.097
+      },
+      {
+        "w": "it,",
+        "start": 73.097,
+        "end": 73.611
+      },
+      {
+        "w": "it",
+        "start": 73.611,
+        "end": 74.126
+      },
+      {
+        "w": "hurts!",
+        "start": 74.126,
+        "end": 74.64
+      }
+    ]
+  },
+  {
+    "line": "That's the magic of television!",
+    "words": [
+      {
+        "w": "That's",
+        "start": 74.64,
+        "end": 75.268
+      },
+      {
+        "w": "the",
+        "start": 75.268,
+        "end": 75.896
+      },
+      {
+        "w": "magic",
+        "start": 75.896,
+        "end": 76.524
+      },
+      {
+        "w": "of",
+        "start": 76.524,
+        "end": 77.152
+      },
+      {
+        "w": "television!",
+        "start": 77.152,
+        "end": 77.78
+      }
+    ]
+  },
+  {
+    "line": "It's Mandrake's Pit o' Fun! Or it's almost, who can say?",
+    "words": [
+      {
+        "w": "It's",
+        "start": 77.78,
+        "end": 78.202
+      },
+      {
+        "w": "Mandrake's",
+        "start": 78.202,
+        "end": 78.624
+      },
+      {
+        "w": "Pit",
+        "start": 78.624,
+        "end": 79.045
+      },
+      {
+        "w": "o'",
+        "start": 79.045,
+        "end": 79.467
+      },
+      {
+        "w": "Fun!",
+        "start": 79.467,
+        "end": 79.889
+      },
+      {
+        "w": "Or",
+        "start": 79.889,
+        "end": 80.311
+      },
+      {
+        "w": "it's",
+        "start": 80.311,
+        "end": 80.733
+      },
+      {
+        "w": "almost,",
+        "start": 80.733,
+        "end": 81.155
+      },
+      {
+        "w": "who",
+        "start": 81.155,
+        "end": 81.576
+      },
+      {
+        "w": "can",
+        "start": 81.576,
+        "end": 81.998
+      },
+      {
+        "w": "say?",
+        "start": 81.998,
+        "end": 82.42
+      }
+    ]
+  },
+  {
+    "line": "Real or fake, you take the damage either way!",
+    "words": [
+      {
+        "w": "Real",
+        "start": 82.42,
+        "end": 82.869
+      },
+      {
+        "w": "or",
+        "start": 82.869,
+        "end": 83.318
+      },
+      {
+        "w": "fake,",
+        "start": 83.318,
+        "end": 83.767
+      },
+      {
+        "w": "you",
+        "start": 83.767,
+        "end": 84.216
+      },
+      {
+        "w": "take",
+        "start": 84.216,
+        "end": 84.664
+      },
+      {
+        "w": "the",
+        "start": 84.664,
+        "end": 85.113
+      },
+      {
+        "w": "damage",
+        "start": 85.113,
+        "end": 85.562
+      },
+      {
+        "w": "either",
+        "start": 85.562,
+        "end": 86.011
+      },
+      {
+        "w": "way!",
+        "start": 86.011,
+        "end": 86.46
+      }
+    ]
+  },
+  {
+    "line": "Hot, hot lava, or a lie that weighs a ton",
+    "words": [
+      {
+        "w": "Hot,",
+        "start": 86.46,
+        "end": 86.736
+      },
+      {
+        "w": "hot",
+        "start": 86.736,
+        "end": 87.012
+      },
+      {
+        "w": "lava,",
+        "start": 87.012,
+        "end": 87.288
+      },
+      {
+        "w": "or",
+        "start": 87.288,
+        "end": 87.564
+      },
+      {
+        "w": "a",
+        "start": 87.564,
+        "end": 87.84
+      },
+      {
+        "w": "lie",
+        "start": 87.84,
+        "end": 88.116
+      },
+      {
+        "w": "that",
+        "start": 88.116,
+        "end": 88.392
+      },
+      {
+        "w": "weighs",
+        "start": 88.392,
+        "end": 88.668
+      },
+      {
+        "w": "a",
+        "start": 88.668,
+        "end": 88.944
+      },
+      {
+        "w": "ton",
+        "start": 88.944,
+        "end": 89.22
+      }
+    ]
+  },
+  {
+    "line": "It's Mandrake's... Pit... o' Fun!",
+    "words": [
+      {
+        "w": "It's",
+        "start": 89.22,
+        "end": 89.804
+      },
+      {
+        "w": "Mandrake's...",
+        "start": 89.804,
+        "end": 90.388
+      },
+      {
+        "w": "Pit...",
+        "start": 90.388,
+        "end": 90.972
+      },
+      {
+        "w": "o'",
+        "start": 90.972,
+        "end": 91.556
+      },
+      {
+        "w": "Fun!",
+        "start": 91.556,
+        "end": 92.14
+      }
+    ]
+  },
+  {
+    "line": "Is it real?",
+    "words": [
+      {
+        "w": "Is",
+        "start": 92.14,
+        "end": 92.653
+      },
+      {
+        "w": "it",
+        "start": 92.653,
+        "end": 93.167
+      },
+      {
+        "w": "real?",
+        "start": 93.167,
+        "end": 93.68
+      }
+    ]
+  },
+  {
+    "line": "Roll Dex!",
+    "words": [
+      {
+        "w": "Roll",
+        "start": 93.68,
+        "end": 95.46
+      },
+      {
+        "w": "Dex!",
+        "start": 95.46,
+        "end": 97.24
+      }
+    ]
+  },
+  {
+    "line": "Wait. Who's that contestant?",
+    "words": [
+      {
+        "w": "Wait.",
+        "start": 97.24,
+        "end": 98.01
+      },
+      {
+        "w": "Who's",
+        "start": 98.01,
+        "end": 98.78
+      },
+      {
+        "w": "that",
+        "start": 98.78,
+        "end": 99.55
+      },
+      {
+        "w": "contestant?",
+        "start": 99.55,
+        "end": 100.32
+      }
+    ]
+  },
+  {
+    "line": "I don't see a contestant.",
+    "words": [
+      {
+        "w": "I",
+        "start": 100.32,
+        "end": 100.766
+      },
+      {
+        "w": "don't",
+        "start": 100.766,
+        "end": 101.212
+      },
+      {
+        "w": "see",
+        "start": 101.212,
+        "end": 101.658
+      },
+      {
+        "w": "a",
+        "start": 101.658,
+        "end": 102.104
+      },
+      {
+        "w": "contestant.",
+        "start": 102.104,
+        "end": 102.55
+      }
+    ]
+  },
+  {
+    "line": "Is somebody... touching me?",
+    "words": [
+      {
+        "w": "Is",
+        "start": 102.55,
+        "end": 103.748
+      },
+      {
+        "w": "somebody...",
+        "start": 103.748,
+        "end": 104.945
+      },
+      {
+        "w": "touching",
+        "start": 104.945,
+        "end": 106.142
+      },
+      {
+        "w": "me?",
+        "start": 106.142,
+        "end": 107.34
+      }
+    ]
+  },
+  {
+    "line": "I'm the master of illusion, all the things that aren't there",
+    "words": [
+      {
+        "w": "I'm",
+        "start": 107.34,
+        "end": 107.642
+      },
+      {
+        "w": "the",
+        "start": 107.642,
+        "end": 107.944
+      },
+      {
+        "w": "master",
+        "start": 107.944,
+        "end": 108.245
+      },
+      {
+        "w": "of",
+        "start": 108.245,
+        "end": 108.547
+      },
+      {
+        "w": "illusion,",
+        "start": 108.547,
+        "end": 108.849
+      },
+      {
+        "w": "all",
+        "start": 108.849,
+        "end": 109.151
+      },
+      {
+        "w": "the",
+        "start": 109.151,
+        "end": 109.453
+      },
+      {
+        "w": "things",
+        "start": 109.453,
+        "end": 109.755
+      },
+      {
+        "w": "that",
+        "start": 109.755,
+        "end": 110.056
+      },
+      {
+        "w": "aren't",
+        "start": 110.056,
+        "end": 110.358
+      },
+      {
+        "w": "there",
+        "start": 110.358,
+        "end": 110.66
+      }
+    ]
+  },
+  {
+    "line": "Now an Invisible Stalker's got me, punchin' me from thin air",
+    "words": [
+      {
+        "w": "Now",
+        "start": 110.66,
+        "end": 111.007
+      },
+      {
+        "w": "an",
+        "start": 111.007,
+        "end": 111.355
+      },
+      {
+        "w": "Invisible",
+        "start": 111.355,
+        "end": 111.702
+      },
+      {
+        "w": "Stalker's",
+        "start": 111.702,
+        "end": 112.049
+      },
+      {
+        "w": "got",
+        "start": 112.049,
+        "end": 112.396
+      },
+      {
+        "w": "me,",
+        "start": 112.396,
+        "end": 112.744
+      },
+      {
+        "w": "punchin'",
+        "start": 112.744,
+        "end": 113.091
+      },
+      {
+        "w": "me",
+        "start": 113.091,
+        "end": 113.438
+      },
+      {
+        "w": "from",
+        "start": 113.438,
+        "end": 113.785
+      },
+      {
+        "w": "thin",
+        "start": 113.785,
+        "end": 114.133
+      },
+      {
+        "w": "air",
+        "start": 114.133,
+        "end": 114.48
+      }
+    ]
+  },
+  {
+    "line": "My fake pit did real damage, 'cause belief is all it takes",
+    "words": [
+      {
+        "w": "My",
+        "start": 114.48,
+        "end": 114.79
+      },
+      {
+        "w": "fake",
+        "start": 114.79,
+        "end": 115.1
+      },
+      {
+        "w": "pit",
+        "start": 115.1,
+        "end": 115.41
+      },
+      {
+        "w": "did",
+        "start": 115.41,
+        "end": 115.72
+      },
+      {
+        "w": "real",
+        "start": 115.72,
+        "end": 116.03
+      },
+      {
+        "w": "damage,",
+        "start": 116.03,
+        "end": 116.34
+      },
+      {
+        "w": "'cause",
+        "start": 116.34,
+        "end": 116.65
+      },
+      {
+        "w": "belief",
+        "start": 116.65,
+        "end": 116.96
+      },
+      {
+        "w": "is",
+        "start": 116.96,
+        "end": 117.27
+      },
+      {
+        "w": "all",
+        "start": 117.27,
+        "end": 117.58
+      },
+      {
+        "w": "it",
+        "start": 117.58,
+        "end": 117.89
+      },
+      {
+        "w": "takes",
+        "start": 117.89,
+        "end": 118.2
+      }
+    ]
+  },
+  {
+    "line": "Then something real I couldn't see made my last and worst mistake",
+    "words": [
+      {
+        "w": "Then",
+        "start": 118.2,
+        "end": 118.503
+      },
+      {
+        "w": "something",
+        "start": 118.503,
+        "end": 118.807
+      },
+      {
+        "w": "real",
+        "start": 118.807,
+        "end": 119.11
+      },
+      {
+        "w": "I",
+        "start": 119.11,
+        "end": 119.413
+      },
+      {
+        "w": "couldn't",
+        "start": 119.413,
+        "end": 119.717
+      },
+      {
+        "w": "see",
+        "start": 119.717,
+        "end": 120.02
+      },
+      {
+        "w": "made",
+        "start": 120.02,
+        "end": 120.323
+      },
+      {
+        "w": "my",
+        "start": 120.323,
+        "end": 120.627
+      },
+      {
+        "w": "last",
+        "start": 120.627,
+        "end": 120.93
+      },
+      {
+        "w": "and",
+        "start": 120.93,
+        "end": 121.233
+      },
+      {
+        "w": "worst",
+        "start": 121.233,
+        "end": 121.537
+      },
+      {
+        "w": "mistake",
+        "start": 121.537,
+        "end": 121.84
+      }
+    ]
+  },
+  {
+    "line": "Is it real?",
+    "words": [
+      {
+        "w": "Is",
+        "start": 121.84,
+        "end": 122.053
+      },
+      {
+        "w": "it",
+        "start": 122.053,
+        "end": 122.267
+      },
+      {
+        "w": "real?",
+        "start": 122.267,
+        "end": 122.48
+      }
+    ]
+  },
+  {
+    "line": "It's real!",
+    "words": [
+      {
+        "w": "It's",
+        "start": 122.48,
+        "end": 123.805
+      },
+      {
+        "w": "real!",
+        "start": 123.805,
+        "end": 125.13
+      }
+    ]
+  },
+  {
+    "line": "It's very real!",
+    "words": [
+      {
+        "w": "It's",
+        "start": 125.13,
+        "end": 125.693
+      },
+      {
+        "w": "very",
+        "start": 125.693,
+        "end": 126.257
+      },
+      {
+        "w": "real!",
+        "start": 126.257,
+        "end": 126.82
+      }
+    ]
+  },
+  {
+    "line": "That was Mandrake's Pit o' Fun, now the game is finally done",
+    "words": [
+      {
+        "w": "That",
+        "start": 126.82,
+        "end": 127.122
+      },
+      {
+        "w": "was",
+        "start": 127.122,
+        "end": 127.423
+      },
+      {
+        "w": "Mandrake's",
+        "start": 127.423,
+        "end": 127.725
+      },
+      {
+        "w": "Pit",
+        "start": 127.725,
+        "end": 128.027
+      },
+      {
+        "w": "o'",
+        "start": 128.027,
+        "end": 128.328
+      },
+      {
+        "w": "Fun,",
+        "start": 128.328,
+        "end": 128.63
+      },
+      {
+        "w": "now",
+        "start": 128.63,
+        "end": 128.932
+      },
+      {
+        "w": "the",
+        "start": 128.932,
+        "end": 129.233
+      },
+      {
+        "w": "game",
+        "start": 129.233,
+        "end": 129.535
+      },
+      {
+        "w": "is",
+        "start": 129.535,
+        "end": 129.837
+      },
+      {
+        "w": "finally",
+        "start": 129.837,
+        "end": 130.138
+      },
+      {
+        "w": "done",
+        "start": 130.138,
+        "end": 130.44
+      }
+    ]
+  },
+  {
+    "line": "He made lava real and fake, but he never saw this one",
+    "words": [
+      {
+        "w": "He",
+        "start": 130.44,
+        "end": 130.777
+      },
+      {
+        "w": "made",
+        "start": 130.777,
+        "end": 131.113
+      },
+      {
+        "w": "lava",
+        "start": 131.113,
+        "end": 131.45
+      },
+      {
+        "w": "real",
+        "start": 131.45,
+        "end": 131.787
+      },
+      {
+        "w": "and",
+        "start": 131.787,
+        "end": 132.123
+      },
+      {
+        "w": "fake,",
+        "start": 132.123,
+        "end": 132.46
+      },
+      {
+        "w": "but",
+        "start": 132.46,
+        "end": 132.797
+      },
+      {
+        "w": "he",
+        "start": 132.797,
+        "end": 133.133
+      },
+      {
+        "w": "never",
+        "start": 133.133,
+        "end": 133.47
+      },
+      {
+        "w": "saw",
+        "start": 133.47,
+        "end": 133.807
+      },
+      {
+        "w": "this",
+        "start": 133.807,
+        "end": 134.143
+      },
+      {
+        "w": "one",
+        "start": 134.143,
+        "end": 134.48
+      }
+    ]
+  },
+  {
+    "line": "Lava for the losers, but the stalker's number one",
+    "words": [
+      {
+        "w": "Lava",
+        "start": 134.48,
+        "end": 134.869
+      },
+      {
+        "w": "for",
+        "start": 134.869,
+        "end": 135.258
+      },
+      {
+        "w": "the",
+        "start": 135.258,
+        "end": 135.647
+      },
+      {
+        "w": "losers,",
+        "start": 135.647,
+        "end": 136.036
+      },
+      {
+        "w": "but",
+        "start": 136.036,
+        "end": 136.424
+      },
+      {
+        "w": "the",
+        "start": 136.424,
+        "end": 136.813
+      },
+      {
+        "w": "stalker's",
+        "start": 136.813,
+        "end": 137.202
+      },
+      {
+        "w": "number",
+        "start": 137.202,
+        "end": 137.591
+      },
+      {
+        "w": "one",
+        "start": 137.591,
+        "end": 137.98
+      }
+    ]
+  },
+  {
+    "line": "That was Mandrake's... Pit... o' Fun",
+    "words": [
+      {
+        "w": "That",
+        "start": 137.98,
+        "end": 139.09
+      },
+      {
+        "w": "was",
+        "start": 139.09,
+        "end": 140.2
+      },
+      {
+        "w": "Mandrake's...",
+        "start": 140.2,
+        "end": 141.31
+      },
+      {
+        "w": "Pit...",
+        "start": 141.31,
+        "end": 142.42
+      },
+      {
+        "w": "o'",
+        "start": 142.42,
+        "end": 143.53
+      },
+      {
+        "w": "Fun",
+        "start": 143.53,
+        "end": 144.64
+      }
+    ]
+  },
+  {
+    "line": "Our next spell: Mandrake's It's Almost a Living Wizard.",
+    "words": [
+      {
+        "w": "Our",
+        "start": 144.64,
+        "end": 145.013
+      },
+      {
+        "w": "next",
+        "start": 145.013,
+        "end": 145.387
+      },
+      {
+        "w": "spell:",
+        "start": 145.387,
+        "end": 145.76
+      },
+      {
+        "w": "Mandrake's",
+        "start": 145.76,
+        "end": 146.133
+      },
+      {
+        "w": "It's",
+        "start": 146.133,
+        "end": 146.507
+      },
+      {
+        "w": "Almost",
+        "start": 146.507,
+        "end": 146.88
+      },
+      {
+        "w": "a",
+        "start": 146.88,
+        "end": 147.253
+      },
+      {
+        "w": "Living",
+        "start": 147.253,
+        "end": 147.627
+      },
+      {
+        "w": "Wizard.",
+        "start": 147.627,
+        "end": 148.0
+      }
+    ]
+  },
+  {
+    "line": "No? Too soon?",
+    "words": [
+      {
+        "w": "No?",
+        "start": 148.0,
+        "end": 148.833
+      },
+      {
+        "w": "Too",
+        "start": 148.833,
+        "end": 149.667
+      },
+      {
+        "w": "soon?",
+        "start": 149.667,
+        "end": 150.5
+      }
+    ]
+  }
+]
