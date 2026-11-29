@@ -2607,6 +2607,11 @@
       empty.textContent = 'No results. Try another category or search term.';
       content.appendChild(empty);
     }
+    
+    // Restore collapsible section states after render
+    if (window.CollapsibleSections) {
+      window.CollapsibleSections.restoreStates();
+    }
   }
 
   function mountOutcomesRoller(parent) {
