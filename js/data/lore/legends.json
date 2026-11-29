@@ -1,0 +1,1039 @@
+{
+  "version": 1,
+  "tag": "legend",
+  "description": "Older-campaign material, written in-world as tales and songs from earlier eras, for the character-app line generators. Hooks use character and PC names only. Never include real player names, emails, or private mail.",
+  "sampler": {
+    "rule": "Pull a legend hook only when the current selection is a storytelling beat and the hook's topics fit that selection. Never inject legends into ordinary combat lines, and never into every batch.",
+    "maxPerBatch": 1,
+    "selectionTopics": {
+      "toast": {
+        "outcomes": [
+          "toast"
+        ],
+        "note": "Raised-glass toasts."
+      },
+      "roleplay": {
+        "outcomes": [
+          "roleplay"
+        ],
+        "note": "Directed roleplay, especially when the intent is telling a story, recalling a tale, or performing."
+      },
+      "tavern": {
+        "outcomes": [
+          "roleplay"
+        ],
+        "scenes": [
+          "Tavern",
+          "Inn",
+          "Listening for Rumors",
+          "Camp",
+          "Town Square",
+          "Market"
+        ],
+        "note": "Tavern tales, inn talk, rumor-listening, campfire stories, and square or market gossip."
+      },
+      "bardic": {
+        "outcomes": [
+          "introduction",
+          "motivation",
+          "eulogy",
+          "compliment"
+        ],
+        "note": "Bardic stories: herald introductions, pep talks, eulogies, and out-of-battle compliments that can cite an older tale."
+      },
+      "song": {
+        "flags": [
+          "allowParody",
+          "forceParody"
+        ],
+        "intentKeywords": [
+          "song",
+          "ballad",
+          "ode",
+          "karaoke",
+          "parody",
+          "sing",
+          "tune"
+        ],
+        "note": "Song references and song-parody mode."
+      }
+    },
+    "match": [
+      "The selection must map to at least one of: toast, roleplay, tavern, bardic, song.",
+      "Then choose a hook whose topics include that selection topic.",
+      "If the scene, Name, Detail, or Situation also suggests a theme (dragon, undead, giants, hell, jungle, treasure, and so on), prefer hooks that share that theme.",
+      "If Name or Situation names a legendary figure (Sal Fenrock, Yeff, Laura of the Harp, and so on), prefer hooks that list that character.",
+      "Do not pull legends for outcomes hit, fail, success, failure, spell, battleCry, insult, roast, mockery, meanwhile, or feyGambit, unless the player's Situation or intent explicitly asks for a tale, toast, or song.",
+      "Treat the people in the hook as figures from an earlier age, not as extra PCs standing in the current scene, unless the player named that figure as the subject.",
+      "Stay inside the hook text. Do not invent further plot, module secrets, or unpublished Witchlight.",
+      "Hooks with raunch: true are eligible only when the content rating is r or x, or the table's unset party-raunch mode is already on. All other hooks are safe at PG-13.",
+      "Use character and PC names only. Never use real player names, emails, or out-of-world scheduling details."
+    ]
+  },
+  "hooks": [
+    {
+      "id": "sal-fenrock-bolts",
+      "tag": "legend",
+      "era": "avernus",
+      "characters": [
+        "Sal Fenrock"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "hell",
+        "crossbow"
+      ],
+      "basis": "table",
+      "text": "They still tell of Sal Fenrock, a harmonica-playing hexblade of Baldur's Gate, who loosed a crossbow on the road to Avernus and had to count every bolt."
+    },
+    {
+      "id": "sal-greull-bounty",
+      "tag": "legend",
+      "era": "avernus",
+      "characters": [
+        "Sal Fenrock",
+        "Greull"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "roleplay",
+        "hell",
+        "heist"
+      ],
+      "basis": "table",
+      "text": "In the Upper City they still laugh about the bounty: after Sal Fenrock shot his mouth off, he and the quiet half-orc Greull had a price on their heads, and Greull, by all accounts, forgave him."
+    },
+    {
+      "id": "sal-hall-of-wonders",
+      "tag": "legend",
+      "era": "avernus",
+      "characters": [
+        "Sal Fenrock",
+        "Greull",
+        "Alter",
+        "Brent"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "roleplay",
+        "hell",
+        "heist"
+      ],
+      "basis": "table",
+      "text": "One old Baldur's Gate tale says Sal Fenrock and Greull went to the Hall of Wonders to steal an orb, failed the theft, and still came out with Alter, after a janitorial gnome named Brent had shown them the lunch-hour way in."
+    },
+    {
+      "id": "sal-bob-and-cud",
+      "tag": "legend",
+      "era": "avernus",
+      "characters": [
+        "Sal Fenrock"
+      ],
+      "topics": [
+        "toast",
+        "bardic",
+        "song",
+        "tavern",
+        "hell",
+        "bard"
+      ],
+      "basis": "table",
+      "text": "They say Sal Fenrock once rolled a perfect note for Bob and Cud, harmonica against the dark, and the city remembered the tune longer than the debt."
+    },
+    {
+      "id": "arty-the-turret",
+      "tag": "legend",
+      "era": "avernus",
+      "characters": [
+        "Arty",
+        "Brent",
+        "Reya",
+        "Mad Dogg",
+        "Sal Fenrock"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "hell"
+      ],
+      "basis": "table",
+      "text": "In Baldur's Gate the plaques still praise Arty, a turret with no will of its own, which scoots a few paces, hands out a little borrowed courage, and gets credit for other people's deeds: Reya's cultists, Mad Dogg's fireball, even Sal Fenrock's harmonica."
+    },
+    {
+      "id": "mad-dogg-old",
+      "tag": "legend",
+      "era": "avernus",
+      "characters": [
+        "Mad Dogg"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "roleplay",
+        "hell",
+        "wizard"
+      ],
+      "basis": "table",
+      "text": "Tales of Avernus mention Mad Dogg, a very old and very confused spellcaster, whose fireball ended up on a history plaque under somebody else's name."
+    },
+    {
+      "id": "greull-zruell",
+      "tag": "legend",
+      "era": "avernus",
+      "characters": [
+        "Greull",
+        "Zruell"
+      ],
+      "topics": [
+        "toast",
+        "eulogy",
+        "bardic",
+        "song",
+        "tavern",
+        "undead",
+        "hell"
+      ],
+      "basis": "song",
+      "text": "Bards still sing of Greull, a half-orc of few words, who fought a duel that lasted ten hours, prayed to Torm, and came back in the songs as Zruell, with a third name nobody quite remembers."
+    },
+    {
+      "id": "peter-pickle-spike",
+      "tag": "legend",
+      "era": "elturel",
+      "characters": [
+        "Peter Pickle"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "roleplay",
+        "song",
+        "hell"
+      ],
+      "basis": "table",
+      "text": "From Elturel comes the tale of Peter Pickle, a chaotic little rogue who went to check the structural soundness of a ninth floor, woke later in a bed, and found dried blood on a fence spike. The refrain goes, Peter abides, and the Realm provides."
+    },
+    {
+      "id": "yeff-tree-gate",
+      "tag": "legend",
+      "era": "tomb-of-annihilation",
+      "characters": [
+        "Yeff Silvervein"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "jungle",
+        "druid"
+      ],
+      "basis": "table",
+      "text": "They tell of Yeff Silvervein, an Emerald Enclave druid of the Forest of Tethir, who stepped through a tree gate into Baldur's Gate and went south to Chult to look into the restless dead."
+    },
+    {
+      "id": "yeff-honest-merchant",
+      "tag": "legend",
+      "era": "tomb-of-annihilation",
+      "characters": [
+        "Yeff Silvervein"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "roleplay",
+        "jungle",
+        "druid"
+      ],
+      "basis": "table",
+      "text": "In Port Nyanzaru they still remember Yeff Silvervein, who, in the middle of a market chase, stopped to pay back a merchant whose coins had spilled."
+    },
+    {
+      "id": "yeff-centipede-frog",
+      "tag": "legend",
+      "era": "tomb-of-annihilation",
+      "characters": [
+        "Yeff Silvervein"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "jungle",
+        "druid"
+      ],
+      "basis": "table",
+      "text": "Jungle tales say Yeff Silvervein dove as a centipede, a hundred legs of abandon, and went after a giant frog as if that were a perfectly reasonable plan."
+    },
+    {
+      "id": "yeff-goodberries-shell",
+      "tag": "legend",
+      "era": "tomb-of-annihilation",
+      "characters": [
+        "Yeff Silvervein"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "jungle",
+        "druid"
+      ],
+      "basis": "table",
+      "text": "They say a faerie dragon in Chult asked three questions, the party wasted two, and Yeff Silvervein's forty goodberries were traded away for one mystery shell."
+    },
+    {
+      "id": "iowa-dinosaur-race",
+      "tag": "legend",
+      "era": "tomb-of-annihilation",
+      "characters": [
+        "Iowa Smith"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "jungle"
+      ],
+      "basis": "table",
+      "text": "Port Nyanzaru still talks about Iowa Smith, a Candlekeep professor with a whip and a shortsword, who won the dinosaur race and looked exactly as pleased as the name suggests."
+    },
+    {
+      "id": "kersh-croc",
+      "tag": "legend",
+      "era": "tomb-of-annihilation",
+      "characters": [
+        "Kersh"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "jungle"
+      ],
+      "basis": "table",
+      "text": "There is a Chultan story nobody is supposed to tell: Kersh, roped to the canoe, was swallowed by a giant crocodile and won the fight from the inside, on one last breath of luck. The company swore they would never speak of it again, which is why the tale survives."
+    },
+    {
+      "id": "billow-hour-since-eaten",
+      "tag": "legend",
+      "era": "tomb-of-annihilation",
+      "characters": [
+        "Billow"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "roleplay",
+        "jungle"
+      ],
+      "basis": "table",
+      "text": "They remember Billow the halfling, who, before a swim in Chult, wondered aloud whether it had been a whole hour since he had last eaten."
+    },
+    {
+      "id": "camp-iwannareacharound",
+      "tag": "legend",
+      "era": "tomb-of-annihilation",
+      "characters": [
+        "Iowa Smith"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "jungle"
+      ],
+      "basis": "table",
+      "text": "After the dinosaur race, the dinner tales get less polite: a merchant prince's complimentary hospitality, and a camp the company still names Iwannareacharound.",
+      "raunch": true
+    },
+    {
+      "id": "sex-panthers-name",
+      "tag": "legend",
+      "era": "storm-kings-thunder",
+      "characters": [
+        "Brick",
+        "Champ",
+        "Brian Fontana",
+        "Ron Burgundy"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "giants"
+      ],
+      "basis": "table",
+      "text": "In the North they still toast the Sex Panthers, who skinned pale cats, wore the heads as cloaks, and told everyone the pelts were albino panthers. A wish, they say, made a panther sound whenever anybody spoke the name."
+    },
+    {
+      "id": "brian-fontana-feather-fall",
+      "tag": "legend",
+      "era": "storm-kings-thunder",
+      "characters": [
+        "Brian Fontana"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "wizard",
+        "giants"
+      ],
+      "basis": "table",
+      "text": "They tell of Brian Fontana, a Nightstone stable boy who styled himself a son of Destiny and a Feather Fall Expert, which is a title you only need if you spend a lot of time leaving the ground."
+    },
+    {
+      "id": "brian-tortoise-roc",
+      "tag": "legend",
+      "era": "storm-kings-thunder",
+      "characters": [
+        "Brian Fontana",
+        "Oinker Boinker"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "wizard",
+        "giants"
+      ],
+      "basis": "table",
+      "text": "Old North stories say Brian Fontana solved problems by turning them into tortoises, including a hill-giant pig called Oinker Boinker, and once a roc, which then flew away anyway, shell and all."
+    },
+    {
+      "id": "brian-hippogriff-custom",
+      "tag": "legend",
+      "era": "storm-kings-thunder",
+      "characters": [
+        "Brian Fontana"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "giants"
+      ],
+      "basis": "table",
+      "text": "The saying goes that Brian Fontana gets a hippogriff killed directly before landing, as is his heathen custom."
+    },
+    {
+      "id": "brick-battle-of-the-boat",
+      "tag": "legend",
+      "era": "storm-kings-thunder",
+      "characters": [
+        "Brick"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "ship",
+        "giants"
+      ],
+      "basis": "table",
+      "text": "They still argue about the Battle of the Boat: Brick, on the riverboat Grand Dame, started a fight with a snake-tailed lady, countered her suggestion, and grappled her over the rail rather than jump alone."
+    },
+    {
+      "id": "ron-caesars-testicle",
+      "tag": "legend",
+      "era": "storm-kings-thunder",
+      "characters": [
+        "Ron Burgundy"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "roleplay",
+        "giants"
+      ],
+      "basis": "table",
+      "text": "Wood-elf tales of the North mention Ron Burgundy, a noble archer who, once the suggestion broke, was heard to swear by Great Caesar's Testicle, and was very angry indeed."
+    },
+    {
+      "id": "harshnag-fallen",
+      "tag": "legend",
+      "era": "storm-kings-thunder",
+      "characters": [
+        "Harshnag"
+      ],
+      "topics": [
+        "toast",
+        "eulogy",
+        "bardic",
+        "song",
+        "tavern",
+        "giants",
+        "dragon"
+      ],
+      "basis": "table",
+      "text": "They raise glasses for Harshnag, the good frost giant in the white-dragon helm, who led friends toward the Temple of the All-Father and fell to a dragon there. Avenging him became a standing vow."
+    },
+    {
+      "id": "duke-zalto-survived",
+      "tag": "legend",
+      "era": "storm-kings-thunder",
+      "characters": [
+        "Duke Zalto"
+      ],
+      "topics": [
+        "toast",
+        "eulogy",
+        "bardic",
+        "song",
+        "tavern",
+        "giants",
+        "fire"
+      ],
+      "basis": "table",
+      "text": "Songs of Ironslag say Duke Zalto would not stay down. The Sex Panthers beat him in the forge, declined to finish the sentence, and later found drow had healed the duke, who fled with the Fire Conch, and did not survive the second ending."
+    },
+    {
+      "id": "nightstone-sansuri",
+      "tag": "legend",
+      "era": "storm-kings-thunder",
+      "characters": [
+        "Countess Sansuri",
+        "Champ"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "roleplay",
+        "giants"
+      ],
+      "basis": "table",
+      "text": "Nightstone, the old stories say, was smashed by rocks from a flying castle. Countess Sansuri stole the stone, and Champ of the Nandar house took that insult personally."
+    },
+    {
+      "id": "penile-implant-codeword",
+      "tag": "legend",
+      "era": "storm-kings-thunder",
+      "characters": [
+        "Countess Sansuri",
+        "Brick",
+        "Brian Fontana"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "giants"
+      ],
+      "basis": "table",
+      "text": "The Sex Panthers' attack codeword for the cloud castle was, if the tavern will permit it, Penile Implant, which tells you a great deal about the company and very little about surgery.",
+      "raunch": true
+    },
+    {
+      "id": "vinz-and-zuul",
+      "tag": "legend",
+      "era": "tyranny-of-dragons",
+      "characters": [
+        "Vinz Clothor",
+        "Zuul"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "bard",
+        "dragon"
+      ],
+      "basis": "table",
+      "text": "They still name Vinz Clothor, called Fang, the Keymaster with a rapier and a bad habit of pocketing anything valuable, and Zuul the Gatekeeper, who gave long recaps that Vinz surely did not listen to."
+    },
+    {
+      "id": "vinz-guitarmaster",
+      "tag": "legend",
+      "era": "tyranny-of-dragons",
+      "characters": [
+        "Vinz Clothor"
+      ],
+      "topics": [
+        "toast",
+        "bardic",
+        "song",
+        "tavern",
+        "bard",
+        "dragon"
+      ],
+      "basis": "song",
+      "text": "Bards still open the songbook of the Guitarmaster of Gozer, kept by Vinz Clothor, who told the wrong joke at the right time and never met a loose coin he could not befriend."
+    },
+    {
+      "id": "vinz-private-performance",
+      "tag": "legend",
+      "era": "tyranny-of-dragons",
+      "characters": [
+        "Vinz Clothor"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "bard"
+      ],
+      "basis": "table",
+      "text": "At Nethwatch Keep, the story goes, Vinz Clothor slipped a Thayan tharchion a note offering a private performance, and scored in a deeply unimpressive fashion.",
+      "raunch": true
+    },
+    {
+      "id": "simon-phoenix-smite",
+      "tag": "legend",
+      "era": "demolition-man",
+      "characters": [
+        "Simon Phoenix"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "paladin"
+      ],
+      "basis": "table",
+      "text": "They still shout the name Simon Phoenix, a half-orc paladin as tall as a doorway, who smote evil, smote again, and once dropped a ruinous hit on an undead ape."
+    },
+    {
+      "id": "treasure-haul-platinum",
+      "tag": "legend",
+      "era": "demolition-man",
+      "characters": [
+        "Simon Phoenix",
+        "John Spartan"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "treasure"
+      ],
+      "basis": "table",
+      "text": "The famous haul is still counted in taverns: Simon Phoenix, John Spartan, and their company brought down the wizard Sandor and walked out with some fifty-two thousand in platinum, y'all."
+    },
+    {
+      "id": "treasure-haul-joke-names",
+      "tag": "legend",
+      "era": "demolition-man",
+      "characters": [
+        "Simon Phoenix",
+        "John Spartan"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "treasure"
+      ],
+      "basis": "table",
+      "text": "The platinum was real. So, they swear, were the item names, which are still not repeated in temples, and which made the haul sound less like a treasury and more like a dare.",
+      "raunch": true
+    },
+    {
+      "id": "kingsholm-year-of-the-snake",
+      "tag": "legend",
+      "era": "kingsholm",
+      "characters": [
+        "Elsie",
+        "Bella",
+        "Mya",
+        "Kasuki Takada",
+        "Poppy"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay"
+      ],
+      "basis": "table",
+      "text": "In Kingsholm, in the Year of the Snake, a Sentinel scout named Elsie left the Coronet and Cabbage with a bitter conjurer, a peace-talking halfling cleric, a weaponless enlarger called Poppy, and a foreign swordsman named Kasuki Takada."
+    },
+    {
+      "id": "elsie-and-kasuki",
+      "tag": "legend",
+      "era": "kingsholm",
+      "characters": [
+        "Elsie",
+        "Kasuki Takada"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "roleplay",
+        "song"
+      ],
+      "basis": "table",
+      "text": "They say Kasuki Takada closed every secret report with a haiku, and that Elsie the Sentinel never trusted him, which, in the Howling Caves, turned out to be a kind of wisdom."
+    },
+    {
+      "id": "bella-badgers-noak",
+      "tag": "legend",
+      "era": "kingsholm",
+      "characters": [
+        "Bella",
+        "Noak",
+        "Kasuki Takada"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "dragon"
+      ],
+      "basis": "table",
+      "text": "Kingsholm stories give the dragon Noak to Bella's badgers, who did more than the warriors, while Kasuki Takada felled the hobgoblin Big Bronk and then went down to a tiny black dragon's acid."
+    },
+    {
+      "id": "mya-talk-peace",
+      "tag": "legend",
+      "era": "kingsholm",
+      "characters": [
+        "Mya"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "roleplay",
+        "toast"
+      ],
+      "basis": "table",
+      "text": "They remember Mya, a halfling cleric of Yondalla, who would rather talk a fight out of existence than start one, even when the caves were already full of teeth."
+    },
+    {
+      "id": "glani-wussy-explosion",
+      "tag": "legend",
+      "era": "kingsholm",
+      "characters": [
+        "Glani"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "underdark",
+        "fire",
+        "undead"
+      ],
+      "basis": "table",
+      "text": "Under Pedestal they still tell of Glani, a dwarf priest of Moradin and a good boy with a temper, who called the spider queen Lu Lu, went up in oil fire with the swarms, landed the killing flail blow, and was disappointed by a wussy explosion."
+    },
+    {
+      "id": "bonaparte-chronicle",
+      "tag": "legend",
+      "era": "barnum-boys",
+      "characters": [
+        "Bonaparte",
+        "Rasperaz Jones"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "bard"
+      ],
+      "basis": "table",
+      "text": "In 1372 DR the bard Bonaparte kept a chronicle of the Barnum Boys. His first drafts were heroic. Rasperaz Jones, called Rasp the Brave, edited them back down to the truth."
+    },
+    {
+      "id": "rasp-wakes-the-boys",
+      "tag": "legend",
+      "era": "barnum-boys",
+      "characters": [
+        "Rasperaz Jones",
+        "Bonaparte",
+        "Zeke",
+        "Syd",
+        "Swat"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay"
+      ],
+      "basis": "table",
+      "text": "The story Rasp did not want written is this: on watch, he tried to let the Barnum Boys sleep a little longer, nearly fell to a giant snake, a shaman, and two hard warriors, then woke the others so as not to damage their egos, and later muttered that sometimes he had to do every damn thing himself."
+    },
+    {
+      "id": "bonaparte-irresistible-dance",
+      "tag": "legend",
+      "era": "barnum-boys",
+      "characters": [
+        "Bonaparte",
+        "Zeke"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "bard"
+      ],
+      "basis": "table",
+      "text": "They say Bonaparte, confused in the opening fight, still managed Otto's Irresistible Dance on a giant snake, and Zeke slipped the death-grip while the thing was busy with the beat."
+    },
+    {
+      "id": "laura-of-the-harp",
+      "tag": "legend",
+      "era": "laura-of-the-harp",
+      "characters": [
+        "Laura of the Harp"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "bard"
+      ],
+      "basis": "song",
+      "text": "Older than most of these stories are the odes of Laura of the Harp, who roasted heroes and villains in the same tune, and left the North a songbook instead of a straight history."
+    },
+    {
+      "id": "thindary-all-night",
+      "tag": "legend",
+      "era": "laura-of-the-harp",
+      "characters": [
+        "Thindary",
+        "T-bone"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay"
+      ],
+      "basis": "song",
+      "text": "They sing of Thindary, who fought all night and kept asking when they would be done, and who won a sacred fishing pole from T-bone in a bet."
+    },
+    {
+      "id": "t-bone-dead-end",
+      "tag": "legend",
+      "era": "laura-of-the-harp",
+      "characters": [
+        "T-bone"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay"
+      ],
+      "basis": "song",
+      "text": "One ode says a leprechaun stole a portable hole and paused to dance, and T-bone ran a kobold dead end, lost his weapons, and got them all back later, because some lessons are expensive and refundable."
+    },
+    {
+      "id": "bantar-ten-foot-ten",
+      "tag": "legend",
+      "era": "laura-of-the-harp",
+      "characters": [
+        "Bantar"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "dragon"
+      ],
+      "basis": "song",
+      "text": "Laura sang from the dragon's side of the mountain about Bantar, ten-foot-ten, who, in the ode, slew the wyrm that had used kobolds as bait. The feet, as every later bard points out, are a matter of debate."
+    },
+    {
+      "id": "infyrana-decoy",
+      "tag": "legend",
+      "era": "laura-of-the-harp",
+      "characters": [
+        "Infyrana"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "dragon"
+      ],
+      "basis": "song",
+      "text": "Bards still argue about Infyrana, an ancient red dragon and archmage, who hid among kobolds and left a polymorphed kobold decoy sleeping on the hoard like a true wyrm."
+    },
+    {
+      "id": "netheril-swindle",
+      "tag": "legend",
+      "era": "laura-of-the-harp",
+      "characters": [
+        "Laura of the Harp",
+        "Glandor",
+        "Thindary"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "treasure"
+      ],
+      "basis": "song",
+      "text": "Laura of the Harp sang of Netheril's streets a thousand feet up, of how easy it was to get swindled in the clouds, and of Glandor, who kept a day job in a bar while Thindary gambled with relics."
+    },
+    {
+      "id": "latani-plant-lance",
+      "tag": "legend",
+      "era": "laura-of-the-harp",
+      "characters": [
+        "Latani"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "druid"
+      ],
+      "basis": "song",
+      "text": "There is an ode to Latani the druid, whose lance was not mechanical but botanical, and who told the foe to stick around for three rounds while the green math did its work."
+    },
+    {
+      "id": "grox-academy",
+      "tag": "legend",
+      "era": "shadowfell",
+      "characters": [
+        "Grox",
+        "Douven Staul"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "undead"
+      ],
+      "basis": "table",
+      "text": "They tell of Grox, a fighter out of the Adventure Academy in Fallcrest, who went over spring break to find his teacher Douven Staul near Winterhaven, at the foot of the Cairngorms."
+    },
+    {
+      "id": "grox-you-all-died",
+      "tag": "legend",
+      "era": "shadowfell",
+      "characters": [
+        "Grox",
+        "Ice",
+        "Dex"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "undead"
+      ],
+      "basis": "table",
+      "text": "The first telling ends badly. A silver-tongued gnome led Grox, Ice, and Dex into an ambush beside a flying drake, and the old refrain is simply this: you all died. The second telling says they stood up wiser, finished the fight, and found a cool amulet."
+    },
+    {
+      "id": "angus-and-fancy-pants",
+      "tag": "legend",
+      "era": "shadowfell",
+      "characters": [
+        "Angus",
+        "Blue",
+        "Rex",
+        "Sir Fancy Pants",
+        "Bjork"
+      ],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "roleplay",
+        "undead",
+        "warlock",
+        "paladin"
+      ],
+      "basis": "table",
+      "text": "Later songs of that keep name a second fellowship: Angus the warlock, Blue the ranger, Rex the cleric, a paladin called Sir Fancy Pants, and a wizard named Bjork, who went back into the dark after the first lesson."
+    },
+    {
+      "id": "shadowfell-coffin-sword",
+      "tag": "legend",
+      "era": "shadowfell",
+      "characters": [
+        "Angus",
+        "Sir Fancy Pants",
+        "Blue"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "roleplay",
+        "undead"
+      ],
+      "basis": "table",
+      "text": "In that keep, they say, a skeleton in a coffin declined to fight, and after enough careful words offered a sword if the company would clean out the rest of the place, which is a bargain only the polite would take."
+    },
+    {
+      "id": "roc-through-the-window",
+      "tag": "legend",
+      "era": "roc-window",
+      "characters": [],
+      "topics": [
+        "toast",
+        "tavern",
+        "bardic",
+        "song",
+        "roleplay",
+        "perception"
+      ],
+      "basis": "song",
+      "text": "An old tavern song swears a forty-foot roc came in through the window, a paladin ended up in the nest, a cow was involved, and somebody, anybody, should have rolled Perception."
+    }
+  ]
+}

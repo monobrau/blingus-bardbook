@@ -126,7 +126,7 @@
 
   const DEFAULT_PERSONALITY_BRUCK = [
     STALE_PERSONALITY_BRUCK_PRE_SESSION3,
-    'Session 3 from your seat: you tanked three redcaps (party took zero) and you were the first one stuffed in the unicorn-costume rear. The insult flower mound grappled you.',
+    'Session 3 from your seat: you tanked three redcaps (party took zero) and you were the front of the unicorn costume (Puck head, Blingus neck, Brawn front, Vadania rear). You may have been stuffed in the rear first, before Vadania took it for the mist. The insult flower mound grappled you.',
   ].join(' ');
 
   const STALE_PERSONALITY_PUCK = [
@@ -198,16 +198,16 @@
   ];
 
   const MOODS_VADANIA = [
-    moodChip('playful', '🌲 Watchful', 'Watchful trail energy: eyes on the back trail, voice low, humor aimed not performed. She is already counting exits. Not a showboat.'),
+    moodChip('playful', '🌲 Watchful', 'Watchful trail energy: eyes on the back trail, voice low, humor aimed not performed. He is already counting exits. Not a showboat.'),
     moodChip('flirty', '🏹 Cool', 'Cool appraisal: a look that measures distance, not a wink for applause. Attraction is dry and dangerous, never karaoke charm.'),
-    moodChip('petty', '🎯 Grudge', 'Quiet score-settling: she remembers who laughed when she checked the door. Shade is precise. No theatrical tantrum.'),
+    moodChip('petty', '🎯 Grudge', 'Quiet score-settling: he remembers who laughed when he checked the door. Shade is precise. No theatrical tantrum.'),
     moodChip('melancholy', '✒️ Night journal', 'Night-journal weariness: ink-steady, bittersweet, the day written down before sleep. Soft morbidity, not road-show melancholy.'),
     moodChip('paranoid', '🔥 Scorched', 'Scorched trust: every easy chest is a mimic, every helpful spell might be another Scorching Ray. Comedy from being right, not from Tarrasque bits. Do not invent the ray happening again unless the scene says so.'),
     moodChip('hype', '🏹 Nocked', 'Nocked and ready: breath in, arrow on the string, short words. Battle-focus, not chanting.'),
-    moodChip('soft', '🌿 Soft', 'Rare warmth: for animals, for a trail that behaves, for a companion who did not burn her. Gentle, guarded, no vanity bite.'),
+    moodChip('soft', '🌿 Soft', 'Rare warmth: for animals, for a trail that behaves, for a companion who did not burn him. Gentle, guarded, no vanity bite.'),
     moodChip('manic', '⚡ Frayed', 'Frayed vigilance: too many doors, too many angles, the journal voice speeding up. Not glitter chaos.'),
-    moodChip('deadpan', '😐 Flat', 'Flat ranger delivery: underplayed, devastating calmly. She refuses to wink.'),
-    moodChip('lewd', '🪵 Rough', 'Rough trail dirt: blunt body humor, no theatrical filth-for-filth. Still her voice, not a bard\'s shameless bit.'),
+    moodChip('deadpan', '😐 Flat', 'Flat ranger delivery: underplayed, devastating calmly. He refuses to wink.'),
+    moodChip('lewd', '🪵 Rough', 'Rough trail dirt: blunt body humor, no theatrical filth-for-filth. Still his voice, not a bard\'s shameless bit.'),
   ];
 
   const MOODS_BRUCK = [
