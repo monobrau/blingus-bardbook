@@ -8,11 +8,11 @@
 if (!function_exists('knospeCharacterVoices')) {
     function knospeCharacterVoices() {
         return [
-            'blingus' => 'NJf2N7XT2iBE8xJ0XHlo',
+            'blingus' => 'YnUpecgu53zfpETmKCIi',
             'vadania' => '9O1whMWG8xvHut3tc0HB',
             'bruck' => 'bEkOilmQ8FPV078ZTGFo',
             'brawn' => 'bEkOilmQ8FPV078ZTGFo',
-            'puck' => 'IGykQRPzLW2RrLffb37w',
+            'puck' => '2yONYZmVxvUEWT59haOw',
         ];
     }
 
