@@ -18,10 +18,12 @@ window.BlingusFMCatalog = (function () {
       createCatalogUI();
     }
     
-    // Show if on spells section
+    // Show only if on spells/karaoke section, hide otherwise
     const currentSection = document.getElementById('sectionSelect')?.value;
     if (currentSection === 'spells') {
       show();
+    } else {
+      hide();
     }
   }
 
@@ -34,7 +36,7 @@ window.BlingusFMCatalog = (function () {
     catalogContainer = document.createElement('div');
     catalogContainer.id = 'blingusFMCatalog';
     catalogContainer.className = 'blingus-fm-catalog';
-    catalogContainer.style.display = 'none';
+    catalogContainer.style.display = 'none'; // Start hidden, show() will reveal on spells tab
     catalogContainer.innerHTML = `
       <div class="blingus-fm-catalog__list" id="blingusFMCatalogList">
         <p class="blingus-fm-catalog__loading">Loading catalog...</p>
@@ -77,24 +79,59 @@ window.BlingusFMCatalog = (function () {
     
     list.innerHTML = '';
     
-    // Create track list container
+    // Create track list container with grid layout
     const trackListContainer = document.createElement('div');
+    trackListContainer.className = 'blingus-fm-catalog__grid';
     
     tracks.forEach(track => {
       const card = document.createElement('div');
-      card.className = 'blingus-fm-catalog__track card';
-      card.innerHTML = `
-        <div class="blingus-fm-catalog__track-number">Track ${track.trackNumber}</div>
-        <div class="blingus-fm-catalog__track-title">${escapeHtml(track.title)}</div>
-        <div class="blingus-fm-catalog__track-duration">${formatDuration(track.durationSec)}</div>
-        <button class="btn btn--primary blingus-fm-catalog__play-btn" data-track-id="${track.id}">
-          🎤 Open Karaoke Player
-        </button>
-      `;
+      card.className = 'blingus-fm-catalog__track-card';
+      card.setAttribute('role', 'button');
+      card.setAttribute('tabindex', '0');
+      card.setAttribute('aria-label', `Play ${track.title}, track ${track.trackNumber}`);
       
-      const playBtn = card.querySelector('.blingus-fm-catalog__play-btn');
-      playBtn.addEventListener('click', () => {
+      // Track number badge
+      const trackNum = document.createElement('div');
+      trackNum.className = 'blingus-fm-catalog__track-num';
+      trackNum.textContent = track.trackNumber;
+      
+      // Title
+      const title = document.createElement('div');
+      title.className = 'blingus-fm-catalog__track-title';
+      title.textContent = track.title;
+      
+      // Duration and backup singers badge
+      const footer = document.createElement('div');
+      footer.className = 'blingus-fm-catalog__track-footer';
+      
+      const duration = document.createElement('span');
+      duration.className = 'blingus-fm-catalog__track-duration';
+      duration.textContent = formatDuration(track.durationSec);
+      footer.appendChild(duration);
+      
+      // Add backup singers badge if present
+      if (track.instrumentalWithBackups) {
+        const badge = document.createElement('span');
+        badge.className = 'blingus-fm-catalog__backup-badge';
+        badge.textContent = '🎵';
+        badge.title = 'Has backup singers';
+        footer.appendChild(badge);
+      }
+      
+      card.appendChild(trackNum);
+      card.appendChild(title);
+      card.appendChild(footer);
+      
+      // Click handler
+      const openPlayer = () => {
         window.BlingusFMPlayer.openPlayer(track);
+      };
+      card.addEventListener('click', openPlayer);
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openPlayer();
+        }
       });
       
       trackListContainer.appendChild(card);
