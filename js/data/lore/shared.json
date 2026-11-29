@@ -1,0 +1,479 @@
+{
+  "version": 1,
+  "id": "shared",
+  "description": "Party-wide Witchlight table canon, shared NPCs, open mysteries, and Blingus FM framing hooks for the character-app line generators.",
+  "doNotInvent": [
+    "TABLE-KNOWN PRISMEER ONLY. Do not invent unpublished Witchlight plot, rooms, cast lists, or layouts (including unpublished Motherhorn / Endelyn theater rooms).",
+    "Do not invent the cloaked attacker's name, identity, or motive, and do not invent that the horn the attacker wore is real.",
+    "Do not invent the meaning of the Blood-Slick Token.",
+    "Do not invent answers for the moth jar, the rocking cradle, the hinged sealed attic, or the mirror trigger word.",
+    "Do not invent whether Mr. Witch's watch was given back, and do not invent carnival watcher names.",
+    "Do not name who cast the Loomlurch Scorching Ray that hit Vadania, and do not invent the ray happening again unless the scene says so.",
+    "Do not invent that a Tarrasque or rust monster is actually present unless the scene or Name says so.",
+    "Do not invent unpublished fey law.",
+    "Do not use real player names, emails, or out-of-world details. Character and PC names only. Bo is an NPC mentor, not a player credit.",
+    "Do not treat radio-only Blingus FM framing, Producer's Corner, or thin on-air rumors as table canon unless FM or radio flavor was requested.",
+    "Do not drop older-campaign figures (Sal Fenrock, Yeff, Laura of the Harp, and so on) into the current scene as living party members. Those are legend hooks, and they sample only for tales, toasts, or songs, at most one per batch.",
+    "Unicorn costume canon: Puck head, Blingus neck, Brawn front, Vadania rear.",
+    "Refer to Vadania as he or with neutral wording only.",
+    "Do not invent names Blingus already forgot (the freed youths, the pig-masked girl, and other forgotten NPCs).",
+    "Do not invent that Skabatha's morning-forgetting quirk was used by the party, or that it still applies now that she is dead.",
+    "Star the displacer cub is not Dirlagraun.",
+    "Do not invent more Hall of Illusions rooms than the table already has, and do not invent extra unicorn names beyond Fortune, Bold, Fall, Pride, Stone, Moss, Stitch, and Nine."
+  ],
+  "catchphrases": [
+    "shared-times-two-to-fire"
+  ],
+  "hooks": [
+    {
+      "id": "shared-party",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Blingus",
+        "Puck",
+        "Brawn",
+        "Vadania",
+        "Bo"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic",
+        "toast",
+        "introduction"
+      ],
+      "basis": "table",
+      "text": "The player characters are Blingus the Wayfarer (College of Lore fairy bard), Puck Pinewhistle (wild-magic fairy sorcerer; Puke is fine), Brawn O'Neil (dwarven monk, wears the Crown of Remembrance), and Vadania Amakiir (elf ranger; the table says Vandan, Van Damme, or whatever fits that day; use he or neutral wording only). Bo is an NPC, not a fourth PC: the mentor who brought them together."
+    },
+    {
+      "id": "shared-unicorn-canon",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Puck",
+        "Blingus",
+        "Brawn",
+        "Vadania"
+      ],
+      "topics": [
+        "roleplay",
+        "tavern",
+        "bardic",
+        "song"
+      ],
+      "basis": "table",
+      "text": "The lake mist lets only unicorns pass, so the party used a four-person costume. Canonical positions: Puck head, Blingus neck, Brawn front, Vadania rear. Vadania declined the rear at first, then took it for the crossing. Brawn may have been stuffed in the rear first, but the front is his place in the formation."
+    },
+    {
+      "id": "shared-bo",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Bo",
+        "Blingus",
+        "Zybilna"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic",
+        "toast"
+      ],
+      "basis": "table",
+      "text": "Bo is the NPC who brought the party together, a warlock bound to Zybilna. Toad-cauldron era, enlarge heroics, dragon breath at Granny Nightshade. Mentor energy. Closest thing Blingus has to family. Toad jokes never die. Do not invent mentor charms unless the sheet lists them."
+    },
+    {
+      "id": "shared-ellywick-tickets",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Ellywick Tumblestrum"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic",
+        "tavern"
+      ],
+      "basis": "table",
+      "text": "Ellywick Tumblestrum, a gnome bard, arranged the party's carnival tickets."
+    },
+    {
+      "id": "shared-witch-and-light",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Mr. Witch",
+        "Mr. Light"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic",
+        "tavern"
+      ],
+      "basis": "table",
+      "text": "Mr. Witch and Mr. Light run the Witchlight Carnival and seemed reluctant to help. A table quest is to find out why they are on edge."
+    },
+    {
+      "id": "shared-burly-watch",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Burly",
+        "Blingus",
+        "Dirlagraun"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic",
+        "heist"
+      ],
+      "basis": "table",
+      "text": "Burly, a quiet bugbear stagehand, told Blingus they needed Mr. Witch's watch, which controls the carnival's travel between worlds. After the heist they entrusted it to Dirlagraun and used it as leverage for passage to Prismeer. Do not invent whether the watch was given back."
+    },
+    {
+      "id": "shared-dirlagraun-star",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Dirlagraun",
+        "Star"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic",
+        "tavern"
+      ],
+      "basis": "table",
+      "text": "Dirlagraun the Misplacer Beast, a fairy-type displacer beast, keeps the carnival's lost and found and liked the party. Star is a displacer-beast cub who should be brought back to Dirlagraun. Star is not Dirlagraun."
+    },
+    {
+      "id": "shared-swan-boat",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [],
+      "topics": [
+        "tavern",
+        "bardic",
+        "roleplay"
+      ],
+      "basis": "table",
+      "text": "A swan boatwoman on the lazy river asked What is Joy? The party brushed it off, and she dumped them in the water."
+    },
+    {
+      "id": "shared-hall-of-illusions",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Mr. Witch",
+        "Mr. Light"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic",
+        "song"
+      ],
+      "basis": "table",
+      "text": "In the Hall of Illusions, Witch and Light's reflections showed gloomy shadar-kai children. The rhyme to step through: Hither, thither, here and there; wander yonder, show me where. Witch: Mind the Rule of Three: future, present, past. Light: Find the alicorn and free the dormant queen at last. The alicorn is Elidon's stolen horn. Do not invent more Hall rooms."
+    },
+    {
+      "id": "shared-unicorn-names",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [],
+      "topics": [
+        "roleplay",
+        "bardic",
+        "song"
+      ],
+      "basis": "table",
+      "text": "Eight unicorn names the table has collected: Fortune, Bold, Fall, Pride, Stone, Moss, Stitch, Nine. Do not invent additional names."
+    },
+    {
+      "id": "shared-talavar",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Sir Talavar"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic",
+        "toast",
+        "tavern"
+      ],
+      "basis": "table",
+      "text": "Sir Talavar is a fairy dragon who was found caged, a royal nobleness if Blingus can keep the title straight."
+    },
+    {
+      "id": "shared-clapperclaw",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Clapperclaw",
+        "Bavlorna"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic",
+        "tavern",
+        "song"
+      ],
+      "basis": "table",
+      "text": "Clapperclaw is the pincer-clawed scarecrow of Downfall, the best guide in Hither, and knows the way to Thither. Someone told the party they needed that scarecrow and could not remember his name. Do not invent who that speaker was."
+    },
+    {
+      "id": "shared-stinky-court",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [],
+      "topics": [
+        "tavern",
+        "bardic",
+        "roleplay"
+      ],
+      "basis": "table",
+      "text": "Hither color the table already lived: mud muffins, drowned will-o-wisps, the bullywug Stinky Court, a note that said Spittlespew, and Wittershin's, where you run in place counter-clockwise."
+    },
+    {
+      "id": "shared-granny-oven",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Skabatha",
+        "Mishka"
+      ],
+      "topics": [
+        "toast",
+        "bardic",
+        "tavern",
+        "roleplay",
+        "fire"
+      ],
+      "basis": "table",
+      "text": "Granny Nightshade, also called Skabatha of Thither, was incinerated in her own oven. Mishka, a chained nine-year-old, supervised. A fire elemental that powered the oven was freed after."
+    },
+    {
+      "id": "shared-elkhorn",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Elkhorn"
+      ],
+      "topics": [
+        "toast",
+        "bardic",
+        "roleplay"
+      ],
+      "basis": "table",
+      "text": "Elkhorn of Valor's Call was freed at Loomlurch. His company came to fight the hag sisters and was captured and scattered."
+    },
+    {
+      "id": "shared-coven-status",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Bavlorna",
+        "Skabatha",
+        "Endelyn",
+        "Zybilna"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic"
+      ],
+      "basis": "table",
+      "text": "Coven status the table knows: Bavlorna Blightstraw of Hither is still alive, and the party still needs yarn from her. Skabatha is dead. Endelyn Moongrave of Yon can only be killed during an eclipse, and a symbolic eclipse or a drawing of one counts, though Lamorna did not confirm further specifics. Do not invent the eclipse solution."
+    },
+    {
+      "id": "shared-zybilna-horn",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Zybilna",
+        "Lamorna",
+        "Elidon"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic",
+        "toast"
+      ],
+      "basis": "table",
+      "text": "Zybilna, an archfey, is imprisoned in time at the Palace of Heart's Desire. Elidon's stolen horn is believed to be the lock. Recovering the horn is the main objective. Tasha, seen in Loomlurch portraits as the fourth adopted sister of Baba Yaga, is believed to be Zybilna."
+    },
+    {
+      "id": "shared-lamorna-jabberwock",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Lamorna",
+        "Elidon"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic",
+        "tavern"
+      ],
+      "basis": "table",
+      "text": "On the island in the lake the party met Lamorna, Lady of the Lake, a unicorn missing her mate Elidon. A Jabberwock prowls the palace and forest, but the lake mist keeps it off."
+    },
+    {
+      "id": "shared-amadore",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Amadore"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic"
+      ],
+      "basis": "table",
+      "text": "Amadore the dandelion, in Yon, may guide the party to the Palace of Heart's Desire."
+    },
+    {
+      "id": "shared-will-squirt",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Will of the Feywild"
+      ],
+      "topics": [
+        "roleplay",
+        "bardic",
+        "tavern",
+        "song"
+      ],
+      "basis": "table",
+      "text": "Will of the Feywild, leader of the Getaway Gang, needs bog oil for his sentient oilcan Squirt. The table kept calling him Foxy Cleopatra. His name is Will."
+    },
+    {
+      "id": "shared-green-dragon",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Puck",
+        "Vadania",
+        "Blingus"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "roleplay",
+        "dragon"
+      ],
+      "basis": "table",
+      "text": "A green dragon, first met like a jack-in-the-box, fled after a poison breath and a parting Witch Bolt, with a vow of coming back stronger. Vadania fumbled. Blingus's mockery missed."
+    },
+    {
+      "id": "shared-mimic-chairs",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Vadania",
+        "Brawn"
+      ],
+      "topics": [
+        "tavern",
+        "bardic",
+        "roleplay"
+      ],
+      "basis": "table",
+      "text": "Loomlurch had grappling mimic chairs and a marching-band near-wipe. The chairs still get blamed later."
+    },
+    {
+      "id": "shared-realms",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [],
+      "topics": [
+        "roleplay",
+        "bardic"
+      ],
+      "basis": "table",
+      "text": "Hither, Thither, and Yon were once one kingdom. A catastrophe sundered them. The ruined causeway in Hither was once in good repair. Loomlurch is a giant hollowed-out tree in the Thither forest."
+    },
+    {
+      "id": "shared-hag-eye",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [],
+      "topics": [
+        "roleplay",
+        "bardic"
+      ],
+      "basis": "table",
+      "text": "The Hag Eye is in the Bag of Holding. Destroying it hurts the remaining coven. Do not invent a more precise effect than the live sheet already lists."
+    },
+    {
+      "id": "shared-blood-slick-token",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [],
+      "topics": [
+        "roleplay",
+        "bardic"
+      ],
+      "basis": "table",
+      "text": "A cloaked figure wearing a horn, real or costume unknown, attacked Lamorna on the lake shore and was knocked unconscious. A Blood-Slick Token was found. Identity, motive, and the token's meaning are unknown. Do not invent them, and do not invent that the horn is real."
+    },
+    {
+      "id": "shared-open-mysteries",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [],
+      "topics": [
+        "roleplay"
+      ],
+      "basis": "table",
+      "text": "Open Loomlurch leftovers, do not invent answers: a jar of moths in Granny's bedroom, the contents of a rocking cradle, a hinged sealed attic Granny's hand did not open, and a mirror trigger word that was never recovered."
+    },
+    {
+      "id": "shared-times-two-to-fire",
+      "tag": "table-real",
+      "era": "witchlight",
+      "characters": [
+        "Blingus"
+      ],
+      "topics": [
+        "song",
+        "catchphrase",
+        "toast",
+        "bardic",
+        "undead"
+      ],
+      "basis": "song",
+      "text": "A table song sendoff the party uses: and as always, undead take times two to fire!",
+      "catchphrase": true
+    },
+    {
+      "id": "shared-fm-show",
+      "tag": "radio-only",
+      "era": "blingus-fm",
+      "characters": [
+        "Blingus",
+        "Puck"
+      ],
+      "topics": [
+        "radio",
+        "bardic",
+        "song"
+      ],
+      "basis": "show",
+      "text": "Blingus FM is an in-world radio show frame: tent studio, dedications, ads, and Producer's Corner. Use this framing only when FM or radio flavor is requested. Do not move the current Witchlight scene into a radio booth unless that is the ask."
+    },
+    {
+      "id": "shared-radio-invented-ban",
+      "tag": "radio-only",
+      "era": "blingus-fm",
+      "characters": [
+        "Blingus",
+        "Puck"
+      ],
+      "topics": [
+        "radio"
+      ],
+      "basis": "show",
+      "text": "Invented radio business, not table canon: on-air dragon dedications, hold music, wrong-number polymorph bits, and similar Producer's Corner business. If radio flavor is on, keep it clearly a show bit, not a new Prismeer fact."
+    }
+  ]
+}
