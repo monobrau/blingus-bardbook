@@ -232,23 +232,40 @@ USR;
     $temperature = 0.65;
 }
 
-$model = getenv('ANTHROPIC_MODEL') ?: 'claude-sonnet-4-6';
+$model = getenv('ANTHROPIC_MODEL') ?: 'claude-sonnet-5-5';
+
+// Sonnet 5.5 uses adaptive thinking that counts against max_tokens
+// Double the token limit to prevent thinking from truncating output
+$maxTokens = $maxTokens * 2;
+
 $payload = [
     'model' => $model,
     'max_tokens' => $maxTokens,
-    'temperature' => $temperature,
     'system' => $system,
     'messages' => [
         ['role' => 'user', 'content' => $user],
     ],
 ];
 
+// Temperature is incompatible with Sonnet 5.5+ (adaptive thinking models)
+// Only add it for older models
+if (strpos($model, 'claude-sonnet-4') === 0 || strpos($model, 'claude-opus-4') === 0 || strpos($model, 'claude-haiku-4') === 0) {
+    $payload['temperature'] = $temperature;
+}
+
+// Set low effort for Sonnet 5.5+ to reduce latency on short creative calls
+// effort parameter only exists on models with adaptive thinking
+if (strpos($model, 'claude-sonnet-5') === 0 || strpos($model, 'claude-opus-5') === 0 || 
+    strpos($model, 'claude-haiku-5') === 0 || strpos($model, 'claude-fable-5') === 0) {
+    $payload['output_config'] = ['effort' => 'low'];
+}
+
 function anthropicRequest(array $payload, string $apiKey) {
     $body = json_encode($payload);
     $headers = [
         'Content-Type: application/json',
         'x-api-key: ' . $apiKey,
-        'anthropic-version: 2023-06-01',
+        'anthropic-version: 2026-10-21',
     ];
 
     if (function_exists('curl_init')) {
