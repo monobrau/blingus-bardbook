@@ -73,6 +73,110 @@ function loadLoreFile(string $filename): ?array {
 }
 
 /**
+ * Check if text contains legend-trigger synonyms.
+ */
+function hasLegendSynonyms(string $text): bool {
+    $triggers = [
+        'legend', 'legendary', 'old tale', 'history', 'ancient', 
+        'ballad of heroes', 'saga', 'the old days', 'tell us about',
+        'have you heard of', 'hero of old', 'tales of', 'story of',
+        'back in', 'years ago', 'long ago', 'once upon'
+    ];
+    $lower = strtolower($text);
+    foreach ($triggers as $trigger) {
+        if (stripos($lower, $trigger) !== false) {
+            return true;
+        }
+    }
+    return false;
+}
+
+/**
+ * Extract all legendary figure names from legends data.
+ */
+function getLegendaryFigures(?array $legendsData): array {
+    if ($legendsData === null || !isset($legendsData['hooks'])) {
+        return [];
+    }
+    $figures = [];
+    foreach ($legendsData['hooks'] as $hook) {
+        if (isset($hook['characters']) && is_array($hook['characters'])) {
+            foreach ($hook['characters'] as $char) {
+                $figures[] = strtolower(trim($char));
+            }
+        }
+    }
+    return array_unique($figures);
+}
+
+/**
+ * Check if name mentions a legendary figure (fuzzy match).
+ */
+function mentionsLegendaryFigure(string $name, array $figures): ?string {
+    $lower = strtolower($name);
+    foreach ($figures as $figure) {
+        // Exact match
+        if (stripos($lower, $figure) !== false) {
+            return $figure;
+        }
+        // Match on first or last name
+        $parts = explode(' ', $figure);
+        foreach ($parts as $part) {
+            if (strlen($part) > 3 && stripos($lower, $part) !== false) {
+                return $figure;
+            }
+        }
+    }
+    return null;
+}
+
+/**
+ * Detect legend trigger strength: 'strong' (force), 'weak' (prioritize), or null.
+ */
+function detectLegendTrigger(
+    string $outcome,
+    string $intent,
+    string $scene,
+    string $name,
+    array $legendaryFigures
+): ?string {
+    // Strong triggers
+    $strongIntentPhrases = ['a legend of history', 'tell a legend', 'legend of'];
+    foreach ($strongIntentPhrases as $phrase) {
+        if (stripos($intent, $phrase) !== false) {
+            return 'strong';
+        }
+    }
+    
+    // Check for named legendary figure
+    if ($name !== '' && mentionsLegendaryFigure($name, $legendaryFigures) !== null) {
+        return 'strong';
+    }
+    
+    // Weak triggers: synonyms in name or intent
+    if (hasLegendSynonyms($name) || hasLegendSynonyms($intent)) {
+        return 'weak';
+    }
+    
+    // Weak triggers: storytelling situations
+    $weakIntents = ['tall tale', 'once upon a time', 'campfire', 'tavern tale'];
+    foreach ($weakIntents as $weak) {
+        if (stripos($intent, $weak) !== false) {
+            return 'weak';
+        }
+    }
+    
+    // Weak triggers: historical-leaning outcomes
+    if (in_array($outcome, ['introduction', 'eulogy'], true)) {
+        if (hasLegendSynonyms($name) || hasLegendSynonyms($scene)) {
+            return 'weak';
+        }
+    }
+    
+    return null;
+}
+
+/**
  * Sample a few lore hooks for the active character.
  * Returns a prompt block to inject, or empty string if lore is unavailable.
  */
@@ -120,6 +224,24 @@ function sampleLoreHooks(
         || stripos($intent, 'studio') !== false
     );
     
+    // Party history outcomes - guarantee at least one Witchlight event
+    $isPartyHistoryOutcome = in_array($outcome, [
+        'toast', 'eulogy', 'songOfRest', 'storytime'
+    ], true) || ($outcome === 'roleplay' && (
+        stripos($intent, 'story') !== false || 
+        stripos($intent, 'tale') !== false ||
+        stripos($intent, 'recount') !== false
+    ));
+    
+    $subjectIsParty = (
+        stripos($name, 'party') !== false ||
+        stripos($name, 'us') !== false ||
+        stripos($name, 'we') !== false ||
+        stripos($name, 'our') !== false ||
+        stripos($intent, 'our journey') !== false ||
+        stripos($intent, 'what we') !== false
+    );
+    
     $isTaleOutcome = in_array($outcome, [
         'toast', 'roleplay', 'introduction', 'motivation', 'eulogy',
         'bardic', 'song', 'storytime', 'songOfRest'
@@ -138,7 +260,15 @@ function sampleLoreHooks(
         || $rating === ''
     );
     
+    // Detect legend triggers
+    $legendaryFigures = getLegendaryFigures($legendsData);
+    $legendTrigger = detectLegendTrigger($outcome, $intent, $scene, $name, $legendaryFigures);
+    $forceLegend = ($legendTrigger === 'strong');
+    $prioritizeLegend = ($legendTrigger === 'weak');
+    
+    // Filter current-campaign hooks
     $eligibleHooks = [];
+    $partyEventHooks = [];
     foreach ($allHooks as $hook) {
         if (!is_array($hook) || !isset($hook['text'], $hook['tag'])) {
             continue;
@@ -160,10 +290,98 @@ function sampleLoreHooks(
         }
         
         $eligibleHooks[] = $hook;
+        
+        // Track party event hooks (table-real from shared or character)
+        if ($tag === 'table-real') {
+            $era = $hook['era'] ?? '';
+            if ($era === 'witchlight') {
+                $partyEventHooks[] = $hook;
+            }
+        }
     }
     
+    // Sample legend (only for tale outcomes)
     $legendHook = null;
-    if ($isTaleOutcome && $legendsData !== null && isset($legendsData['hooks']) && is_array($legendsData['hooks'])) {
+    $legendInstruction = '';
+    if ($isTaleOutcome && ($forceLegend || $prioritizeLegend) && $legendsData !== null && isset($legendsData['hooks']) && is_array($legendsData['hooks'])) {
+        $eligibleLegends = [];
+        $matchedFigure = mentionsLegendaryFigure($name, $legendaryFigures);
+        
+        foreach ($legendsData['hooks'] as $hook) {
+            if (!is_array($hook) || !isset($hook['text'], $hook['tag'])) {
+                continue;
+            }
+            if ($hook['tag'] !== 'legend') {
+                continue;
+            }
+            $raunchFlag = !empty($hook['raunch']);
+            if ($raunchFlag && !$allowRaunch) {
+                continue;
+            }
+            
+            // If named figure mentioned, strongly prefer that hook
+            if ($matchedFigure !== null && isset($hook['characters']) && is_array($hook['characters'])) {
+                foreach ($hook['characters'] as $char) {
+                    if (strtolower($char) === $matchedFigure) {
+                        $eligibleLegends[] = ['hook' => $hook, 'score' => 100];
+                        continue 2;
+                    }
+                }
+            }
+            
+            // Match by scene keywords or topics
+            $topics = $hook['topics'] ?? [];
+            $score = 0;
+            if (is_array($topics)) {
+                // Explicit storytime support
+                if ($outcome === 'storytime') {
+                    $score += 10;
+                }
+                if ($outcome === 'toast' && in_array('toast', $topics, true)) {
+                    $score += 10;
+                } elseif ($isTavernScene && (in_array('tavern', $topics, true) || in_array('roleplay', $topics, true))) {
+                    $score += 10;
+                } elseif (in_array($outcome, ['introduction', 'motivation', 'eulogy'], true) && in_array('bardic', $topics, true)) {
+                    $score += 10;
+                } elseif (in_array('song', $topics, true)) {
+                    $score += 5;
+                }
+                
+                // Scene keyword matching
+                $sceneKeywords = ['desert', 'hell', 'jungle', 'dragon', 'undead', 'giants', 'treasure'];
+                foreach ($sceneKeywords as $keyword) {
+                    if (stripos($scene, $keyword) !== false && in_array($keyword, $topics, true)) {
+                        $score += 5;
+                    }
+                }
+            }
+            
+            if ($score > 0 || $prioritizeLegend) {
+                $eligibleLegends[] = ['hook' => $hook, 'score' => $score];
+            }
+        }
+        
+        if (count($eligibleLegends) > 0) {
+            // Sort by score descending
+            usort($eligibleLegends, function($a, $b) {
+                return $b['score'] - $a['score'];
+            });
+            
+            // Pick from top-scored (allow some randomness in ties)
+            $topScore = $eligibleLegends[0]['score'];
+            $topScored = array_filter($eligibleLegends, function($item) use ($topScore) {
+                return $item['score'] === $topScore;
+            });
+            $legendHook = $topScored[array_rand($topScored)]['hook'];
+            
+            if ($forceLegend) {
+                $legendInstruction = 'Tell this legend as a tale from an earlier age; these figures are not present in the current scene.';
+            }
+        }
+    }
+    
+    // Fallback: tale outcomes without forced legend still sample opportunistically
+    if ($legendHook === null && $isTaleOutcome && !$forceLegend && $legendsData !== null && isset($legendsData['hooks']) && is_array($legendsData['hooks'])) {
         $eligibleLegends = [];
         foreach ($legendsData['hooks'] as $hook) {
             if (!is_array($hook) || !isset($hook['text'], $hook['tag'])) {
@@ -178,7 +396,7 @@ function sampleLoreHooks(
             }
             $topics = $hook['topics'] ?? [];
             if (is_array($topics)) {
-                if ($outcome === 'toast' && in_array('toast', $topics, true)) {
+                if ($outcome === 'storytime' || $outcome === 'toast' && in_array('toast', $topics, true)) {
                     $eligibleLegends[] = $hook;
                 } elseif ($isTavernScene && (in_array('tavern', $topics, true) || in_array('roleplay', $topics, true))) {
                     $eligibleLegends[] = $hook;
@@ -198,10 +416,21 @@ function sampleLoreHooks(
     $selectedTableReal = [];
     $selectedRadio = [];
     $selectedCatchphrase = [];
+    $selectedPartyEvent = null;
+    
+    // Guarantee one party event for party-history outcomes
+    if ($isPartyHistoryOutcome && count($partyEventHooks) > 0) {
+        $selectedPartyEvent = $partyEventHooks[array_rand($partyEventHooks)];
+    }
     
     foreach ($eligibleHooks as $hook) {
         $tag = $hook['tag'] ?? '';
         $isCatchphrase = !empty($hook['catchphrase']);
+        
+        // Skip if this is the guaranteed party event
+        if ($selectedPartyEvent !== null && $hook === $selectedPartyEvent) {
+            continue;
+        }
         
         if ($tag === 'table-real') {
             if (count($selectedTableReal) < 5) {
@@ -218,7 +447,11 @@ function sampleLoreHooks(
         }
     }
     
-    $sampledHooks = array_merge($selectedTableReal, $selectedRadio, $selectedCatchphrase);
+    $sampledHooks = $selectedTableReal;
+    if ($selectedPartyEvent !== null) {
+        array_unshift($sampledHooks, $selectedPartyEvent);
+    }
+    $sampledHooks = array_merge($sampledHooks, $selectedRadio, $selectedCatchphrase);
     $sampledHooks = array_slice($sampledHooks, 0, 6);
     
     if ($legendHook !== null) {
@@ -243,6 +476,19 @@ function sampleLoreHooks(
             } else {
                 $lines[] = '- ' . $text;
             }
+        }
+        
+        if ($legendInstruction !== '') {
+            $lines[] = '';
+            $lines[] = 'LEGEND INSTRUCTION: ' . $legendInstruction;
+        }
+        
+        if ($isPartyHistoryOutcome && $selectedPartyEvent !== null) {
+            $partyNote = $subjectIsParty
+                ? 'The speaker may recount this party event, especially when the subject is us, the party, or this place.'
+                : 'The speaker may recount this party event when it fits.';
+            $lines[] = '';
+            $lines[] = 'PARTY HISTORY: ' . $partyNote;
         }
     }
     
