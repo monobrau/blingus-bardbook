@@ -117,8 +117,28 @@ error_log('Blingus API: Final action = ' . $action);
 // Don't reject here - let the switch handle it
 // The 405 might be coming from web server, not PHP
 
+$chunkedInput = null;
+
 try {
     switch ($action) {
+        case 'chunk':
+            // One piece of a large save sent in pieces (see api/chunk-upload.php).
+            if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+                throw new Exception('POST method required for chunk action');
+            }
+            require_once __DIR__ . '/chunk-upload.php';
+            $assembled = knospeReceiveChunk(is_array($request ?? null) ? $request : [], $absoluteDataDir . '.save-chunks/', 12 * 1024 * 1024);
+            if ($assembled === null) {
+                echo json_encode(['success' => true, 'complete' => false]);
+                break;
+            }
+            $inner = json_decode($assembled, true);
+            if (!is_array($inner) || ($inner['action'] ?? '') !== 'save') {
+                throw new Exception('Chunked upload must contain a save request');
+            }
+            $chunkedInput = $assembled;
+            // Fall through to save with the assembled body.
+
         case 'save':
             // Verify it's a POST request
             if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
@@ -126,7 +146,7 @@ try {
             }
             
             // Save data to JSON file
-            $input = file_get_contents('php://input');
+            $input = $chunkedInput !== null ? $chunkedInput : file_get_contents('php://input');
             error_log('Blingus API: Raw input length = ' . strlen($input));
             
             if (empty($input)) {

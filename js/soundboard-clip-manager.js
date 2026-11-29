@@ -36,11 +36,14 @@ window.SoundboardClipManager = (function () {
   }
 
   async function apiPost(body) {
-    const res = await fetch(ENDPOINT, {
-      method: 'POST',
-      headers: authHeaders(),
-      body: JSON.stringify(body),
-    });
+    // Large bodies (bundle imports) go in small pieces so a strict proxy cannot stall them.
+    const res = window.ChunkedPost
+      ? await window.ChunkedPost.post(ENDPOINT, body, authHeaders())
+      : await fetch(ENDPOINT, {
+        method: 'POST',
+        headers: authHeaders(),
+        body: JSON.stringify(body),
+      });
     const text = await res.text();
     let data = null;
     try {

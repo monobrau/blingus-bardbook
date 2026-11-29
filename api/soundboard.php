@@ -2223,6 +2223,25 @@ function sbDispatch($requireAuth, $API_KEY, array $allowedOrigins) {
     $action = $request['action'] ?? ($_GET['action'] ?? ($_POST['action'] ?? ''));
     sbAuthCheck($requireAuth, $API_KEY);
 
+    // Large bodies (clip bundle imports) may arrive in pieces; see api/chunk-upload.php.
+    if ($action === 'chunk' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
+        require_once __DIR__ . '/chunk-upload.php';
+        try {
+            $assembled = knospeReceiveChunk($request, sbSoundboardRoot() . '_uploads/', SB_EXCHANGE_MAX_BUNDLE_BYTES + 1024 * 1024);
+        } catch (Exception $e) {
+            sbJson(['success' => false, 'error' => $e->getMessage()], 400);
+        }
+        if ($assembled === null) {
+            sbJson(['success' => true, 'complete' => false]);
+        }
+        $decoded = json_decode($assembled, true);
+        if (!is_array($decoded) || ($decoded['action'] ?? '') === 'chunk') {
+            sbJson(['success' => false, 'error' => 'Invalid chunked request.'], 400);
+        }
+        $request = $decoded;
+        $action = (string) ($request['action'] ?? '');
+    }
+
     try {
         switch ($action) {
             case 'ping':

@@ -550,7 +550,11 @@
         bodySize: JSON.stringify(requestBody).length
       });
       
-      const response = await fetch(API_ENDPOINT, createFetchOptions('POST', requestBody));
+      // Large saves go in small pieces so a strict proxy cannot stall them (see ChunkedPost).
+      const saveOptions = createFetchOptions('POST', requestBody);
+      const response = window.ChunkedPost
+        ? await window.ChunkedPost.post(API_ENDPOINT, saveOptions.body, saveOptions.headers)
+        : await fetch(API_ENDPOINT, saveOptions);
       
       debugLog('Response received:', {
         status: response.status,
