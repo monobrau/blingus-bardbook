@@ -4167,15 +4167,12 @@
     try {
       // Reuse audio only if this line was already spoken this session.
       // Starring never requests new speech; otherwise the favorite is saved as text only.
-      let audioBase64 = null;
-      let mime = null;
+      // Audio is sent in small chunks after the text is saved (see outcome-favorites.js).
       const cached = window.BlingusSpeak?.getCachedAudioBlob?.(text) || null;
-      if (cached) {
-        audioBase64 = await blobToBase64(cached);
-        mime = cached.type || 'audio/mpeg';
-      }
-
-      const result = await window.OutcomeFavorites.save(text, { audioBase64: audioBase64, mime: mime });
+      const result = await window.OutcomeFavorites.save(text, {
+        audioBlob: cached,
+        mime: cached ? (cached.type || 'audio/mpeg') : null,
+      });
 
       btn.textContent = '★';
       btn.title = 'Favorited';
@@ -4184,7 +4181,11 @@
         btn.title = 'Save as favorite';
       }, 2000);
 
-      showToast(result && result.created === false ? 'Already in favorites' : 'Added to favorites');
+      if (result && result.audioError) {
+        showToast('Added to favorites (audio did not upload; it will be spoken on tap)');
+      } else {
+        showToast(result && result.created === false ? 'Already in favorites' : 'Added to favorites');
+      }
 
       const sbHost = document.querySelector('[data-section="soundboard"]');
       if (window.Soundboard && sbHost && sbHost.classList.contains('content--active')) {

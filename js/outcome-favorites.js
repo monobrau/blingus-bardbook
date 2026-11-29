@@ -38,6 +38,52 @@
     return data;
   }
 
+  // The LAN reverse proxy stalls request bodies over ~64 KB, so audio never rides
+  // along with the save. Save the text first, then attach audio in small chunks.
+  const CHUNK_RAW_BYTES = 24 * 1024; // ~32 KB of base64 per request
+
+  function bytesToBase64(bytes) {
+    let bin = '';
+    const step = 0x8000;
+    for (let i = 0; i < bytes.length; i += step) {
+      bin += String.fromCharCode.apply(null, bytes.subarray(i, i + step));
+    }
+    return btoa(bin);
+  }
+
+  function base64ToBytes(b64) {
+    const bin = atob(String(b64).replace(/^data:[^,]*,/, ''));
+    const out = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+
+  function randomUploadId() {
+    const a = new Uint8Array(8);
+    (window.crypto || window.msCrypto).getRandomValues(a);
+    return Array.from(a, (b) => b.toString(16).padStart(2, '0')).join('');
+  }
+
+  async function attachAudio(favoriteId, bytes, mime) {
+    const total = Math.max(1, Math.ceil(bytes.length / CHUNK_RAW_BYTES));
+    const uploadId = randomUploadId();
+    let last = null;
+    for (let i = 0; i < total; i++) {
+      const part = bytes.subarray(i * CHUNK_RAW_BYTES, (i + 1) * CHUNK_RAW_BYTES);
+      last = await post({
+        action: 'attachFavoriteAudio',
+        character: getCharacter(),
+        id: favoriteId,
+        uploadId: uploadId,
+        index: i,
+        total: total,
+        mime: mime || 'audio/mpeg',
+        chunk: bytesToBase64(part),
+      });
+    }
+    return last && last.favorite ? last.favorite : null;
+  }
+
   async function save(text, opts) {
     const o = opts || {};
     const data = await post({
@@ -45,11 +91,26 @@
       character: getCharacter(),
       text: String(text || ''),
       displayName: o.displayName || null,
-      audioBase64: o.audioBase64 || null,
       mime: o.mime || null,
       voiceId: window.BlingusSpeak?.voiceId?.() || null,
     });
-    return { favorite: data.favorite, created: data.created };
+    let favorite = data.favorite;
+    let audioError = null;
+    if (favorite && !favorite.audioFile && (o.audioBlob || o.audioBase64)) {
+      try {
+        const bytes = o.audioBlob
+          ? new Uint8Array(await o.audioBlob.arrayBuffer())
+          : base64ToBytes(o.audioBase64);
+        const mime = o.mime || (o.audioBlob && o.audioBlob.type) || 'audio/mpeg';
+        if (bytes.length) {
+          favorite = (await attachAudio(favorite.id, bytes, mime)) || favorite;
+        }
+      } catch (e) {
+        // The favorite itself is saved; keep it as text-only.
+        audioError = e;
+      }
+    }
+    return { favorite: favorite, created: data.created, audioError: audioError };
   }
 
   async function remove(favoriteId) {

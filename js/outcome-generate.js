@@ -257,12 +257,12 @@
     {
       id: 'g',
       label: 'G',
-      title: 'All ages. No crude language or sexual content.',
+      title: 'Sarcastic about the muzzle. Clean words only. The joke is that they cannot say more.',
     },
     {
       id: 'pg',
       label: 'PG',
-      title: 'Mild innuendo at most. Light language. No explicit sex.',
+      title: 'One faint wink, then they behave. Light language.',
     },
     {
       id: 'pg-13',
@@ -272,12 +272,12 @@
     {
       id: 'r',
       label: 'R',
-      title: 'Explicit jokes and crude body humor. Still a table line, not porn.',
+      title: 'Explicit jokes and crude humor. Not a sex scene, and not Treasure Haul filth.',
     },
     {
       id: 'x',
       label: 'X',
-      title: 'No ceiling. Graphic, filthy, NC-17. Still in this character\'s voice.',
+      title: 'Treasure Haul explicit: filthy joke-names and crude slang. Not a sex scene.',
     },
   ];
 

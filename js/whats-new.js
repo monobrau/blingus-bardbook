@@ -250,6 +250,45 @@
         'Favorites: each generated outcome card has a star button. It saves the line, plus its audio if you already played it (starring never generates new speech). Favorites appear on the Sound Board with playback, display-name editing, and delete, and can be sent to other apps from Manage clips.',
       ],
     },
+    {
+      id: '2026-11-19-a-board-full',
+      date: '2026-11-19',
+      who: null,
+      lines: [
+        'Sound Board starts on, at full volume.',
+      ],
+      linesByWho: {
+        puck: 'Speak and the Sound Board use Puck\'s ElevenLabs v4 voice.',
+      },
+    },
+    {
+      id: '2026-11-29-a-rating-moods',
+      date: '2026-11-29',
+      who: null,
+      lines: [
+        'How adult? G is sarcastic about not being allowed to say more. X stops at Treasure Haul filth, not a sex scene. The mood you picked still colors every line.',
+      ],
+    },
+    {
+      id: '2026-11-29-b-outcome-picker',
+      date: '2026-11-29',
+      who: null,
+      lines: [
+        'Outcomes remembers in battle or out and your last pick, and shows your Recent picks first.',
+        'Spoken lines are now sorted into Combat & class, Social, Show & stage, TV & radio bits and Odd jobs, A to Z.',
+        'Tap an option to see what it does in a line under the buttons. Every option has its own emoji.',
+      ],
+    },
+    {
+      id: '2026-11-29-c-board-favorites',
+      date: '2026-11-29',
+      who: null,
+      lines: [
+        'Starred lines now land on the Sound Board even when they were just spoken (the audio uploads in small pieces).',
+        'Each board holds up to 200 clips, up from 40.',
+        'Tap a category name to fold it away; the board remembers which ones you folded. Blingus FM songs have their own category.',
+      ],
+    },
   ];
 
   function currentWho() {

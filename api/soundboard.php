@@ -29,7 +29,11 @@ $allowedOrigins = [
 const SB_MAX_CLIP_SECONDS = 45.0;
 const SB_MIN_CLIP_SECONDS = 0.3;
 const SB_MAX_SOURCE_SECONDS = 10800.0;
-const SB_MAX_CLIPS = 40;
+// Max clips per character board (shared by save, speech, effect, and import paths).
+const SB_MAX_CLIPS = 200;
+// Favorite audio arrives in small chunks: the LAN reverse proxy stalls request bodies over ~64 KB.
+const SB_FAV_CHUNK_MAX_B64 = 49152;
+const SB_FAV_AUDIO_MAX_BYTES = 15 * 1024 * 1024;
 const SB_AUDIO_EXTS = ['m4a', 'webm', 'opus', 'ogg', 'mp3', 'mp4', 'mka', 'mkv', 'wav', 'aac'];
 const SB_EXCHANGE_MAX_BUNDLE_BYTES = 25 * 1024 * 1024;
 const SB_ALLOWED_IMPORT_MIMES = ['audio/mpeg', 'audio/mp3', 'audio/mp4', 'audio/m4a', 'audio/ogg', 'audio/opus', 'audio/webm', 'audio/wav'];
@@ -694,7 +698,7 @@ function sbSaveClip(array $input) {
     $dir = sbCharacterDir($character);
     $existing = sbReadClipsFile($dir . 'clips.json');
     if (count($existing) >= SB_MAX_CLIPS) {
-        throw new Exception('This character already has 40 clips. Remove one first.');
+        throw new Exception('This character already has ' . SB_MAX_CLIPS . ' clips. Remove one first.');
     }
 
     $id = bin2hex(random_bytes(6));
@@ -722,7 +726,7 @@ function sbSaveClip(array $input) {
         ];
         sbUpdateClips($character, function ($clips) use ($record) {
             if (count($clips) >= SB_MAX_CLIPS) {
-                throw new Exception('This character already has 40 clips. Remove one first.');
+                throw new Exception('This character already has ' . SB_MAX_CLIPS . ' clips. Remove one first.');
             }
             $clips[] = $record;
             return $clips;
@@ -762,7 +766,7 @@ function sbSaveEffect(array $input) {
     $dir = sbCharacterDir($character);
     $existing = sbReadClipsFile($dir . 'clips.json');
     if (count($existing) >= SB_MAX_CLIPS) {
-        throw new Exception('This character already has 40 clips. Remove one first.');
+        throw new Exception('This character already has ' . SB_MAX_CLIPS . ' clips. Remove one first.');
     }
 
     $audio = sbGenerateSound($text, $duration);
@@ -791,7 +795,7 @@ function sbSaveEffect(array $input) {
         ];
         sbUpdateClips($character, function ($clips) use ($record) {
             if (count($clips) >= SB_MAX_CLIPS) {
-                throw new Exception('This character already has 40 clips. Remove one first.');
+                throw new Exception('This character already has ' . SB_MAX_CLIPS . ' clips. Remove one first.');
             }
             $clips[] = $record;
             return $clips;
@@ -965,7 +969,7 @@ function sbSaveSpeech(array $input) {
     }
     
     if (!$updateExisting && count($existing) >= SB_MAX_CLIPS) {
-        throw new Exception('This character already has 40 clips. Remove one first.');
+        throw new Exception('This character already has ' . SB_MAX_CLIPS . ' clips. Remove one first.');
     }
 
     $id = $updateExisting ? $providedId : bin2hex(random_bytes(6));
@@ -1037,7 +1041,7 @@ function sbSaveSpeech(array $input) {
             
             sbUpdateClips($character, function ($clips) use ($record) {
                 if (count($clips) >= SB_MAX_CLIPS) {
-                    throw new Exception('This character already has 40 clips. Remove one first.');
+                    throw new Exception('This character already has ' . SB_MAX_CLIPS . ' clips. Remove one first.');
                 }
                 $clips[] = $record;
                 return $clips;
@@ -1496,6 +1500,98 @@ function sbSaveFavorite(array $request) {
         'mime' => $request['mime'] ?? null,
     ]);
     return ['favorite' => $favorite, 'created' => $created];
+}
+
+/**
+ * Attach audio to an existing favorite, one small base64 chunk per request.
+ * Request: character, id (favorite), uploadId (16 hex), index, total, mime, chunk (base64 of raw bytes).
+ * Chunks are staged as .favup-<uploadId>-<index> in the character dir and joined on the last one.
+ */
+function sbAttachFavoriteAudioChunk(array $request) {
+    $character = sbRequireCharacter($request['character'] ?? '');
+    $id = sbRequireFavoriteId($request['id'] ?? '');
+    $uploadId = (string) ($request['uploadId'] ?? '');
+    if (!preg_match('/^[a-f0-9]{16}$/', $uploadId)) {
+        throw new Exception('Invalid upload ID.');
+    }
+    $index = (int) ($request['index'] ?? -1);
+    $total = (int) ($request['total'] ?? 0);
+    $maxChunks = (int) ceil(SB_FAV_AUDIO_MAX_BYTES / (SB_FAV_CHUNK_MAX_B64 * 3 / 4));
+    if ($total < 1 || $total > $maxChunks || $index < 0 || $index >= $total) {
+        throw new Exception('Invalid chunk index.');
+    }
+    $ext = sbFavoriteExtForMime($request['mime'] ?? 'audio/mpeg');
+    if ($ext === null) {
+        throw new Exception('Unsupported audio type.');
+    }
+    $chunk = $request['chunk'] ?? '';
+    if (!is_string($chunk) || $chunk === '' || strlen($chunk) > SB_FAV_CHUNK_MAX_B64) {
+        throw new Exception('Invalid audio chunk.');
+    }
+    $bytes = base64_decode($chunk, true);
+    if ($bytes === false || $bytes === '') {
+        throw new Exception('Invalid audio chunk.');
+    }
+    $dir = sbCharacterDir($character);
+    $exists = false;
+    foreach (sbReadFavorites($character) as $fav) {
+        if (($fav['id'] ?? '') === $id) { $exists = true; break; }
+    }
+    if (!$exists) {
+        throw new Exception('Favorite not found.');
+    }
+    // Clear stale staged chunks (abandoned uploads) older than an hour.
+    foreach (glob($dir . '.favup-*') ?: [] as $old) {
+        if (is_file($old) && filemtime($old) < time() - 3600) {
+            @unlink($old);
+        }
+    }
+    $prefix = $dir . '.favup-' . $uploadId . '-';
+    if (file_put_contents($prefix . $index, $bytes) === false) {
+        throw new Exception('Could not store audio chunk.');
+    }
+    if ($index < $total - 1) {
+        return ['received' => $index, 'complete' => false];
+    }
+    $audio = '';
+    for ($i = 0; $i < $total; $i++) {
+        $part = @file_get_contents($prefix . $i);
+        if ($part === false) {
+            throw new Exception('Audio upload is missing part ' . ($i + 1) . '. Try starring it again.');
+        }
+        $audio .= $part;
+        if (strlen($audio) > SB_FAV_AUDIO_MAX_BYTES) {
+            break;
+        }
+    }
+    for ($i = 0; $i < $total; $i++) {
+        @unlink($prefix . $i);
+    }
+    if (strlen($audio) > SB_FAV_AUDIO_MAX_BYTES) {
+        throw new Exception('Favorite audio is too large.');
+    }
+    $result = null;
+    sbUpdateFavorites($character, function ($favorites) use ($id, $audio, $ext, $dir, &$result) {
+        foreach ($favorites as $i => $fav) {
+            if (($fav['id'] ?? '') !== $id) {
+                continue;
+            }
+            if (empty($fav['audioFile'])) {
+                $file = 'fav-' . $id . '.' . $ext;
+                if (file_put_contents($dir . $file, $audio) !== false) {
+                    $favorites[$i]['audioFile'] = $file;
+                    $favorites[$i]['updatedAt'] = gmdate('c');
+                }
+            }
+            $result = $favorites[$i];
+            break;
+        }
+        return $favorites;
+    });
+    if ($result === null) {
+        throw new Exception('Favorite not found.');
+    }
+    return ['complete' => true, 'favorite' => sbPublicFavorite($character, $result)];
 }
 
 function sbListFavorites($character) {
@@ -2142,6 +2238,8 @@ function sbDispatch($requireAuth, $API_KEY, array $allowedOrigins) {
                     'sfx' => sbSfxKey() !== '',
                     'speech' => sbTtsKey() !== '',
                     'maxClipSeconds' => SB_MAX_CLIP_SECONDS,
+                    'maxClips' => SB_MAX_CLIPS,
+                    'favoriteChunkBytes' => SB_FAV_CHUNK_MAX_B64,
                     'exchangeEnabled' => sbExchangeEnabled(),
                     'appId' => $currentApp,
                     'availableApps' => $availableApps,
@@ -2309,6 +2407,13 @@ function sbDispatch($requireAuth, $API_KEY, array $allowedOrigins) {
                 $result = sbSaveFavorite($request);
                 sbJson(['success' => true] + $result);
 
+            case 'attachFavoriteAudio':
+                if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
+                    throw new Exception('POST required.');
+                }
+                $result = sbAttachFavoriteAudioChunk($request);
+                sbJson(['success' => true] + $result);
+
             case 'deleteFavorite':
                 if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
                     throw new Exception('POST required.');
@@ -2331,7 +2436,7 @@ function sbDispatch($requireAuth, $API_KEY, array $allowedOrigins) {
                 sbServeFavoriteFile($_GET['character'] ?? '', $_GET['file'] ?? '');
 
             default:
-                throw new Exception('Invalid action. Use: ping, search, prepare, preview, list, listWithCategories, save, effect, speak, delete, file, export, import, sendTo, incoming, importIncoming, discardIncoming, saveCategories, updateClipCategory, saveFavorite, deleteFavorite, listFavorites, updateFavoriteDisplayName, favorite-file');
+                throw new Exception('Invalid action. Use: ping, search, prepare, preview, list, listWithCategories, save, effect, speak, delete, file, export, import, sendTo, incoming, importIncoming, discardIncoming, saveCategories, updateClipCategory, saveFavorite, attachFavoriteAudio, deleteFavorite, listFavorites, updateFavoriteDisplayName, favorite-file');
         }
     } catch (Exception $e) {
         sbJson(['success' => false, 'error' => $e->getMessage()], 400);
