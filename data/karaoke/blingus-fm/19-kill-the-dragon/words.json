@@ -1,0 +1,512 @@
+[
+  {
+    "line": "We've come to kill the dragon",
+    "words": [
+      {
+        "w": "We've",
+        "start": 12.44,
+        "end": 13.28
+      },
+      {
+        "w": "come",
+        "start": 13.28,
+        "end": 13.6
+      },
+      {
+        "w": "to",
+        "start": 13.6,
+        "end": 13.96
+      },
+      {
+        "w": "kill",
+        "start": 13.96,
+        "end": 14.44
+      },
+      {
+        "w": "the",
+        "start": 14.44,
+        "end": 14.74
+      },
+      {
+        "w": "dragon",
+        "start": 14.74,
+        "end": 15.36
+      }
+    ]
+  },
+  {
+    "line": "We've come to lay him low",
+    "words": [
+      {
+        "w": "We've",
+        "start": 15.36,
+        "end": 16.64
+      },
+      {
+        "w": "come",
+        "start": 16.64,
+        "end": 16.94
+      },
+      {
+        "w": "to",
+        "start": 16.94,
+        "end": 17.34
+      },
+      {
+        "w": "lay",
+        "start": 17.34,
+        "end": 17.74
+      },
+      {
+        "w": "him",
+        "start": 17.74,
+        "end": 18.04
+      },
+      {
+        "w": "low",
+        "start": 18.04,
+        "end": 18.64
+      }
+    ]
+  },
+  {
+    "line": "We've come to kill the dragon",
+    "words": [
+      {
+        "w": "We've",
+        "start": 18.64,
+        "end": 19.94
+      },
+      {
+        "w": "come",
+        "start": 19.94,
+        "end": 20.24
+      },
+      {
+        "w": "to",
+        "start": 20.24,
+        "end": 20.64
+      },
+      {
+        "w": "kill",
+        "start": 20.64,
+        "end": 21.14
+      },
+      {
+        "w": "the",
+        "start": 21.14,
+        "end": 21.44
+      },
+      {
+        "w": "dragon",
+        "start": 21.44,
+        "end": 22.22
+      }
+    ]
+  },
+  {
+    "line": "And slay our mighty foe",
+    "words": [
+      {
+        "w": "And",
+        "start": 22.22,
+        "end": 23.22
+      },
+      {
+        "w": "slay",
+        "start": 23.22,
+        "end": 23.64
+      },
+      {
+        "w": "our",
+        "start": 23.64,
+        "end": 24.06
+      },
+      {
+        "w": "mighty",
+        "start": 24.06,
+        "end": 24.48
+      },
+      {
+        "w": "foe",
+        "start": 24.48,
+        "end": 25.22
+      }
+    ]
+  },
+  {
+    "line": "The dragon's color is crimson",
+    "words": [
+      {
+        "w": "The",
+        "start": 38.9,
+        "end": 39.9
+      },
+      {
+        "w": "dragon's",
+        "start": 39.9,
+        "end": 40.8
+      },
+      {
+        "w": "color",
+        "start": 40.8,
+        "end": 41.16
+      },
+      {
+        "w": "is",
+        "start": 41.16,
+        "end": 41.44
+      },
+      {
+        "w": "crimson",
+        "start": 41.44,
+        "end": 42.08
+      }
+    ]
+  },
+  {
+    "line": "His heart the color black",
+    "words": [
+      {
+        "w": "His",
+        "start": 42.08,
+        "end": 43.28
+      },
+      {
+        "w": "heart",
+        "start": 43.28,
+        "end": 43.62
+      },
+      {
+        "w": "the",
+        "start": 43.62,
+        "end": 44.02
+      },
+      {
+        "w": "color",
+        "start": 44.02,
+        "end": 44.5
+      },
+      {
+        "w": "black",
+        "start": 44.5,
+        "end": 45.32
+      }
+    ]
+  },
+  {
+    "line": "To those that would him challenge",
+    "words": [
+      {
+        "w": "To",
+        "start": 45.32,
+        "end": 46.58
+      },
+      {
+        "w": "those",
+        "start": 46.58,
+        "end": 46.98
+      },
+      {
+        "w": "that",
+        "start": 46.98,
+        "end": 47.34
+      },
+      {
+        "w": "would",
+        "start": 47.34,
+        "end": 47.7
+      },
+      {
+        "w": "him",
+        "start": 47.7,
+        "end": 47.98
+      },
+      {
+        "w": "challenge",
+        "start": 47.98,
+        "end": 49.02
+      }
+    ]
+  },
+  {
+    "line": "They never do come back",
+    "words": [
+      {
+        "w": "They",
+        "start": 49.02,
+        "end": 49.9
+      },
+      {
+        "w": "never",
+        "start": 49.9,
+        "end": 50.44
+      },
+      {
+        "w": "do",
+        "start": 50.44,
+        "end": 50.94
+      },
+      {
+        "w": "come",
+        "start": 50.94,
+        "end": 51.34
+      },
+      {
+        "w": "back",
+        "start": 51.34,
+        "end": 51.98
+      }
+    ]
+  },
+  {
+    "line": "The road outside is vibrant",
+    "words": [
+      {
+        "w": "The",
+        "start": 78.68,
+        "end": 79.92
+      },
+      {
+        "w": "road",
+        "start": 79.92,
+        "end": 80.36
+      },
+      {
+        "w": "outside",
+        "start": 80.36,
+        "end": 81.1
+      },
+      {
+        "w": "is",
+        "start": 81.1,
+        "end": 81.46
+      },
+      {
+        "w": "vibrant",
+        "start": 81.46,
+        "end": 82.08
+      }
+    ]
+  },
+  {
+    "line": "Compared to that inside",
+    "words": [
+      {
+        "w": "Compared",
+        "start": 82.08,
+        "end": 83.46
+      },
+      {
+        "w": "to",
+        "start": 83.46,
+        "end": 84.04
+      },
+      {
+        "w": "that",
+        "start": 84.04,
+        "end": 84.4
+      },
+      {
+        "w": "inside",
+        "start": 84.4,
+        "end": 85.26
+      }
+    ]
+  },
+  {
+    "line": "The best route to the dragon",
+    "words": [
+      {
+        "w": "The",
+        "start": 85.26,
+        "end": 86.56
+      },
+      {
+        "w": "best",
+        "start": 86.56,
+        "end": 86.94
+      },
+      {
+        "w": "route",
+        "start": 86.94,
+        "end": 87.32
+      },
+      {
+        "w": "to",
+        "start": 87.32,
+        "end": 87.78
+      },
+      {
+        "w": "the",
+        "start": 87.78,
+        "end": 88.08
+      },
+      {
+        "w": "dragon",
+        "start": 88.08,
+        "end": 88.74
+      }
+    ]
+  },
+  {
+    "line": "Is from the kobolds to hide",
+    "words": [
+      {
+        "w": "Is",
+        "start": 88.74,
+        "end": 89.5
+      },
+      {
+        "w": "from",
+        "start": 89.5,
+        "end": 89.78
+      },
+      {
+        "w": "the",
+        "start": 89.78,
+        "end": 90.04
+      },
+      {
+        "w": "kobolds",
+        "start": 90.04,
+        "end": 91.14
+      },
+      {
+        "w": "to",
+        "start": 91.14,
+        "end": 91.46
+      },
+      {
+        "w": "hide",
+        "start": 91.46,
+        "end": 92.12
+      }
+    ]
+  },
+  {
+    "line": "The rust monsters are nasty",
+    "words": [
+      {
+        "w": "The",
+        "start": 92.12,
+        "end": 93.28
+      },
+      {
+        "w": "rust",
+        "start": 93.28,
+        "end": 93.62
+      },
+      {
+        "w": "monsters",
+        "start": 93.62,
+        "end": 94.32
+      },
+      {
+        "w": "are",
+        "start": 94.32,
+        "end": 94.76
+      },
+      {
+        "w": "nasty",
+        "start": 94.76,
+        "end": 95.46
+      }
+    ]
+  },
+  {
+    "line": "The leprechaun made us pissed",
+    "words": [
+      {
+        "w": "The",
+        "start": 95.46,
+        "end": 96.64
+      },
+      {
+        "w": "leprechaun",
+        "start": 96.64,
+        "end": 97.36
+      },
+      {
+        "w": "made",
+        "start": 97.36,
+        "end": 97.72
+      },
+      {
+        "w": "us",
+        "start": 97.72,
+        "end": 98.06
+      },
+      {
+        "w": "pissed",
+        "start": 98.06,
+        "end": 98.64
+      }
+    ]
+  },
+  {
+    "line": "But whatever happened to Sheila-Bo?",
+    "words": [
+      {
+        "w": "But",
+        "start": 98.64,
+        "end": 99.92
+      },
+      {
+        "w": "whatever",
+        "start": 99.92,
+        "end": 100.52
+      },
+      {
+        "w": "happened",
+        "start": 100.52,
+        "end": 101.14
+      },
+      {
+        "w": "to",
+        "start": 101.14,
+        "end": 101.44
+      },
+      {
+        "w": "Sheila",
+        "start": 101.44,
+        "end": 101.84
+      },
+      {
+        "w": "Bo",
+        "start": 101.84,
+        "end": 102.66
+      }
+    ]
+  },
+  {
+    "line": "She hardly has been missed",
+    "words": [
+      {
+        "w": "She",
+        "start": 102.94,
+        "end": 103.26
+      },
+      {
+        "w": "hardly",
+        "start": 103.26,
+        "end": 103.82
+      },
+      {
+        "w": "has",
+        "start": 103.82,
+        "end": 104.36
+      },
+      {
+        "w": "been",
+        "start": 104.36,
+        "end": 104.64
+      },
+      {
+        "w": "missed",
+        "start": 104.64,
+        "end": 105.46
+      }
+    ]
+  }
+]

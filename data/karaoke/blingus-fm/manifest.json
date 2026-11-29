@@ -1,10 +1,102 @@
 [
   {
+    "id": "19-kill-the-dragon",
+    "title": "Kill The Dragon",
+    "trackNumber": 19,
+    "durationSec": 123.611,
+    "dir": "19-kill-the-dragon",
+    "hasWords": true
+  },
+  {
+    "id": "24-pit-o-fun",
+    "title": "Pit o' Fun",
+    "trackNumber": 24,
+    "durationSec": 150.035,
+    "dir": "24-pit-o-fun",
+    "hasWords": true
+  },
+  {
+    "id": "26-times-two-to-fire",
+    "title": "Times Two to Fire",
+    "trackNumber": 26,
+    "durationSec": 205.023,
+    "dir": "26-times-two-to-fire",
+    "hasWords": true,
+    "instrumentalWithBackups": "instrumental-backups.mp3"
+  },
+  {
     "id": "28-treasure-haul",
     "title": "Treasure Haul",
     "trackNumber": 28,
     "durationSec": 175.035,
     "dir": "28-treasure-haul",
+    "hasWords": true,
+    "instrumentalWithBackups": "instrumental-backups.mp3"
+  },
+  {
+    "id": "30-simon-phoenix-paladin",
+    "title": "Simon Phoenix, Paladin",
+    "trackNumber": 30,
+    "durationSec": 205.023,
+    "dir": "30-simon-phoenix-paladin",
+    "hasWords": true,
+    "instrumentalWithBackups": "instrumental-backups.mp3"
+  },
+  {
+    "id": "37-roll-on-tavern",
+    "title": "Roll On Tavern",
+    "trackNumber": 37,
+    "durationSec": 210.039,
+    "dir": "37-roll-on-tavern",
+    "hasWords": true
+  },
+  {
+    "id": "40-sex-panthers",
+    "title": "Sex Panthers",
+    "trackNumber": 40,
+    "durationSec": 257.033,
+    "dir": "40-sex-panthers",
+    "hasWords": true
+  },
+  {
+    "id": "45-duke-zalto-will-survive",
+    "title": "Duke Zalto Will Survive",
+    "trackNumber": 45,
+    "durationSec": 230.022,
+    "dir": "45-duke-zalto-will-survive",
+    "hasWords": true
+  },
+  {
+    "id": "70-billy",
+    "title": "Billy",
+    "trackNumber": 70,
+    "durationSec": 188.029,
+    "dir": "70-billy",
+    "hasWords": true,
+    "instrumentalWithBackups": "instrumental-backups.mp3"
+  },
+  {
+    "id": "72-four-fairy-unicorn",
+    "title": "Four-Fairy Unicorn",
+    "trackNumber": 72,
+    "durationSec": 250.032,
+    "dir": "72-four-fairy-unicorn",
+    "hasWords": true
+  },
+  {
+    "id": "75-free-the-flame",
+    "title": "Free the Flame",
+    "trackNumber": 75,
+    "durationSec": 205.023,
+    "dir": "75-free-the-flame",
+    "hasWords": true
+  },
+  {
+    "id": "93-come-on-arty",
+    "title": "Come On, Arty",
+    "trackNumber": 93,
+    "durationSec": 216.177,
+    "dir": "93-come-on-arty",
     "hasWords": true,
     "instrumentalWithBackups": "instrumental-backups.mp3"
   }
