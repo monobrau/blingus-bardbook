@@ -1,0 +1,1847 @@
+[
+  {
+    "line": "A lake in the mist. A lady on the far side.",
+    "words": [
+      {
+        "w": "A",
+        "start": 0.27,
+        "end": 0.95
+      },
+      {
+        "w": "lake",
+        "start": 0.95,
+        "end": 1.13
+      },
+      {
+        "w": "in",
+        "start": 1.13,
+        "end": 1.29
+      },
+      {
+        "w": "the",
+        "start": 1.29,
+        "end": 1.39
+      },
+      {
+        "w": "mist",
+        "start": 1.39,
+        "end": 1.63
+      },
+      {
+        "w": "A",
+        "start": 2.57,
+        "end": 2.63
+      },
+      {
+        "w": "lady",
+        "start": 2.63,
+        "end": 2.79
+      },
+      {
+        "w": "on",
+        "start": 2.79,
+        "end": 2.99
+      },
+      {
+        "w": "the",
+        "start": 2.99,
+        "end": 3.13
+      },
+      {
+        "w": "far",
+        "start": 3.13,
+        "end": 3.29
+      },
+      {
+        "w": "side",
+        "start": 3.29,
+        "end": 3.67
+      }
+    ]
+  },
+  {
+    "line": "The mist only lets a unicorn through.",
+    "words": [
+      {
+        "w": "The",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "w": "mist",
+        "start": 4.48,
+        "end": 4.66
+      },
+      {
+        "w": "only",
+        "start": 4.66,
+        "end": 4.88
+      },
+      {
+        "w": "lets",
+        "start": 4.88,
+        "end": 5.1
+      },
+      {
+        "w": "a",
+        "start": 5.1,
+        "end": 5.24
+      },
+      {
+        "w": "unicorn",
+        "start": 5.24,
+        "end": 5.58
+      },
+      {
+        "w": "through",
+        "start": 5.58,
+        "end": 5.98
+      }
+    ]
+  },
+  {
+    "line": "So we became one. And somebody had to be the back.",
+    "words": [
+      {
+        "w": "So",
+        "start": 6.91,
+        "end": 7.13
+      },
+      {
+        "w": "we",
+        "start": 7.13,
+        "end": 7.27
+      },
+      {
+        "w": "became",
+        "start": 7.27,
+        "end": 7.57
+      },
+      {
+        "w": "one",
+        "start": 7.57,
+        "end": 7.89
+      },
+      {
+        "w": "And",
+        "start": 8.73,
+        "end": 8.91
+      },
+      {
+        "w": "somebody",
+        "start": 8.91,
+        "end": 9.23
+      },
+      {
+        "w": "had",
+        "start": 9.23,
+        "end": 9.51
+      },
+      {
+        "w": "to",
+        "start": 9.51,
+        "end": 9.61
+      },
+      {
+        "w": "be",
+        "start": 9.61,
+        "end": 9.73
+      },
+      {
+        "w": "the",
+        "start": 9.73,
+        "end": 9.87
+      },
+      {
+        "w": "back",
+        "start": 9.87,
+        "end": 10.17
+      }
+    ]
+  },
+  {
+    "line": "Van Damme: I volunteer.",
+    "words": [
+      {
+        "w": "Van",
+        "start": 11.262,
+        "end": 11.273
+      },
+      {
+        "w": "Damme",
+        "start": 11.275,
+        "end": 11.287
+      },
+      {
+        "w": "I",
+        "start": 11.26,
+        "end": 11.48
+      },
+      {
+        "w": "volunteer",
+        "start": 11.48,
+        "end": 11.92
+      }
+    ]
+  },
+  {
+    "line": "Blingus: ...that was fast.",
+    "words": [
+      {
+        "w": "Blingus",
+        "start": 13.18,
+        "end": 13.4
+      },
+      {
+        "w": "that",
+        "start": 13.58,
+        "end": 13.84
+      },
+      {
+        "w": "was",
+        "start": 13.84,
+        "end": 13.96
+      },
+      {
+        "w": "fast",
+        "start": 13.96,
+        "end": 14.42
+      }
+    ]
+  },
+  {
+    "line": "There's a mist upon the water, and a lady on the isle",
+    "words": [
+      {
+        "w": "There's",
+        "start": 15.48,
+        "end": 15.84
+      },
+      {
+        "w": "a",
+        "start": 15.84,
+        "end": 15.96
+      },
+      {
+        "w": "mist",
+        "start": 15.96,
+        "end": 16.22
+      },
+      {
+        "w": "upon",
+        "start": 16.22,
+        "end": 16.68
+      },
+      {
+        "w": "the",
+        "start": 16.68,
+        "end": 16.92
+      },
+      {
+        "w": "water",
+        "start": 16.92,
+        "end": 17.36
+      },
+      {
+        "w": "and",
+        "start": 18.3,
+        "end": 19.44
+      },
+      {
+        "w": "a",
+        "start": 19.44,
+        "end": 19.62
+      },
+      {
+        "w": "lady",
+        "start": 19.62,
+        "end": 19.98
+      },
+      {
+        "w": "on",
+        "start": 19.98,
+        "end": 20.4
+      },
+      {
+        "w": "the",
+        "start": 20.4,
+        "end": 20.62
+      },
+      {
+        "w": "isle",
+        "start": 20.62,
+        "end": 21.34
+      }
+    ]
+  },
+  {
+    "line": "But it's mating season in the Feywild, and the stallions run wild",
+    "words": [
+      {
+        "w": "But",
+        "start": 21.28,
+        "end": 23.04
+      },
+      {
+        "w": "it's",
+        "start": 23.04,
+        "end": 23.38
+      },
+      {
+        "w": "mating",
+        "start": 23.38,
+        "end": 23.58
+      },
+      {
+        "w": "season",
+        "start": 23.58,
+        "end": 24.04
+      },
+      {
+        "w": "in",
+        "start": 24.04,
+        "end": 24.46
+      },
+      {
+        "w": "the",
+        "start": 24.46,
+        "end": 24.68
+      },
+      {
+        "w": "Feywild",
+        "start": 24.68,
+        "end": 25.58
+      },
+      {
+        "w": "and",
+        "start": 26.52,
+        "end": 26.74
+      },
+      {
+        "w": "the",
+        "start": 26.74,
+        "end": 26.88
+      },
+      {
+        "w": "stallions",
+        "start": 26.88,
+        "end": 27.56
+      },
+      {
+        "w": "run",
+        "start": 27.56,
+        "end": 27.82
+      },
+      {
+        "w": "wild",
+        "start": 27.82,
+        "end": 28.4
+      }
+    ]
+  },
+  {
+    "line": "We drew straws to pick the rear end, and we all held our breath",
+    "words": [
+      {
+        "w": "We",
+        "start": 29.93,
+        "end": 30.61
+      },
+      {
+        "w": "drew",
+        "start": 30.61,
+        "end": 30.83
+      },
+      {
+        "w": "straws",
+        "start": 30.83,
+        "end": 31.45
+      },
+      {
+        "w": "to",
+        "start": 31.45,
+        "end": 31.55
+      },
+      {
+        "w": "pick",
+        "start": 31.55,
+        "end": 31.73
+      },
+      {
+        "w": "the",
+        "start": 31.73,
+        "end": 31.99
+      },
+      {
+        "w": "rear",
+        "start": 31.99,
+        "end": 32.33
+      },
+      {
+        "w": "end",
+        "start": 32.33,
+        "end": 33.05
+      },
+      {
+        "w": "and",
+        "start": 33.15,
+        "end": 34.37
+      },
+      {
+        "w": "we",
+        "start": 34.37,
+        "end": 34.61
+      },
+      {
+        "w": "all",
+        "start": 34.61,
+        "end": 34.93
+      },
+      {
+        "w": "held",
+        "start": 34.93,
+        "end": 35.25
+      },
+      {
+        "w": "our",
+        "start": 35.25,
+        "end": 35.67
+      },
+      {
+        "w": "breath",
+        "start": 35.67,
+        "end": 36.31
+      }
+    ]
+  },
+  {
+    "line": "But Van Damme just raised his hand and said, \"I'll take the back, no stress\"",
+    "words": [
+      {
+        "w": "But",
+        "start": 36.04,
+        "end": 37.76
+      },
+      {
+        "w": "Van",
+        "start": 37.76,
+        "end": 38.1
+      },
+      {
+        "w": "Damme",
+        "start": 38.1,
+        "end": 38.6
+      },
+      {
+        "w": "just",
+        "start": 38.6,
+        "end": 38.72
+      },
+      {
+        "w": "raised",
+        "start": 38.72,
+        "end": 39.16
+      },
+      {
+        "w": "his",
+        "start": 39.16,
+        "end": 39.44
+      },
+      {
+        "w": "hand",
+        "start": 39.44,
+        "end": 39.72
+      },
+      {
+        "w": "and",
+        "start": 39.72,
+        "end": 39.9
+      },
+      {
+        "w": "said",
+        "start": 39.9,
+        "end": 40.26
+      },
+      {
+        "w": "I'll",
+        "start": 40.76,
+        "end": 41.3
+      },
+      {
+        "w": "take",
+        "start": 41.3,
+        "end": 41.48
+      },
+      {
+        "w": "the",
+        "start": 41.48,
+        "end": 41.74
+      },
+      {
+        "w": "back",
+        "start": 41.74,
+        "end": 42.16
+      },
+      {
+        "w": "no",
+        "start": 42.56,
+        "end": 42.68
+      },
+      {
+        "w": "stress",
+        "start": 42.68,
+        "end": 43.54
+      }
+    ]
+  },
+  {
+    "line": "We're the Four-Fairy Unicorn!",
+    "words": [
+      {
+        "w": "We're",
+        "start": 54.02,
+        "end": 55.42
+      },
+      {
+        "w": "the",
+        "start": 55.421,
+        "end": 55.428
+      },
+      {
+        "w": "Four",
+        "start": 55.429,
+        "end": 55.436
+      },
+      {
+        "w": "Fairy",
+        "start": 55.437,
+        "end": 55.444
+      },
+      {
+        "w": "Unicorn",
+        "start": 55.445,
+        "end": 55.452
+      }
+    ]
+  },
+  {
+    "line": "(The Four-Fairy Unicorn!)",
+    "words": [
+      {
+        "w": "The",
+        "start": 55.42,
+        "end": 55.52
+      },
+      {
+        "w": "Four",
+        "start": 55.52,
+        "end": 55.96
+      },
+      {
+        "w": "Fairy",
+        "start": 55.96,
+        "end": 56.4
+      },
+      {
+        "w": "Unicorn",
+        "start": 56.4,
+        "end": 57.34
+      }
+    ]
+  },
+  {
+    "line": "Three of us are terrified",
+    "words": [
+      {
+        "w": "Three",
+        "start": 61.21,
+        "end": 62.61
+      },
+      {
+        "w": "of",
+        "start": 62.61,
+        "end": 64.01
+      },
+      {
+        "w": "us",
+        "start": 64.01,
+        "end": 64.45
+      },
+      {
+        "w": "are",
+        "start": 64.45,
+        "end": 65.05
+      },
+      {
+        "w": "terrified",
+        "start": 65.05,
+        "end": 66.51
+      }
+    ]
+  },
+  {
+    "line": "And Van Damme... is lovin' the ride!",
+    "words": [
+      {
+        "w": "And",
+        "start": 66.4,
+        "end": 68.5
+      },
+      {
+        "w": "Van",
+        "start": 68.5,
+        "end": 68.92
+      },
+      {
+        "w": "Damme",
+        "start": 68.92,
+        "end": 69.82
+      },
+      {
+        "w": "is",
+        "start": 69.82,
+        "end": 70.32
+      },
+      {
+        "w": "lovin'",
+        "start": 70.32,
+        "end": 70.8
+      },
+      {
+        "w": "the",
+        "start": 70.92,
+        "end": 71.06
+      },
+      {
+        "w": "ride",
+        "start": 71.06,
+        "end": 71.86
+      }
+    ]
+  },
+  {
+    "line": "(Oh my!)",
+    "words": [
+      {
+        "w": "Oh",
+        "start": 72.537,
+        "end": 73.176
+      },
+      {
+        "w": "my",
+        "start": 73.289,
+        "end": 73.928
+      }
+    ]
+  },
+  {
+    "line": "Van Damme, are you okay back there?",
+    "words": [
+      {
+        "w": "Van",
+        "start": 77.5,
+        "end": 78.32
+      },
+      {
+        "w": "Damme",
+        "start": 78.32,
+        "end": 79.14
+      },
+      {
+        "w": "are",
+        "start": 79.14,
+        "end": 79.24
+      },
+      {
+        "w": "you",
+        "start": 79.24,
+        "end": 79.44
+      },
+      {
+        "w": "okay",
+        "start": 79.44,
+        "end": 80.02
+      },
+      {
+        "w": "back",
+        "start": 80.02,
+        "end": 80.84
+      },
+      {
+        "w": "there",
+        "start": 80.84,
+        "end": 81.88
+      }
+    ]
+  },
+  {
+    "line": "Van Damme: Never better.",
+    "words": [
+      {
+        "w": "Van",
+        "start": 83.58,
+        "end": 83.58
+      },
+      {
+        "w": "Damme",
+        "start": 83.58,
+        "end": 85.42
+      },
+      {
+        "w": "Never",
+        "start": 85.44,
+        "end": 85.74
+      },
+      {
+        "w": "better",
+        "start": 85.74,
+        "end": 86.14
+      }
+    ]
+  },
+  {
+    "line": "I'm Van Damme, the ranger, I took the back half",
+    "words": [
+      {
+        "w": "I'm",
+        "start": 87.8,
+        "end": 88.62
+      },
+      {
+        "w": "Van",
+        "start": 88.62,
+        "end": 88.94
+      },
+      {
+        "w": "Damme",
+        "start": 88.94,
+        "end": 89.6
+      },
+      {
+        "w": "the",
+        "start": 89.68,
+        "end": 89.74
+      },
+      {
+        "w": "ranger",
+        "start": 89.74,
+        "end": 90.16
+      },
+      {
+        "w": "I",
+        "start": 91.32,
+        "end": 91.52
+      },
+      {
+        "w": "took",
+        "start": 91.52,
+        "end": 91.74
+      },
+      {
+        "w": "the",
+        "start": 91.74,
+        "end": 92.02
+      },
+      {
+        "w": "back",
+        "start": 92.02,
+        "end": 92.38
+      },
+      {
+        "w": "half",
+        "start": 92.38,
+        "end": 93.56
+      }
+    ]
+  },
+  {
+    "line": "\"Accepting fate,\" baby, go ahead and laugh",
+    "words": [
+      {
+        "w": "Accepting",
+        "start": 95.09,
+        "end": 96.21
+      },
+      {
+        "w": "fate",
+        "start": 96.21,
+        "end": 96.71
+      },
+      {
+        "w": "baby",
+        "start": 97.55,
+        "end": 97.75
+      },
+      {
+        "w": "go",
+        "start": 99.03,
+        "end": 99.57
+      },
+      {
+        "w": "ahead",
+        "start": 99.57,
+        "end": 99.99
+      },
+      {
+        "w": "and",
+        "start": 99.99,
+        "end": 100.23
+      },
+      {
+        "w": "laugh",
+        "start": 100.23,
+        "end": 100.81
+      }
+    ]
+  },
+  {
+    "line": "There's a stallion behind us, he's been followin' for miles",
+    "words": [
+      {
+        "w": "There's",
+        "start": 100.48,
+        "end": 102.54
+      },
+      {
+        "w": "a",
+        "start": 102.54,
+        "end": 102.66
+      },
+      {
+        "w": "stallion",
+        "start": 102.66,
+        "end": 103.34
+      },
+      {
+        "w": "behind",
+        "start": 103.34,
+        "end": 103.94
+      },
+      {
+        "w": "us",
+        "start": 103.94,
+        "end": 104.62
+      },
+      {
+        "w": "he's",
+        "start": 104.68,
+        "end": 105.14
+      },
+      {
+        "w": "been",
+        "start": 105.14,
+        "end": 105.36
+      },
+      {
+        "w": "followin'",
+        "start": 105.36,
+        "end": 106.48
+      },
+      {
+        "w": "for",
+        "start": 106.48,
+        "end": 106.98
+      },
+      {
+        "w": "miles",
+        "start": 106.98,
+        "end": 107.7
+      }
+    ]
+  },
+  {
+    "line": "And I'm not runnin' from him... I'm just swishin' my tail and smilin' all the while",
+    "words": [
+      {
+        "w": "And",
+        "start": 108.7,
+        "end": 109.76
+      },
+      {
+        "w": "I'm",
+        "start": 109.76,
+        "end": 110.06
+      },
+      {
+        "w": "not",
+        "start": 110.06,
+        "end": 110.36
+      },
+      {
+        "w": "runnin'",
+        "start": 110.36,
+        "end": 110.88
+      },
+      {
+        "w": "from",
+        "start": 110.88,
+        "end": 111.26
+      },
+      {
+        "w": "him",
+        "start": 111.26,
+        "end": 111.78
+      },
+      {
+        "w": "I'm",
+        "start": 113.08,
+        "end": 113.28
+      },
+      {
+        "w": "just",
+        "start": 113.28,
+        "end": 113.56
+      },
+      {
+        "w": "swishin'",
+        "start": 113.56,
+        "end": 114.22
+      },
+      {
+        "w": "my",
+        "start": 114.22,
+        "end": 114.56
+      },
+      {
+        "w": "tail",
+        "start": 114.56,
+        "end": 115.26
+      },
+      {
+        "w": "and",
+        "start": 115.26,
+        "end": 117.04
+      },
+      {
+        "w": "smilin'",
+        "start": 117.04,
+        "end": 117.76
+      },
+      {
+        "w": "all",
+        "start": 117.76,
+        "end": 118.04
+      },
+      {
+        "w": "the",
+        "start": 118.04,
+        "end": 118.2
+      },
+      {
+        "w": "while",
+        "start": 118.2,
+        "end": 118.98
+      }
+    ]
+  },
+  {
+    "line": "Don't look back, don't look back!",
+    "words": [
+      {
+        "w": "Don't",
+        "start": 132.11,
+        "end": 133.15
+      },
+      {
+        "w": "look",
+        "start": 133.15,
+        "end": 133.47
+      },
+      {
+        "w": "back",
+        "start": 133.47,
+        "end": 133.99
+      },
+      {
+        "w": "don't",
+        "start": 134.19,
+        "end": 134.29
+      },
+      {
+        "w": "look",
+        "start": 134.29,
+        "end": 134.51
+      },
+      {
+        "w": "back",
+        "start": 134.51,
+        "end": 135.31
+      }
+    ]
+  },
+  {
+    "line": "(Oh, I'm looking)",
+    "words": [
+      {
+        "w": "Oh",
+        "start": 134.877,
+        "end": 134.92
+      },
+      {
+        "w": "I'm",
+        "start": 134.928,
+        "end": 134.97
+      },
+      {
+        "w": "looking",
+        "start": 134.977,
+        "end": 135.02
+      }
+    ]
+  },
+  {
+    "line": "Keep your tail down, keep it tight!",
+    "words": [
+      {
+        "w": "Keep",
+        "start": 134.82,
+        "end": 136.98
+      },
+      {
+        "w": "your",
+        "start": 136.98,
+        "end": 138.38
+      },
+      {
+        "w": "tail",
+        "start": 138.38,
+        "end": 138.94
+      },
+      {
+        "w": "down",
+        "start": 138.94,
+        "end": 139.46
+      },
+      {
+        "w": "keep",
+        "start": 139.8,
+        "end": 139.92
+      },
+      {
+        "w": "it",
+        "start": 139.92,
+        "end": 140.48
+      },
+      {
+        "w": "tight",
+        "start": 140.48,
+        "end": 141.38
+      }
+    ]
+  },
+  {
+    "line": "(Oh, it's up)",
+    "words": [
+      {
+        "w": "Oh",
+        "start": 141.64,
+        "end": 141.832
+      },
+      {
+        "w": "it's",
+        "start": 141.866,
+        "end": 142.058
+      },
+      {
+        "w": "up",
+        "start": 142.092,
+        "end": 142.284
+      }
+    ]
+  },
+  {
+    "line": "Don't look back, don't look back!",
+    "words": [
+      {
+        "w": "Don't",
+        "start": 143.64,
+        "end": 144.7
+      },
+      {
+        "w": "look",
+        "start": 144.7,
+        "end": 144.98
+      },
+      {
+        "w": "back",
+        "start": 144.98,
+        "end": 145.52
+      },
+      {
+        "w": "don't",
+        "start": 145.8,
+        "end": 145.82
+      },
+      {
+        "w": "look",
+        "start": 145.82,
+        "end": 146.02
+      },
+      {
+        "w": "back",
+        "start": 146.02,
+        "end": 146.54
+      }
+    ]
+  },
+  {
+    "line": "(Too late)",
+    "words": [
+      {
+        "w": "Too",
+        "start": 146.6,
+        "end": 146.657
+      },
+      {
+        "w": "late",
+        "start": 146.667,
+        "end": 146.723
+      }
+    ]
+  },
+  {
+    "line": "It's a long, long misty night!",
+    "words": [
+      {
+        "w": "It's",
+        "start": 146.54,
+        "end": 148.66
+      },
+      {
+        "w": "a",
+        "start": 148.66,
+        "end": 148.84
+      },
+      {
+        "w": "long",
+        "start": 148.84,
+        "end": 149.26
+      },
+      {
+        "w": "long",
+        "start": 149.6,
+        "end": 149.62
+      },
+      {
+        "w": "misty",
+        "start": 149.62,
+        "end": 150.72
+      },
+      {
+        "w": "night",
+        "start": 150.72,
+        "end": 152.12
+      }
+    ]
+  },
+  {
+    "line": "Some folks want the front, with the horn and the glory",
+    "words": [
+      {
+        "w": "Some",
+        "start": 152.12,
+        "end": 153.28
+      },
+      {
+        "w": "folks",
+        "start": 153.28,
+        "end": 153.98
+      },
+      {
+        "w": "want",
+        "start": 153.98,
+        "end": 154.66
+      },
+      {
+        "w": "the",
+        "start": 154.66,
+        "end": 155.0
+      },
+      {
+        "w": "front",
+        "start": 155.0,
+        "end": 155.6
+      },
+      {
+        "w": "with",
+        "start": 155.66,
+        "end": 156.86
+      },
+      {
+        "w": "the",
+        "start": 156.86,
+        "end": 157.1
+      },
+      {
+        "w": "horn",
+        "start": 157.1,
+        "end": 157.8
+      },
+      {
+        "w": "and",
+        "start": 157.8,
+        "end": 158.44
+      },
+      {
+        "w": "the",
+        "start": 158.44,
+        "end": 158.7
+      },
+      {
+        "w": "glory",
+        "start": 158.7,
+        "end": 159.46
+      }
+    ]
+  },
+  {
+    "line": "But the back end, my friends, has a much better story",
+    "words": [
+      {
+        "w": "But",
+        "start": 160.41,
+        "end": 160.95
+      },
+      {
+        "w": "the",
+        "start": 160.95,
+        "end": 161.21
+      },
+      {
+        "w": "back",
+        "start": 161.21,
+        "end": 161.89
+      },
+      {
+        "w": "end",
+        "start": 161.89,
+        "end": 162.49
+      },
+      {
+        "w": "my",
+        "start": 162.49,
+        "end": 162.99
+      },
+      {
+        "w": "friends",
+        "start": 162.99,
+        "end": 163.63
+      },
+      {
+        "w": "has",
+        "start": 164.45,
+        "end": 164.73
+      },
+      {
+        "w": "a",
+        "start": 164.73,
+        "end": 164.99
+      },
+      {
+        "w": "much",
+        "start": 164.99,
+        "end": 165.41
+      },
+      {
+        "w": "better",
+        "start": 165.41,
+        "end": 166.35
+      },
+      {
+        "w": "story",
+        "start": 166.35,
+        "end": 167.25
+      }
+    ]
+  },
+  {
+    "line": "I'm a ranger, I track things, I know how they come",
+    "words": [
+      {
+        "w": "I'm",
+        "start": 167.1,
+        "end": 167.64
+      },
+      {
+        "w": "a",
+        "start": 167.64,
+        "end": 168.02
+      },
+      {
+        "w": "ranger",
+        "start": 168.02,
+        "end": 168.54
+      },
+      {
+        "w": "I",
+        "start": 169.18,
+        "end": 169.82
+      },
+      {
+        "w": "track",
+        "start": 169.82,
+        "end": 170.32
+      },
+      {
+        "w": "things",
+        "start": 170.32,
+        "end": 171.14
+      },
+      {
+        "w": "I",
+        "start": 171.58,
+        "end": 171.74
+      },
+      {
+        "w": "know",
+        "start": 171.74,
+        "end": 172.32
+      },
+      {
+        "w": "how",
+        "start": 172.32,
+        "end": 172.92
+      },
+      {
+        "w": "they",
+        "start": 172.92,
+        "end": 173.46
+      },
+      {
+        "w": "come",
+        "start": 173.46,
+        "end": 173.88
+      }
+    ]
+  },
+  {
+    "line": "And I'll take what's behind me... and I'll take it with a hum",
+    "words": [
+      {
+        "w": "And",
+        "start": 174.71,
+        "end": 175.53
+      },
+      {
+        "w": "I'll",
+        "start": 175.53,
+        "end": 175.79
+      },
+      {
+        "w": "take",
+        "start": 175.79,
+        "end": 176.45
+      },
+      {
+        "w": "what's",
+        "start": 176.45,
+        "end": 177.23
+      },
+      {
+        "w": "behind",
+        "start": 177.23,
+        "end": 177.79
+      },
+      {
+        "w": "me",
+        "start": 177.79,
+        "end": 178.61
+      },
+      {
+        "w": "and",
+        "start": 179.65,
+        "end": 180.17
+      },
+      {
+        "w": "I'll",
+        "start": 180.17,
+        "end": 180.43
+      },
+      {
+        "w": "take",
+        "start": 180.43,
+        "end": 180.69
+      },
+      {
+        "w": "it",
+        "start": 180.69,
+        "end": 180.93
+      },
+      {
+        "w": "with",
+        "start": 180.93,
+        "end": 181.13
+      },
+      {
+        "w": "a",
+        "start": 181.13,
+        "end": 181.41
+      },
+      {
+        "w": "hum",
+        "start": 181.41,
+        "end": 181.79
+      }
+    ]
+  },
+  {
+    "line": "Bum, ba-dum... he likes the bum!",
+    "words": [
+      {
+        "w": "Bum",
+        "start": 188.55,
+        "end": 189.45
+      },
+      {
+        "w": "ba",
+        "start": 189.545,
+        "end": 190.083
+      },
+      {
+        "w": "dum",
+        "start": 190.178,
+        "end": 190.717
+      },
+      {
+        "w": "he",
+        "start": 191.35,
+        "end": 191.53
+      },
+      {
+        "w": "likes",
+        "start": 191.53,
+        "end": 192.05
+      },
+      {
+        "w": "the",
+        "start": 192.084,
+        "end": 192.28
+      },
+      {
+        "w": "bum",
+        "start": 192.51,
+        "end": 192.96
+      }
+    ]
+  },
+  {
+    "line": "Brawn: Hmmmmm.",
+    "words": [
+      {
+        "w": "Brawn",
+        "start": 193.149,
+        "end": 193.714
+      },
+      {
+        "w": "Hmmmmm",
+        "start": 193.814,
+        "end": 194.38
+      }
+    ]
+  },
+  {
+    "line": "Puck: Why is the unicorn purring?",
+    "words": [
+      {
+        "w": "Puck",
+        "start": 197.543,
+        "end": 197.56
+      },
+      {
+        "w": "Why",
+        "start": 197.54,
+        "end": 198.44
+      },
+      {
+        "w": "is",
+        "start": 198.44,
+        "end": 198.62
+      },
+      {
+        "w": "the",
+        "start": 198.62,
+        "end": 198.76
+      },
+      {
+        "w": "unicorn",
+        "start": 198.76,
+        "end": 199.22
+      },
+      {
+        "w": "purring",
+        "start": 199.22,
+        "end": 199.9
+      }
+    ]
+  },
+  {
+    "line": "Blingus: Why is the stallion winking?",
+    "words": [
+      {
+        "w": "Blingus",
+        "start": 201.363,
+        "end": 201.38
+      },
+      {
+        "w": "Why",
+        "start": 201.36,
+        "end": 201.8
+      },
+      {
+        "w": "is",
+        "start": 201.8,
+        "end": 201.96
+      },
+      {
+        "w": "the",
+        "start": 201.96,
+        "end": 202.1
+      },
+      {
+        "w": "stallion",
+        "start": 202.1,
+        "end": 202.6
+      },
+      {
+        "w": "winking",
+        "start": 202.6,
+        "end": 202.92
+      }
+    ]
+  },
+  {
+    "line": "Van Damme: I decline to discuss this.",
+    "words": [
+      {
+        "w": "Van",
+        "start": 203.582,
+        "end": 203.593
+      },
+      {
+        "w": "Damme",
+        "start": 203.595,
+        "end": 203.607
+      },
+      {
+        "w": "I",
+        "start": 203.58,
+        "end": 203.6
+      },
+      {
+        "w": "decline",
+        "start": 203.6,
+        "end": 203.92
+      },
+      {
+        "w": "to",
+        "start": 203.92,
+        "end": 204.14
+      },
+      {
+        "w": "discuss",
+        "start": 204.14,
+        "end": 204.5
+      },
+      {
+        "w": "this",
+        "start": 204.5,
+        "end": 204.95
+      }
+    ]
+  },
+  {
+    "line": "Blingus: You were HUMMING!",
+    "words": [
+      {
+        "w": "Blingus",
+        "start": 204.95,
+        "end": 206.15
+      },
+      {
+        "w": "You",
+        "start": 206.73,
+        "end": 207.21
+      },
+      {
+        "w": "were",
+        "start": 207.227,
+        "end": 207.32
+      },
+      {
+        "w": "HUMMING",
+        "start": 207.43,
+        "end": 207.79
+      }
+    ]
+  },
+  {
+    "line": "Van Damme: ...I decline to discuss the humming.",
+    "words": [
+      {
+        "w": "Van",
+        "start": 209.022,
+        "end": 209.033
+      },
+      {
+        "w": "Damme",
+        "start": 209.035,
+        "end": 209.047
+      },
+      {
+        "w": "I",
+        "start": 209.02,
+        "end": 209.42
+      },
+      {
+        "w": "decline",
+        "start": 209.42,
+        "end": 209.8
+      },
+      {
+        "w": "to",
+        "start": 209.8,
+        "end": 210.12
+      },
+      {
+        "w": "discuss",
+        "start": 210.12,
+        "end": 210.52
+      },
+      {
+        "w": "the",
+        "start": 210.52,
+        "end": 210.88
+      },
+      {
+        "w": "humming",
+        "start": 210.88,
+        "end": 211.18
+      }
+    ]
+  },
+  {
+    "line": "All: NEIGH!",
+    "words": [
+      {
+        "w": "All",
+        "start": 211.259,
+        "end": 211.626
+      },
+      {
+        "w": "NEIGH",
+        "start": 211.691,
+        "end": 212.058
+      }
+    ]
+  },
+  {
+    "line": "We're the Four-Fairy Unicorn!",
+    "words": [
+      {
+        "w": "We're",
+        "start": 214.11,
+        "end": 214.11
+      },
+      {
+        "w": "the",
+        "start": 214.11,
+        "end": 214.33
+      },
+      {
+        "w": "Four",
+        "start": 214.33,
+        "end": 214.83
+      },
+      {
+        "w": "Fairy",
+        "start": 214.83,
+        "end": 215.95
+      },
+      {
+        "w": "Unicorn",
+        "start": 215.95,
+        "end": 217.35
+      }
+    ]
+  },
+  {
+    "line": "(The Four-Fairy Unicorn!)",
+    "words": [
+      {
+        "w": "The",
+        "start": 219.74,
+        "end": 219.86
+      },
+      {
+        "w": "Four",
+        "start": 219.86,
+        "end": 220.42
+      },
+      {
+        "w": "Fairy",
+        "start": 220.42,
+        "end": 221.54
+      },
+      {
+        "w": "Unicorn",
+        "start": 221.54,
+        "end": 222.44
+      }
+    ]
+  },
+  {
+    "line": "We crossed the mist, we reached the shore",
+    "words": [
+      {
+        "w": "We",
+        "start": 222.51,
+        "end": 222.71
+      },
+      {
+        "w": "crossed",
+        "start": 222.71,
+        "end": 223.05
+      },
+      {
+        "w": "the",
+        "start": 223.05,
+        "end": 223.47
+      },
+      {
+        "w": "mist",
+        "start": 223.47,
+        "end": 223.79
+      },
+      {
+        "w": "we",
+        "start": 224.51,
+        "end": 224.57
+      },
+      {
+        "w": "reached",
+        "start": 224.57,
+        "end": 224.93
+      },
+      {
+        "w": "the",
+        "start": 224.93,
+        "end": 225.27
+      },
+      {
+        "w": "shore",
+        "start": 225.27,
+        "end": 225.77
+      }
+    ]
+  },
+  {
+    "line": "And Van Damme's asking for one more!",
+    "words": [
+      {
+        "w": "And",
+        "start": 226.93,
+        "end": 227.03
+      },
+      {
+        "w": "Van",
+        "start": 227.03,
+        "end": 227.43
+      },
+      {
+        "w": "Damme's",
+        "start": 227.478,
+        "end": 227.75
+      },
+      {
+        "w": "asking",
+        "start": 228.07,
+        "end": 228.57
+      },
+      {
+        "w": "for",
+        "start": 228.57,
+        "end": 229.29
+      },
+      {
+        "w": "one",
+        "start": 229.29,
+        "end": 230.87
+      },
+      {
+        "w": "more",
+        "start": 230.87,
+        "end": 231.59
+      }
+    ]
+  },
+  {
+    "line": "(Encore!)",
+    "words": [
+      {
+        "w": "Encore",
+        "start": 231.98,
+        "end": 232.49
+      }
+    ]
+  },
+  {
+    "line": "He's a little sore... but that's what the back end's for!",
+    "words": [
+      {
+        "w": "He's",
+        "start": 234.59,
+        "end": 235.43
+      },
+      {
+        "w": "a",
+        "start": 235.43,
+        "end": 235.59
+      },
+      {
+        "w": "little",
+        "start": 235.59,
+        "end": 236.05
+      },
+      {
+        "w": "sore",
+        "start": 236.05,
+        "end": 236.81
+      },
+      {
+        "w": "but",
+        "start": 237.07,
+        "end": 237.37
+      },
+      {
+        "w": "that's",
+        "start": 237.37,
+        "end": 237.79
+      },
+      {
+        "w": "what",
+        "start": 237.79,
+        "end": 238.01
+      },
+      {
+        "w": "the",
+        "start": 238.01,
+        "end": 238.33
+      },
+      {
+        "w": "back",
+        "start": 238.33,
+        "end": 238.71
+      },
+      {
+        "w": "end's",
+        "start": 238.71,
+        "end": 239.73
+      },
+      {
+        "w": "for",
+        "start": 239.73,
+        "end": 240.65
+      }
+    ]
+  }
+]
