@@ -28,10 +28,10 @@ function loadLoreFile(string $filename): ?array {
  */
 function hasLegendSynonyms(string $text): bool {
     $triggers = [
-        'legend', 'legendary', 'old tale', 'ancient', 
+        'legend', 'legendary', 'old tale', 'ancient history',
         'ballad of heroes', 'saga', 'the old days', 'tell us about',
-        'have you heard of', 'hero of old', 'tales of', 
-        'back in', 'years ago', 'long ago', 'once upon'
+        'have you heard of', 'hero of old', 'tales of old',
+        'years ago', 'long ago', 'once upon'
     ];
     $lower = strtolower($text);
     foreach ($triggers as $trigger) {
@@ -40,10 +40,6 @@ function hasLegendSynonyms(string $text): bool {
         if (preg_match($pattern, $lower)) {
             return true;
         }
-    }
-    // Special check for 'story of' with word boundary after 'of'
-    if (preg_match('/\bstory\s+of\b/', $lower)) {
-        return true;
     }
     // Special check for 'history' as a word on its own (not prehistory, etc.)
     if (preg_match('/\bhistory\b/', $lower)) {
@@ -85,7 +81,7 @@ function mentionsLegendaryFigure(string $name, array $figures): ?string {
     // Stoplist: common words that are also name parts
     $stoplist = [
         'party', 'smith', 'ice', 'dex', 'alter', 'harp', 'harper', 
-        'john', 'fancy', 'pants', 'duke', 'blue', 'brick'
+        'john', 'fancy', 'pants', 'duke', 'blue', 'brick', 'iowa'
     ];
     
     // Build unique first names for standalone matching
@@ -431,6 +427,9 @@ function sampleLoreHooks(
         $selectedPartyEvent = $partyEventHooks[array_rand($partyEventHooks)];
     }
     
+    // Reserve room for radio hooks on radio scenes
+    $maxTableReal = $sceneTriggersRadio ? 4 : 5;
+    
     foreach ($eligibleHooks as $hook) {
         $tag = $hook['tag'] ?? '';
         $isCatchphrase = !empty($hook['catchphrase']);
@@ -441,7 +440,7 @@ function sampleLoreHooks(
         }
         
         if ($tag === 'table-real') {
-            if (count($selectedTableReal) < 5) {
+            if (count($selectedTableReal) < $maxTableReal) {
                 $selectedTableReal[] = $hook;
             }
         } elseif ($tag === 'radio-only') {
