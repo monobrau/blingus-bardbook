@@ -3170,6 +3170,36 @@ body.book-bruck .banner::after {
   text-shadow: 0 0 8px rgba(201, 162, 39, 0.45);
 }
 
+/* Brawn Brawlbook dwarven dojo wallpaper (2026-12-04).
+   Day follows light mode; night follows the existing Dark mode toggle.
+   A fixed layer keeps the hall in view while scrolling; the wash keeps text readable.
+   Only body.book-bruck is themed, so the other books are unchanged. */
+body.book-bruck {
+  background: var(--paper);
+  isolation: isolate;
+}
+body.book-bruck::before,
+body.dark-mode.book-bruck::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+body.book-bruck::before {
+  background-image:
+    linear-gradient(180deg, rgba(228, 216, 196, 0.55) 0%, rgba(228, 216, 196, 0.38) 42%, rgba(228, 216, 196, 0.6) 100%),
+    url("images/brawn-dojo-day.webp");
+}
+body.dark-mode.book-bruck::before {
+  background-image:
+    linear-gradient(180deg, rgba(28, 25, 20, 0.58) 0%, rgba(28, 25, 20, 0.4) 42%, rgba(28, 25, 20, 0.68) 100%),
+    url("images/brawn-dojo-night.webp");
+}
+
 body.party-fx-off .puck-fx-layer,
 body.party-fx-off .puck-fx-veil,
 body.party-fx-off .party-fx-layer {
