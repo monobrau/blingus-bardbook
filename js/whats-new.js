@@ -289,6 +289,14 @@
         'Tap a category name to fold it away; the board remembers which ones you folded. Blingus FM songs have their own category.',
       ],
     },
+    {
+      id: '2026-12-04-a-vadania-woodland',
+      date: '2026-12-04',
+      who: ['vadania'],
+      lines: [
+        'The Trailbook now opens onto a woodland path: sunlit in light mode, moonlight and fireflies when you switch on Dark mode.',
+      ],
+    },
   ];
 
   function currentWho() {
