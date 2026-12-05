@@ -25,6 +25,7 @@ $moduleFiles = [
   'speak.js', // v1.16.0: Added getAudioBlob for favorites
   'sheet-clips.js',
   'character-sheet.js',
+  'spell-points.js',
   'puck-fx.js',
   'puck-gay-mode.js',
   'vadania-fx.js',
@@ -615,6 +616,7 @@ $defaultTab = $showKaraoke ? 'spells' : ($showSongbook ? 'songs' : ($showKit ? '
   <script src="js/ddb-sheet-import.js?v=<?php echo $versions['ddb-sheet-import.js']; ?>"></script>
   <script src="js/sheet-clips.js?v=<?php echo $versions['sheet-clips.js']; ?>"></script>
   <script src="js/character-sheet.js?v=<?php echo $versions['character-sheet.js']; ?>"></script>
+  <script src="js/spell-points.js?v=<?php echo $versions['spell-points.js']; ?>"></script>
   <script src="js/puck-fx.js?v=<?php echo $versions['puck-fx.js']; ?>"></script>
   <script src="js/puck-gay-mode.js?v=<?php echo $versions['puck-gay-mode.js']; ?>"></script>
   <script src="js/vadania-fx.js?v=<?php echo $versions['vadania-fx.js']; ?>"></script>

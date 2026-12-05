@@ -1084,6 +1084,26 @@
     return /Imported from D&D Beyond/.test(String(raw.notes || ''));
   }
 
+  function spellPointsField(sp) {
+    if (!sp || typeof sp !== 'object') return {};
+    const used = {};
+    if (sp.used && typeof sp.used === 'object') {
+      Object.keys(sp.used).forEach((k) => {
+        const n = Number(k);
+        if (sp.used[k] && n >= 6 && n <= 9) used[n] = true;
+      });
+    }
+    const lv = sp.level == null || sp.level === '' ? null : Math.floor(Number(sp.level));
+    return {
+      spellPoints: {
+        enabled: Boolean(sp.enabled),
+        level: lv && lv >= 1 && lv <= 20 ? lv : null,
+        spent: Math.max(0, Math.floor(Number(sp.spent)) || 0),
+        used,
+      },
+    };
+  }
+
   function normalize(raw, characterId) {
     const cid = knownCharacterId(characterId || (raw && raw.characterId) || activeId);
     const base = defaultCharacter(cid);
@@ -1146,6 +1166,7 @@
       notes: isBlingus
         ? ensureSession3Notes(ensurePhobiaNote(stripRetiredNotes(notesRaw)), 'blingus')
         : (shouldRefreshNotes(notesRaw) ? base.notes : ensureSession3Notes(String(notesRaw || ''), cid)),
+      ...spellPointsField(raw.spellPoints),
     };
   }
 
@@ -1464,6 +1485,9 @@
   }
 
   function setFromData(data) {
+    if (data && typeof data === 'object' && !data.spellPoints && sheet && sheet.spellPoints) {
+      data = Object.assign({}, data, { spellPoints: sheet.spellPoints });
+    }
     sheet = normalize(data, activeId);
     if (sheet) sheet.characterId = activeId;
     saveImmediate(sheet);
@@ -2095,6 +2119,10 @@
     toolbar.appendChild(hint);
     toolbar.appendChild(actions);
     root.appendChild(toolbar);
+
+    if (window.SpellPoints && window.SpellPoints.mount) {
+      try { window.SpellPoints.mount(root); } catch (e) { /* tracker is optional */ }
+    }
 
     const top = el('div', 'character-sheet__top');
     const main = el('div', 'character-sheet__main');

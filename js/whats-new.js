@@ -394,6 +394,30 @@
         'Vadania is now a level 7 Hunter ranger, straight from her new sheet: 49 HP, AC 16, DEX 19, Expertise in Perception, the Dragon\'s Breath Long Bow, and a full 2024 ranger spell list.',
       ],
     },
+    {
+      id: '2026-12-05-x1-spellpoints-blingus',
+      date: '2026-12-05',
+      who: ['blingus'],
+      lines: [
+        'Blingus has a spell points tracker: 38 points at level 7, spells up to 4th level. Turn it on in the Character tab with Use spell points (optional 2014 DMG rule). It tracks points, a Cast button per spell level, +/- and Long Rest, and lets you set the level by hand. Your spell slots are untouched.',
+      ],
+    },
+    {
+      id: '2026-12-05-x2-spellpoints-puck',
+      date: '2026-12-05',
+      who: ['puck'],
+      lines: [
+        'Puck has a spell points tracker: 38 points at level 7, spells up to 4th level. Sorcery Points stay separate. Turn it on in the Character tab with Use spell points (optional 2014 DMG rule). It tracks points, a Cast button per spell level, +/- and Long Rest, and lets you set the level by hand. Your spell slots are untouched.',
+      ],
+    },
+    {
+      id: '2026-12-05-x3-spellpoints-vadania',
+      date: '2026-12-05',
+      who: ['vadania'],
+      lines: [
+        'Vadania has a spell points tracker: as a ranger her level is halved, so 14 points at level 7, spells up to 2nd level. Turn it on in the Character tab with Use spell points (optional 2014 DMG rule). It tracks points, a Cast button per spell level, +/- and Long Rest, and lets you set the level by hand. Your spell slots are untouched.',
+      ],
+    },
   ];
 
   function currentWho() {
