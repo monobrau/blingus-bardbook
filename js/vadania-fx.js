@@ -153,7 +153,7 @@
       vy: 0,
       life: rand(2200, 3400),
       age: 0,
-      size: species === 'hedgehog' || species === 'squirrel' ? rand(11, 14) : rand(13, 17),
+      size: species === 'hedgehog' || species === 'squirrel' ? rand(15, 19) : (species === 'owl' ? rand(17, 22) : rand(16, 21)),
       rot: 0,
       spin: 0,
       color: FUR[species],
@@ -360,6 +360,565 @@
     }
   }
 
+  function furStroke() {
+    ctx.strokeStyle = isDark() ? 'rgba(16, 12, 8, 0.72)' : 'rgba(42, 29, 15, 0.5)';
+    ctx.lineWidth = 1.15;
+    ctx.stroke();
+  }
+
+  function fillAndStroke() {
+    ctx.fill();
+    furStroke();
+  }
+
+  function eyeDot(x, y, r, blink) {
+    if (blink) {
+      ctx.strokeStyle = '#2a1d0f';
+      ctx.lineWidth = Math.max(1.2, r * 0.7);
+      ctx.beginPath();
+      ctx.moveTo(x - r, y);
+      ctx.lineTo(x + r, y);
+      ctx.stroke();
+      return;
+    }
+    ctx.fillStyle = '#f6f0de';
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, Math.PI * 2);
+    ctx.fill();
+    furStroke();
+    ctx.fillStyle = '#1b140c';
+    ctx.beginPath();
+    ctx.arc(x + r * 0.28, y + r * 0.08, r * 0.5, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = '#fff';
+    ctx.beginPath();
+    ctx.arc(x + r * 0.05, y - r * 0.28, r * 0.2, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  function quadLegs(s, gait, opts) {
+    const len = opts.len || s * 0.72;
+    const thick = opts.thick || s * 0.13;
+    const rearX = opts.rearX != null ? opts.rearX : -s * 0.55;
+    const frontX = opts.frontX != null ? opts.frontX : s * 0.45;
+    const y0 = opts.y0 != null ? opts.y0 : s * 0.28;
+    const color = opts.color || ctx.fillStyle;
+    const lift = opts.lift || s * 0.28;
+    const pairs = [
+      { x: rearX, g: gait },
+      { x: rearX + s * 0.28, g: -gait },
+      { x: frontX, g: -gait * 0.9 },
+      { x: frontX + s * 0.26, g: gait * 0.9 },
+    ];
+    ctx.strokeStyle = color;
+    ctx.lineWidth = thick;
+    ctx.lineCap = 'round';
+    pairs.forEach((leg) => {
+      const footX = leg.x + leg.g * lift;
+      const footY = y0 + len - Math.abs(leg.g) * s * 0.08;
+      ctx.beginPath();
+      ctx.moveTo(leg.x, y0);
+      ctx.lineTo(footX, footY);
+      ctx.stroke();
+      if (opts.paw) {
+        ctx.fillStyle = opts.paw;
+        ctx.beginPath();
+        ctx.ellipse(footX, footY + s * 0.04, thick * 0.7, thick * 0.35, 0.2, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    });
+  }
+
+  function drawFoxRun(s, gait, color) {
+    // bushy tail
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.moveTo(-s * 0.95, 0);
+    ctx.quadraticCurveTo(-s * 1.85, -s * 0.85, -s * 2.15, -s * 0.15);
+    ctx.quadraticCurveTo(-s * 1.7, s * 0.25, -s * 0.85, s * 0.15);
+    ctx.closePath();
+    fillAndStroke();
+    ctx.fillStyle = '#f3e6c8';
+    ctx.beginPath();
+    ctx.ellipse(-s * 2.05, -s * 0.12, s * 0.18, s * 0.14, 0.4, 0, Math.PI * 2);
+    ctx.fill();
+    // body
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(0, 0, s * 1.15, s * 0.5, -0.08, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.fillStyle = '#f3e6c8';
+    ctx.beginPath();
+    ctx.ellipse(s * 0.25, s * 0.18, s * 0.55, s * 0.28, 0, 0, Math.PI * 2);
+    ctx.fill();
+    // legs
+    quadLegs(s, gait, { color: '#3a2418', thick: s * 0.11, len: s * 0.7, paw: '#1b140c' });
+    // neck + head + snout
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(s * 0.95, -s * 0.28, s * 0.32, s * 0.38, 0.45, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.ellipse(s * 1.28, -s * 0.38, s * 0.38, s * 0.3, 0.2, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.fillStyle = '#f3e6c8';
+    ctx.beginPath();
+    ctx.moveTo(s * 1.35, -s * 0.32);
+    ctx.lineTo(s * 1.85, -s * 0.22);
+    ctx.lineTo(s * 1.35, -s * 0.08);
+    ctx.closePath();
+    ctx.fill();
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.moveTo(s * 1.15, -s * 0.58);
+    ctx.lineTo(s * 1.08, -s * 0.95);
+    ctx.lineTo(s * 1.35, -s * 0.55);
+    ctx.closePath();
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.moveTo(s * 1.38, -s * 0.55);
+    ctx.lineTo(s * 1.42, -s * 0.92);
+    ctx.lineTo(s * 1.58, -s * 0.48);
+    ctx.closePath();
+    fillAndStroke();
+    ctx.fillStyle = '#1b140c';
+    ctx.beginPath();
+    ctx.arc(s * 1.85, -s * 0.22, s * 0.06, 0, Math.PI * 2);
+    ctx.fill();
+    eyeDot(s * 1.38, -s * 0.45, s * 0.08, 0);
+  }
+
+  function drawSquirrelRun(s, gait, color) {
+    // plume tail curling over the back
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.moveTo(-s * 0.6, s * 0.05);
+    ctx.quadraticCurveTo(-s * 1.7, s * 0.15, -s * 1.55, -s * 0.7);
+    ctx.quadraticCurveTo(-s * 0.85, -s * 1.35, -s * 0.15, -s * 0.85);
+    ctx.quadraticCurveTo(-s * 0.55, -s * 0.55, -s * 0.45, 0);
+    ctx.closePath();
+    fillAndStroke();
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(0.05 * s, s * 0.05, s * 0.85, s * 0.48, -0.25, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.fillStyle = '#e8d5b0';
+    ctx.beginPath();
+    ctx.ellipse(s * 0.15, s * 0.22, s * 0.45, s * 0.22, 0, 0, Math.PI * 2);
+    ctx.fill();
+    quadLegs(s, gait * 1.2, { color, thick: s * 0.12, len: s * 0.55, rearX: -s * 0.4, frontX: s * 0.35, lift: s * 0.22 });
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.arc(s * 0.75, -s * 0.22, s * 0.32, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.moveTo(s * 0.62, -s * 0.4);
+    ctx.lineTo(s * 0.55, -s * 0.72);
+    ctx.lineTo(s * 0.8, -s * 0.42);
+    ctx.closePath();
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.moveTo(s * 0.8, -s * 0.38);
+    ctx.lineTo(s * 0.82, -s * 0.7);
+    ctx.lineTo(s * 0.98, -s * 0.35);
+    ctx.closePath();
+    fillAndStroke();
+    ctx.fillStyle = '#1b140c';
+    ctx.beginPath();
+    ctx.arc(s * 1.0, -s * 0.15, s * 0.05, 0, Math.PI * 2);
+    ctx.fill();
+    eyeDot(s * 0.85, -s * 0.25, s * 0.07, 0);
+  }
+
+  function drawRabbitRun(s, gait, color) {
+    const hop = Math.max(0, gait) * s * 0.28;
+    ctx.translate(0, -hop);
+    // cotton tail
+    ctx.fillStyle = '#f6f0de';
+    ctx.beginPath();
+    ctx.arc(-s * 0.95, -s * 0.05, s * 0.22, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(0, 0, s * 0.95, s * 0.5, -0.2, 0, Math.PI * 2);
+    fillAndStroke();
+    // long hind legs + shorter forelegs
+    const hind = Math.max(0.15, gait);
+    ctx.strokeStyle = color;
+    ctx.lineWidth = s * 0.16;
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    ctx.moveTo(-s * 0.35, s * 0.2);
+    ctx.lineTo(-s * 0.55 - hind * s * 0.15, s * 0.75);
+    ctx.moveTo(-s * 0.15, s * 0.2);
+    ctx.lineTo(-s * 0.05 + hind * s * 0.1, s * 0.72);
+    ctx.stroke();
+    ctx.lineWidth = s * 0.12;
+    ctx.beginPath();
+    ctx.moveTo(s * 0.45, s * 0.15);
+    ctx.lineTo(s * 0.55 - hind * s * 0.35, s * 0.55);
+    ctx.moveTo(s * 0.65, s * 0.12);
+    ctx.lineTo(s * 0.8 - hind * s * 0.3, s * 0.52);
+    ctx.stroke();
+    // head + swept-back ears
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(s * 0.85, -s * 0.22, s * 0.38, s * 0.32, 0.15, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.ellipse(s * 0.62, -s * 0.85, s * 0.11, s * 0.45, -0.35, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.ellipse(s * 0.85, -s * 0.8, s * 0.1, s * 0.42, -0.15, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.fillStyle = '#f0c0c0';
+    ctx.beginPath();
+    ctx.ellipse(s * 0.62, -s * 0.85, s * 0.05, s * 0.3, -0.35, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.beginPath();
+    ctx.ellipse(s * 0.85, -s * 0.8, s * 0.045, s * 0.28, -0.15, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = '#1b140c';
+    ctx.beginPath();
+    ctx.arc(s * 1.18, -s * 0.18, s * 0.045, 0, Math.PI * 2);
+    ctx.fill();
+    eyeDot(s * 0.98, -s * 0.28, s * 0.075, 0);
+  }
+
+  function drawOwlRun(s, gait, color) {
+    const flap = Math.sin(gait * Math.PI) * 0.45;
+    // wings
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(-s * 0.15, -s * 0.15, s * 0.7, s * 0.32, -0.3 + flap, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.ellipse(s * 0.35, -s * 0.2, s * 0.65, s * 0.28, 0.35 - flap, 0, Math.PI * 2);
+    fillAndStroke();
+    // body
+    ctx.beginPath();
+    ctx.ellipse(0, s * 0.1, s * 0.7, s * 0.75, 0, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.fillStyle = '#e8d9b0';
+    ctx.beginPath();
+    ctx.ellipse(0, s * 0.2, s * 0.4, s * 0.45, 0, 0, Math.PI * 2);
+    ctx.fill();
+    // talons
+    ctx.strokeStyle = '#c9a227';
+    ctx.lineWidth = s * 0.1;
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    ctx.moveTo(-s * 0.2, s * 0.7);
+    ctx.lineTo(-s * 0.25 + gait * s * 0.1, s * 0.95);
+    ctx.moveTo(s * 0.2, s * 0.7);
+    ctx.lineTo(s * 0.25 - gait * s * 0.1, s * 0.95);
+    ctx.stroke();
+    // head
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.arc(0, -s * 0.55, s * 0.52, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.moveTo(-s * 0.35, -s * 0.85);
+    ctx.lineTo(-s * 0.48, -s * 1.15);
+    ctx.lineTo(-s * 0.1, -s * 0.9);
+    ctx.closePath();
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.moveTo(s * 0.35, -s * 0.85);
+    ctx.lineTo(s * 0.48, -s * 1.15);
+    ctx.lineTo(s * 0.1, -s * 0.9);
+    ctx.closePath();
+    fillAndStroke();
+    eyeDot(-s * 0.16, -s * 0.55, s * 0.16, 0);
+    eyeDot(s * 0.16, -s * 0.55, s * 0.16, 0);
+    ctx.fillStyle = '#d4a24a';
+    ctx.beginPath();
+    ctx.moveTo(-s * 0.08, -s * 0.38);
+    ctx.lineTo(0, -s * 0.18);
+    ctx.lineTo(s * 0.08, -s * 0.38);
+    ctx.closePath();
+    ctx.fill();
+  }
+
+  function drawRaccoonRun(s, gait, color) {
+    // ringed tail
+    const rings = ['#2a2218', '#d4c4a8', '#2a2218', '#d4c4a8', '#2a2218'];
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(-s * 1.35, s * 0.05, s * 0.7, s * 0.2, -0.15, 0, Math.PI * 2);
+    fillAndStroke();
+    rings.forEach((c, i) => {
+      ctx.fillStyle = c;
+      ctx.beginPath();
+      ctx.ellipse(-s * 0.95 - i * s * 0.18, s * 0.02 + i * 0.02 * s, s * 0.16, s * 0.18, -0.15, 0, Math.PI * 2);
+      ctx.fill();
+    });
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(0, 0, s * 1.0, s * 0.52, -0.1, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.fillStyle = '#e8dcc8';
+    ctx.beginPath();
+    ctx.ellipse(s * 0.15, s * 0.18, s * 0.5, s * 0.25, 0, 0, Math.PI * 2);
+    ctx.fill();
+    quadLegs(s, gait, { color: '#3a3228', thick: s * 0.13, len: s * 0.62, paw: '#1b140c' });
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(s * 0.95, -s * 0.2, s * 0.4, s * 0.32, 0.15, 0, Math.PI * 2);
+    fillAndStroke();
+    // mask
+    ctx.fillStyle = 'rgba(20, 16, 12, 0.72)';
+    ctx.beginPath();
+    ctx.ellipse(s * 1.05, -s * 0.22, s * 0.38, s * 0.16, 0, 0, Math.PI * 2);
+    ctx.fill();
+    // rounded ears
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(s * 0.8, -s * 0.48, s * 0.12, s * 0.16, -0.2, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.ellipse(s * 1.08, -s * 0.5, s * 0.12, s * 0.16, 0.15, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.fillStyle = '#1b140c';
+    ctx.beginPath();
+    ctx.arc(s * 1.35, -s * 0.08, s * 0.06, 0, Math.PI * 2);
+    ctx.fill();
+    eyeDot(s * 1.08, -s * 0.24, s * 0.075, 0);
+  }
+
+  function drawHedgehogRun(s, gait, color) {
+    // spiny dome
+    const spine = color;
+    ctx.fillStyle = spine;
+    for (let i = 0; i < 11; i += 1) {
+      const a = -Math.PI * 0.95 + i * 0.2;
+      ctx.beginPath();
+      ctx.moveTo(Math.cos(a) * s * 0.35, Math.sin(a) * s * 0.28);
+      ctx.lineTo(Math.cos(a + 0.05) * s * 0.95, Math.sin(a + 0.05) * s * 0.72 - s * 0.05);
+      ctx.lineTo(Math.cos(a + 0.16) * s * 0.35, Math.sin(a + 0.16) * s * 0.28);
+      ctx.closePath();
+      ctx.fill();
+    }
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(0, s * 0.08, s * 0.85, s * 0.45, 0, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.fillStyle = '#e8d5b0';
+    ctx.beginPath();
+    ctx.ellipse(s * 0.55, s * 0.08, s * 0.45, s * 0.32, 0.15, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.strokeStyle = color;
+    ctx.lineWidth = s * 0.14;
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    ctx.moveTo(-s * 0.25, s * 0.35);
+    ctx.lineTo(-s * 0.2 + gait * s * 0.12, s * 0.6);
+    ctx.moveTo(s * 0.3, s * 0.35);
+    ctx.lineTo(s * 0.35 - gait * s * 0.12, s * 0.6);
+    ctx.stroke();
+    ctx.fillStyle = '#1b140c';
+    ctx.beginPath();
+    ctx.arc(s * 0.95, s * 0.1, s * 0.06, 0, Math.PI * 2);
+    ctx.fill();
+    eyeDot(s * 0.7, 0, s * 0.07, 0);
+  }
+
+  function drawFoxPeek(s, look, blink, color) {
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(-s * 0.2, s * 0.25, s * 0.7, s * 0.55, 0, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.ellipse(s * 0.15, 0, s * 0.55, s * 0.48, 0.1, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.fillStyle = '#f3e6c8';
+    ctx.beginPath();
+    ctx.moveTo(s * 0.25, s * 0.05);
+    ctx.lineTo(s * 0.95, s * 0.18);
+    ctx.lineTo(s * 0.2, s * 0.28);
+    ctx.closePath();
+    ctx.fill();
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.moveTo(-s * 0.05, -s * 0.4);
+    ctx.lineTo(-s * 0.15, -s * 0.9);
+    ctx.lineTo(s * 0.22, -s * 0.35);
+    ctx.closePath();
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.moveTo(s * 0.28, -s * 0.32);
+    ctx.lineTo(s * 0.45, -s * 0.85);
+    ctx.lineTo(s * 0.55, -s * 0.22);
+    ctx.closePath();
+    fillAndStroke();
+    ctx.fillStyle = '#1b140c';
+    ctx.beginPath();
+    ctx.arc(s * 0.95, s * 0.18, s * 0.07, 0, Math.PI * 2);
+    ctx.fill();
+    eyeDot(s * 0.22 + look * s * 0.08, -s * 0.08, s * 0.12, blink);
+    eyeDot(-s * 0.12 + look * s * 0.08, -s * 0.06, s * 0.1, blink);
+  }
+
+  function drawSquirrelPeek(s, look, blink, color) {
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.moveTo(-s * 0.4, s * 0.2);
+    ctx.quadraticCurveTo(-s * 1.1, -s * 0.7, -s * 0.15, -s * 0.55);
+    ctx.quadraticCurveTo(-s * 0.2, 0, -s * 0.1, s * 0.25);
+    ctx.closePath();
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.ellipse(0, s * 0.1, s * 0.6, s * 0.55, 0, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.moveTo(-s * 0.15, -s * 0.4);
+    ctx.lineTo(-s * 0.2, -s * 0.85);
+    ctx.lineTo(s * 0.15, -s * 0.4);
+    ctx.closePath();
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.moveTo(s * 0.2, -s * 0.35);
+    ctx.lineTo(s * 0.35, -s * 0.8);
+    ctx.lineTo(s * 0.48, -s * 0.28);
+    ctx.closePath();
+    fillAndStroke();
+    ctx.fillStyle = '#e8d5b0';
+    ctx.beginPath();
+    ctx.ellipse(s * 0.15, s * 0.15, s * 0.35, s * 0.28, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = '#1b140c';
+    ctx.beginPath();
+    ctx.arc(s * 0.55, s * 0.12, s * 0.06, 0, Math.PI * 2);
+    ctx.fill();
+    eyeDot(s * 0.18 + look * s * 0.08, -s * 0.05, s * 0.11, blink);
+    eyeDot(-s * 0.12 + look * s * 0.08, -s * 0.02, s * 0.09, blink);
+  }
+
+  function drawRabbitPeek(s, look, blink, color) {
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(0, s * 0.25, s * 0.7, s * 0.55, 0, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.ellipse(s * 0.1, -s * 0.05, s * 0.5, s * 0.45, 0, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.ellipse(-s * 0.05, -s * 0.85, s * 0.13, s * 0.48, -0.12, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.ellipse(s * 0.25, -s * 0.82, s * 0.12, s * 0.46, 0.12, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.fillStyle = '#f0c0c0';
+    ctx.beginPath();
+    ctx.ellipse(-s * 0.05, -s * 0.85, s * 0.06, s * 0.32, -0.12, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.beginPath();
+    ctx.ellipse(s * 0.25, -s * 0.82, s * 0.055, s * 0.3, 0.12, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = '#1b140c';
+    ctx.beginPath();
+    ctx.arc(s * 0.52, s * 0.08, s * 0.055, 0, Math.PI * 2);
+    ctx.fill();
+    eyeDot(s * 0.22 + look * s * 0.08, -s * 0.08, s * 0.11, blink);
+    eyeDot(-s * 0.12 + look * s * 0.08, -s * 0.05, s * 0.1, blink);
+  }
+
+  function drawOwlPeek(s, look, blink, color) {
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(-s * 0.15, s * 0.35, s * 0.7, s * 0.6, 0, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.arc(0, 0, s * 0.7, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.moveTo(-s * 0.4, -s * 0.45);
+    ctx.lineTo(-s * 0.55, -s * 0.95);
+    ctx.lineTo(-s * 0.08, -s * 0.55);
+    ctx.closePath();
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.moveTo(s * 0.4, -s * 0.45);
+    ctx.lineTo(s * 0.55, -s * 0.95);
+    ctx.lineTo(s * 0.08, -s * 0.55);
+    ctx.closePath();
+    fillAndStroke();
+    ctx.fillStyle = '#e8d9b0';
+    ctx.beginPath();
+    ctx.ellipse(0, 0, s * 0.55, s * 0.5, 0, 0, Math.PI * 2);
+    ctx.fill();
+    eyeDot(-s * 0.2 + look * s * 0.06, -s * 0.08, s * 0.22, blink);
+    eyeDot(s * 0.2 + look * s * 0.06, -s * 0.08, s * 0.22, blink);
+    ctx.fillStyle = '#d4a24a';
+    ctx.beginPath();
+    ctx.moveTo(-s * 0.1, s * 0.12);
+    ctx.lineTo(0, s * 0.38);
+    ctx.lineTo(s * 0.1, s * 0.12);
+    ctx.closePath();
+    ctx.fill();
+  }
+
+  function drawRaccoonPeek(s, look, blink, color) {
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(-s * 0.15, s * 0.3, s * 0.7, s * 0.55, 0, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.ellipse(s * 0.1, 0, s * 0.55, s * 0.48, 0.1, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.fillStyle = 'rgba(20, 16, 12, 0.72)';
+    ctx.beginPath();
+    ctx.ellipse(s * 0.12, 0, s * 0.5, s * 0.2, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(-s * 0.1, -s * 0.45, s * 0.16, s * 0.22, -0.2, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.beginPath();
+    ctx.ellipse(s * 0.28, -s * 0.42, s * 0.16, s * 0.22, 0.2, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.fillStyle = '#e8dcc8';
+    ctx.beginPath();
+    ctx.moveTo(s * 0.3, s * 0.12);
+    ctx.lineTo(s * 0.8, s * 0.22);
+    ctx.lineTo(s * 0.28, s * 0.3);
+    ctx.closePath();
+    ctx.fill();
+    ctx.fillStyle = '#1b140c';
+    ctx.beginPath();
+    ctx.arc(s * 0.8, s * 0.22, s * 0.07, 0, Math.PI * 2);
+    ctx.fill();
+    eyeDot(s * 0.22 + look * s * 0.08, -s * 0.02, s * 0.11, blink);
+    eyeDot(-s * 0.12 + look * s * 0.08, 0, s * 0.1, blink);
+  }
+
+  function drawHedgehogPeek(s, look, blink, color) {
+    ctx.fillStyle = color;
+    for (let i = 0; i < 8; i += 1) {
+      const a = -Math.PI * 0.95 + i * 0.28;
+      ctx.beginPath();
+      ctx.moveTo(Math.cos(a) * s * 0.3, Math.sin(a) * s * 0.3);
+      ctx.lineTo(Math.cos(a + 0.05) * s * 0.85, Math.sin(a + 0.05) * s * 0.85 - s * 0.1);
+      ctx.lineTo(Math.cos(a + 0.18) * s * 0.3, Math.sin(a + 0.18) * s * 0.3);
+      ctx.closePath();
+      ctx.fill();
+    }
+    ctx.beginPath();
+    ctx.ellipse(0, s * 0.1, s * 0.7, s * 0.55, 0, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.fillStyle = '#e8d5b0';
+    ctx.beginPath();
+    ctx.ellipse(s * 0.25, s * 0.05, s * 0.42, s * 0.38, 0.1, 0, Math.PI * 2);
+    fillAndStroke();
+    ctx.fillStyle = '#1b140c';
+    ctx.beginPath();
+    ctx.arc(s * 0.62, s * 0.12, s * 0.07, 0, Math.PI * 2);
+    ctx.fill();
+    eyeDot(s * 0.22 + look * s * 0.06, -s * 0.02, s * 0.1, blink);
+    eyeDot(-s * 0.02 + look * s * 0.06, 0, s * 0.09, blink);
+  }
+
   function drawPeek(p, alpha, look, blink) {
     const facing = p.side === 'left' ? 1 : -1;
     const shown = peekProgress(p);
@@ -371,19 +930,18 @@
     ctx.globalAlpha = alpha;
     ctx.translate(x, p.y);
     ctx.scale(facing, 1);
-    ctx.fillStyle = p.color;
-    ctx.beginPath();
-    ctx.ellipse(0, p.size * 0.12, p.size * 0.78, p.size * 0.7, 0, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.beginPath();
-    ctx.ellipse(-p.size * 0.05, 0, p.size * 0.62, p.size * 0.55, 0, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.fillStyle = 'rgba(0,0,0,0.08)';
-    ctx.beginPath();
-    ctx.ellipse(p.size * 0.1, p.size * 0.22, p.size * 0.45, p.size * 0.28, 0, 0, Math.PI * 2);
-    ctx.fill();
-    drawFaceExtras(p.species, p.size, p.color);
-    drawEyes(p.size, look, blink, p.species === 'owl');
+    const s = p.size;
+    const blinkOn = blink > 0.5;
+    const drawers = {
+      fox: drawFoxPeek,
+      squirrel: drawSquirrelPeek,
+      rabbit: drawRabbitPeek,
+      owl: drawOwlPeek,
+      raccoon: drawRaccoonPeek,
+      hedgehog: drawHedgehogPeek,
+    };
+    const draw = drawers[p.species] || drawFoxPeek;
+    draw(s, look, blinkOn, p.color);
     ctx.restore();
   }
 
@@ -395,39 +953,19 @@
     ctx.globalAlpha = alpha;
     ctx.translate(p.x, p.y + bob);
     ctx.scale(facing, 1);
-    ctx.fillStyle = p.color;
-    ctx.beginPath();
-    ctx.ellipse(0, 0, p.size * 0.95, p.size * 0.55, 0, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.beginPath();
-    ctx.arc(p.size * 0.7, -p.size * 0.15, p.size * 0.38, 0, Math.PI * 2);
-    ctx.fill();
-    if (p.species === 'squirrel' || p.species === 'fox') {
-      ctx.beginPath();
-      ctx.moveTo(-p.size * 0.7, 0);
-      ctx.quadraticCurveTo(-p.size * 1.6, -p.size * 0.9, -p.size * 0.4, -p.size * 0.35);
-      ctx.fill();
-    }
-    ctx.strokeStyle = p.color;
-    ctx.lineWidth = 2.2;
-    ctx.lineCap = 'round';
-    ctx.beginPath();
-    ctx.moveTo(-p.size * 0.25, p.size * 0.35);
-    ctx.lineTo(-p.size * 0.15 + gait * 4, p.size * 0.85);
-    ctx.moveTo(p.size * 0.25, p.size * 0.35);
-    ctx.lineTo(p.size * 0.2 - gait * 4, p.size * 0.85);
-    ctx.stroke();
-    ctx.fillStyle = '#f6f0de';
-    ctx.beginPath();
-    ctx.arc(p.size * 0.82, -p.size * 0.18, 2.1, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.fillStyle = '#1b140c';
-    ctx.beginPath();
-    ctx.arc(p.size * 0.9, -p.size * 0.16, 1.15, 0, Math.PI * 2);
-    ctx.fill();
+    const s = p.size;
+    const drawers = {
+      fox: drawFoxRun,
+      squirrel: drawSquirrelRun,
+      rabbit: drawRabbitRun,
+      owl: drawOwlRun,
+      raccoon: drawRaccoonRun,
+      hedgehog: drawHedgehogRun,
+    };
+    const draw = drawers[p.species] || drawFoxRun;
+    draw(s, gait, p.color);
     ctx.restore();
   }
-
 
   function unicornSize() {
     const w = window.innerWidth || 800;

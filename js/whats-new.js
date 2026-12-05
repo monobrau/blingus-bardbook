@@ -338,6 +338,14 @@
         'Now and then a scrappy four-fairy unicorn costume clatters across the woods, with a real unicorn in close pursuit. Add ?unicorn=1 to the URL to see it right away.',
       ],
     },
+    {
+      id: '2026-12-05-b-woodland-critters',
+      date: '2026-12-05',
+      who: ['vadania'],
+      lines: [
+        'The woodland critters that dash and peek through the Trailbook now look like the animals they are: fox, squirrel, rabbit, owl, raccoon, and hedgehog.',
+      ],
+    },
   ];
 
   function currentWho() {
