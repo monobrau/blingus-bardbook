@@ -346,6 +346,14 @@
         'The woodland critters that dash and peek through the Trailbook now look like the animals they are: fox, squirrel, rabbit, owl, raccoon, and hedgehog.',
       ],
     },
+    {
+      id: '2026-12-05-c-fresher-outcomes',
+      date: '2026-12-05',
+      who: null,
+      lines: [
+        'Outcomes at R and X are far less repetitive. The old standby gags are rare now, there is a much bigger pool of fresh jokes (plus a couple of new in-jokes), and the app remembers your last lines so it stops repeating itself.',
+      ],
+    },
   ];
 
   function currentWho() {
