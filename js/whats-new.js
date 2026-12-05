@@ -354,6 +354,30 @@
         'Outcomes at R and X are far less repetitive. The old standby gags are rare now, there is a much bigger pool of fresh jokes (plus a couple of new in-jokes), and the app remembers your last lines so it stops repeating itself.',
       ],
     },
+    {
+      id: '2026-12-05-d-blingus-level7',
+      date: '2026-12-05',
+      who: ['blingus'],
+      lines: [
+        'Blingus is now a level 7 College of Lore bard, straight from his new sheet: 52 HP, AC 15, Countercharm and Magical Discoveries, plus Mass Healing Word, Hypnotic Pattern, Leomund\'s Tiny Hut, Polymorph, Dimension Door, Revivify, and Spirit Guardians. Bane, Silence, and Crown of Madness are off the list.',
+      ],
+    },
+    {
+      id: '2026-12-05-e-puck-level7',
+      date: '2026-12-05',
+      who: ['puck'],
+      lines: [
+        'Puck is now a level 7 Wild Magic sorcerer, straight from his new sheet: 44 HP, AC 14, Bend Luck and Sorcery Incarnate, plus Fireball, Haste, Hypnotic Pattern, Greater Invisibility, and Wall of Fire. He now carries the Cloak of Protection, Pearl of Power, and Amulet of Proof.',
+      ],
+    },
+    {
+      id: '2026-12-05-f-bruck-level7',
+      date: '2026-12-05',
+      who: ['bruck'],
+      lines: [
+        'Brawn is now a level 7 Warrior of the Open Hand monk, straight from his new sheet: 59 HP, AC 18, 45 ft speed, Empowered Strikes, Wholeness of Body, and Evasion.',
+      ],
+    },
   ];
 
   function currentWho() {
