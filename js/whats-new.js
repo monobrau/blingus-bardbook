@@ -378,6 +378,14 @@
         'Brawn is now a level 7 Warrior of the Open Hand monk, straight from his new sheet: 59 HP, AC 18, 45 ft speed, Empowered Strikes, Wholeness of Body, and Evasion.',
       ],
     },
+    {
+      id: '2026-12-05-g-blingus-prep',
+      date: '2026-12-05',
+      who: ['blingus'],
+      lines: [
+        'Blingus filled his two open prepared slots with Blindness/Deafness and See Invisibility.',
+      ],
+    },
   ];
 
   function currentWho() {
