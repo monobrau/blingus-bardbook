@@ -314,6 +314,14 @@
       ],
     },
 
+    {
+      id: '2026-12-04-puck-bathhouse',
+      date: '2026-12-04',
+      who: ['puck'],
+      lines: [
+        'The Surgebook now opens onto a steamy fantasy bathhouse: sunlit through the skylights in light mode, lanterns and moonlight when you switch on Dark mode.',
+      ],
+    },
   ];
 
   function currentWho() {
