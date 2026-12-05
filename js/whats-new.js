@@ -305,6 +305,15 @@
         'The Brawlbook now opens onto a dwarven dojo: sunlit in light mode, lanterns and braziers when you switch on Dark mode.',
       ],
     },
+    {
+      id: '2026-12-04-c-blingus-concert',
+      date: '2026-12-04',
+      who: ['blingus'],
+      lines: [
+        'The Bardbook now opens onto a fantasy rock festival: sunlit in light mode, moonlight and pyrotechnics when you switch on Dark mode.',
+      ],
+    },
+
   ];
 
   function currentWho() {
