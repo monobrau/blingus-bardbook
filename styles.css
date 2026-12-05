@@ -4801,3 +4801,33 @@ body.dark-mode.book-blingus::before {
     linear-gradient(180deg, rgba(26, 26, 46, 0.58) 0%, rgba(26, 26, 46, 0.4) 42%, rgba(26, 26, 46, 0.68) 100%),
     url("images/blingus-concert-night.webp");
 }
+
+/* Puck Surgebook bathhouse wallpaper (2026-12-04).
+   Day follows light mode; night follows the existing Dark mode toggle.
+   A fixed layer keeps the hall in view while scrolling; the wash keeps text readable.
+   Only body.book-puck is themed, so the other books are unchanged. */
+body.book-puck {
+  background: var(--paper);
+  isolation: isolate;
+}
+body.book-puck::before,
+body.dark-mode.book-puck::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+body.book-puck::before {
+  background-image:
+    linear-gradient(180deg, rgba(239, 228, 239, 0.55) 0%, rgba(239, 228, 239, 0.38) 42%, rgba(239, 228, 239, 0.6) 100%),
+    url("images/puck-bathhouse-day.webp");
+}
+body.dark-mode.book-puck::before {
+  background-image:
+    linear-gradient(180deg, rgba(26, 18, 36, 0.58) 0%, rgba(26, 18, 36, 0.4) 42%, rgba(26, 18, 36, 0.68) 100%),
+    url("images/puck-bathhouse-night.webp");
+}
