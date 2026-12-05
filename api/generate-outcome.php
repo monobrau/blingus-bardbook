@@ -393,8 +393,8 @@ $ratingGuides = [
     'pg-13' => 'CONTENT RATING PG-13 (ACTIVE): Teen table. Suggestive innuendo, damn/hell/ass, and implied adult situations are fine. No explicit sex acts, no graphic anatomy, no porn-narration, and no Treasure Haul item filth. Do not escalate to R. This rating caps vocabulary only. Keep the selected mood.',
     'r' => 'CONTENT RATING R (ACTIVE): Explicit sexual jokes, strong language, and crude body humor are welcome. Still a funny table line, not a sex scene, and not a verse of filthy magic-item names. Do not sanitize to PG-13. Do not climb to X. This rating caps vocabulary only. Keep the selected mood.',
     'x' => $isBlingus
-        ? 'CONTENT RATING X (ACTIVE): Match the explicitness of the Treasure Haul karaoke song and stop there. Crude sexual slang and filthy joke-names are welcome, the way that song names a plus-four cock ring, a staff of sexual healing, or a horn of ass blasting, as comedy, loot, or a sung bit. Explicit words are the joke. Still Blingus, not a described sex scene, not porn narration, and not a medical manual. Do not go past Treasure Haul. Do not fade to black. Do not sanitize down to R. This rating caps vocabulary only. Keep the selected mood.'
-        : 'CONTENT RATING X (ACTIVE): Match the explicitness of the Treasure Haul karaoke song and stop there. Crude sexual slang and filthy joke-names are welcome, the way that song names a plus-four cock ring, a staff of sexual healing, or a horn of ass blasting, as comedy, loot, or a sung bit. Explicit words are the joke. Still this character, not a described sex scene, not porn narration, and not a medical manual. Do not go past Treasure Haul. Do not fade to black. Do not sanitize down to R. This rating caps vocabulary only. Keep the selected mood.',
+        ? 'CONTENT RATING X (ACTIVE): Match the explicitness of the Treasure Haul karaoke song and stop there. Crude sexual slang, filthy joke-names, and blunt innuendo are welcome as comedy, loot, a bad pickup line, a rumor, or a sung bit. Explicit words are the joke. Still Blingus, not a described sex scene, not porn narration, and not a medical manual. Do not go past Treasure Haul. Do not fade to black. Do not sanitize down to R. A filthy magic-item name is only ONE of many ways to be explicit, and most lines should not use one. See VARIETY AT R AND X below. This rating caps vocabulary only. Keep the selected mood.'
+        : 'CONTENT RATING X (ACTIVE): Match the explicitness of the Treasure Haul karaoke song and stop there. Crude sexual slang, filthy joke-names, and blunt innuendo are welcome as comedy, loot, a bad pickup line, a rumor, or a sung bit. Explicit words are the joke. Still this character, not a described sex scene, not porn narration, and not a medical manual. Do not go past Treasure Haul. Do not fade to black. Do not sanitize down to R. A filthy magic-item name is only ONE of many ways to be explicit, and most lines should not use one. See VARIETY AT R AND X below. This rating caps vocabulary only. Keep the selected mood.',
 ];
 
 $ratingBlock = '';
@@ -411,6 +411,132 @@ Rating: {$ratingNote}
 - Do not exceed this rating. Do not ignore it.
 - Do not let this rating replace the CURRENT MOOD or the HUMOR SLIDER. Mood stays. Humor stays. Only how dirty the words may be changes.
 RATE;
+}
+
+
+/**
+ * VARIETY AT R AND X.
+ * The old X guide named three joke items as its example, so the model parroted them in about
+ * half of all lines. Those gags are now retired by default and come back only as a rare,
+ * single-line callback. Fresh seeds are shuffled per request so no two batches share a menu.
+ */
+$retiredGagPattern = '/cock[\s-]*rings?\b|sexual[\s-]+healing|blue[\s-]*balls?[\s-]+dragon|ass[\s-]*blasting|(?:plus[\s-]*four|\+\s*4)\s+(?:[\w\'-]+\s+){0,2}of\s+protection/i';
+$serpentsKissPattern = '/serpents?[\x{2019}\x{2018}\']?\s+kiss/iu';
+$matureTier = ($rating === 'r' || $rating === 'x');
+$allowOldCallback = ($rating === 'x') && random_int(1, 20) === 1;      // about 1 batch in 20, one line max
+$allowSerpentsKiss = $matureTier && random_int(1, 10) === 1;            // about 1 batch in 10, one line max
+
+$xSeedItems = [
+    'Gauntlets of Overcompensation', 'Boots of Walking Funny', 'Codpiece of Dragonscale Ambition',
+    'Wand of Unwanted Moisture', 'Girdle of Giant Girth Rumors', 'Bag of Holding (Several Hands)',
+    'Tankard of Loose Lips and Looser Britches', 'Battering-Ram Helm of Ceaseless Thrusting Forward',
+    'Trousers of the Tent Pitcher', 'Cloak of Flashing at Inopportune Moments', 'Ointment of Unreasonable Warmth',
+    'Rod of Lordly Wobble', 'Scroll of Summon Exceptionally Friendly Succubus', 'Amulet of Hung Juries',
+    'Staff of Stiff Resolve', 'Oil of Slipperiness (Bedroom Edition)', 'Potion of Extended Stamina (Do Not Share With the Paladin)',
+    'Thong of Elvenkind', 'Bracers of Questionable Restraint', 'Whip of Mild Consent', 'Feather of Merciless Tickling',
+    'Saddle of Chafing +3', 'Fairy Ring of Hearty Mushroom Hookups', 'Boots of Speed (Premature Edition)',
+    'Pouch of Unmentionable Dust', 'Lute of Unsolicited Serenades', 'Mimic Chair That Hugs Back',
+    'Hag\'s Love Potion (Clearly a Laxative)', 'Belt of Giant Strength, Mostly Giant', 'Hat of Disguise Self (Hands Included)',
+    'Chastity Belt of Holding (Keys Lost)', 'Cape of Billowing Modesty Failures', 'Spellbook of Poor Life Choices, Illustrated',
+    'Gloves of Thieving, Mostly Thieving Glances', 'Quiver of Quick Draws and Early Finishes', 'Lantern of Revealing, Too Much',
+    'Pillow of Plus-One Passion', 'Handkerchief of Questionable Provenance', 'Dryad\'s Bark Balm', 'Bard\'s Favorite Rope, Many Knots',
+    'Carnival Prize Plush of Disturbing Anatomy', 'Cursed Nightshirt of Convenient Slits', 'Tome of Forbidden Footnotes',
+    'Cauldron of Bubbling Innuendo', 'Pegasus Saddle with a Surprising Number of Stirrups', 'Sausage of Plus-Two Vigor',
+];
+$seedAngles = [
+    'a hag who sells love potions, and every one is clearly a laxative',
+    'a mimic that is far too eager to be touched',
+    'a succubus on her day off, filing paperwork about the party',
+    'the walk of shame back through the carnival at dawn',
+    'a fey bargain where the price is "one night, no questions", then a hard cut to morning',
+    'a lute metaphor that goes much too far',
+    'a dryad who talks about "her tree" in a way the table cannot unhear',
+    'a monk\'s vow of restraint, tested loudly',
+    'a rumor about who left whose tent in the morning',
+    'a dull euphemism for a spell component that nobody believes',
+    'a bad pickup line delivered at the worst possible moment',
+    'a hangover with magical side effects',
+    'a gelatinous cube that tidies up a bit too thoroughly',
+    'reviewing someone\'s bedroom performance like a tavern critic',
+    'an overly honest carnival barker describing the "adults only" tent',
+    'a pixie who accidentally narrates everything out loud',
+    'a crude nickname the party gives a mild-mannered NPC',
+    'a bardic rhyme that loses the plot on the last word',
+    'a wedding night warning from the oldest elf in the room',
+    'a very suspicious stain and three conflicting explanations',
+    'a hot spring, a towel, and a plan that fell apart',
+    'trading dirty rhymes with a goblin tavern-keeper',
+    'a flirty owlbear that has misread the room',
+    'a fairy who rates mortals on a 1 to 20 scale, out loud',
+    'a prayer to a god who is clearly watching and clearly not impressed',
+];
+$rSeedAngles = [
+    'a pun on a common spell component',
+    'an overly formal description of something rude',
+    'an innuendo hidden in a weather report',
+    'a pickup line that only works on ogres',
+    'a tavern sign that says too much',
+    'a bad rhyme the bard refuses to fix',
+    'a very loud whisper about the neighbors',
+    'a euphemism for fighting that sounds like something else',
+    'a rumor about the innkeeper\'s mattress',
+    'a salesman describing a "firm, reliable" product',
+    'a compliment that sounds like a complaint',
+    'a barkeep\'s unsolicited advice for a long night',
+];
+$pickSeeds = static function (array $pool, int $n): array {
+    $copy = array_values($pool);
+    for ($i = count($copy) - 1; $i > 0; $i--) {
+        $j = random_int(0, $i);
+        [$copy[$i], $copy[$j]] = [$copy[$j], $copy[$i]];
+    }
+    return array_slice($copy, 0, $n);
+};
+
+$varietyBlock = '';
+if ($matureTier) {
+    $angleList = $pickSeeds($rating === 'x' ? $seedAngles : $rSeedAngles, $rating === 'x' ? 4 : 3);
+    $angleText = '- ' . implode("\n- ", $angleList);
+    $itemText = '';
+    if ($rating === 'x') {
+        $itemText = "\nFilthy item-name sparks (ONLY if an item name fits the beat; most lines should NOT name an item at all):\n- " . implode("\n- ", $pickSeeds($xSeedItems, 4));
+    }
+    $oldGagRule = $allowOldCallback
+        ? "- One old table in-joke callback is allowed in this batch, in at most ONE line: a plus-four cock ring, a staff of sexual healing, a staff of the blue balls dragon, or a horn of ass blasting. Pick at most one of them, keep it brief, and make every other line fresh."
+        : "- The old table in-jokes are RETIRED for this batch. Never use a plus-four cock ring (of protection or anything else), a staff of sexual healing, a staff of the blue balls dragon, or a horn of ass blasting. Do not hint at them, rename them, or reuse their joke shape. Invent new material.";
+    $kissRule = $allowSerpentsKiss
+        ? "\n- Optional spice for this batch: at most ONE line may drop a passing reference to \"the Serpents' Kiss\". That is a table-invented bawdy term for two or more grown men touching the tips of their members together. Keep it comedic and innuendo-level (a rumor, a tavern custom, a smug aside, a hard cut to morning), never graphic, only between consenting adult men, and never involve anyone young, a child or childlike creature, or anyone unwilling. Do not explain the term; say it as if everybody knows. Skip it if it does not fit the character's voice or the beat."
+        : "\n- Do not mention the Serpents' Kiss in this batch.";
+    $varietyBlock = <<<VARI
+
+VARIETY AT R AND X (mandatory):
+- Every line in the batch must use a different joke engine, a different punchline word, and a different sentence shape. No two lines may share a premise.
+- Magic-item names are one tool among many. Reach for other tools too: a bad pickup line, a rumor, crude slang, bodily comedy, an overly honest NPC, a euphemism that goes too far, a rhyme that loses the plot, or the speaker undercutting themselves.
+{$oldGagRule}{$kissRule}
+- Adults only. Never sexualize a child, a youthful character, or a childlike creature, even when one is in the scene. Aim crude jokes at adult characters, items, monsters, or the speaker.
+- The seeds below are loose sparks, not a menu. Use at most two across the whole batch, twist them, or ignore them and invent something better. Never copy them as is across every line.
+Angles to riff on:
+{$angleText}{$itemText}
+VARI;
+}
+
+$recentBlock = '';
+$recentRaw = $body['recent'] ?? [];
+$recentLines = [];
+if (is_array($recentRaw)) {
+    foreach (array_slice($recentRaw, -12) as $item) {
+        if (!is_string($item)) {
+            continue;
+        }
+        $item = trim(preg_replace('/\s+/', ' ', $item));
+        if ($item === '') {
+            continue;
+        }
+        $recentLines[] = preg_match('/^.{0,220}/us', $item, $clipMatch) ? $clipMatch[0] : substr($item, 0, 220);
+    }
+}
+if ($recentLines) {
+    $recentBlock = "\n\nRECENTLY SHOWN TO THIS PLAYER (do NOT reuse or lightly rephrase their jokes, item names, punchline words, openers, or structure; write something clearly different):\n- " . implode("\n- ", $recentLines);
 }
 
 $humorGuides = [
@@ -756,7 +882,7 @@ HOUSE RULES:
 {$parodyRuleBlock}
 {$sheetBlock}
 {$kitMatchBlock}
-{$ratingBlock}
+{$ratingBlock}{$varietyBlock}
 {$humorBlock}
 {$precedenceBlock}
 {$partyModeBlock}
@@ -789,7 +915,7 @@ Yelp stars: {$yelpStarsNote}
 Situation / intent: {$intentNote}
 Party member subject: {$partySubjectNote}
 
-Respond with a JSON array of {$count} strings only.
+Respond with a JSON array of {$count} strings only.{$recentBlock}
 USR;
 
 $model = getenv('ANTHROPIC_MODEL') ?: 'claude-sonnet-5-5';
@@ -870,63 +996,122 @@ function anthropicRequest(array $payload, string $apiKey) {
     return [$response, $httpCode, null];
 }
 
-[$response, $httpCode, $reqErr] = anthropicRequest($payload, $anthropicKey);
-if ($reqErr !== null) {
-    jsonFail($reqErr, 502);
-}
+/**
+ * Run one generation and return the cleaned lines, or [null, httpCode, message] on failure.
+ */
+function generateCleanLines(array $payload, string $apiKey, int $count): array {
+    [$response, $httpCode, $reqErr] = anthropicRequest($payload, $apiKey);
+    if ($reqErr !== null) {
+        return [null, 502, $reqErr];
+    }
 
-$decoded = json_decode($response, true);
-if ($httpCode < 200 || $httpCode >= 300) {
-    $msg = $decoded['error']['message'] ?? ('Anthropic HTTP ' . $httpCode);
-    jsonFail($msg, 502);
-}
+    $decoded = json_decode($response, true);
+    if ($httpCode < 200 || $httpCode >= 300) {
+        return [null, 502, $decoded['error']['message'] ?? ('Anthropic HTTP ' . $httpCode)];
+    }
 
-$text = '';
-if (isset($decoded['content']) && is_array($decoded['content'])) {
-    foreach ($decoded['content'] as $block) {
-        if (($block['type'] ?? '') === 'text') {
-            $text .= $block['text'] ?? '';
+    $text = '';
+    if (isset($decoded['content']) && is_array($decoded['content'])) {
+        foreach ($decoded['content'] as $block) {
+            if (($block['type'] ?? '') === 'text') {
+                $text .= $block['text'] ?? '';
+            }
         }
     }
-}
-$text = trim($text);
-if ($text === '') {
-    jsonFail('Empty response from Claude', 502);
-}
+    $text = trim($text);
+    if ($text === '') {
+        return [null, 502, 'Empty response from Claude'];
+    }
 
-// Strip optional markdown fences
-if (preg_match('/^```(?:json)?\s*(.*?)\s*```$/s', $text, $m)) {
-    $text = trim($m[1]);
-}
+    // Strip optional markdown fences
+    if (preg_match('/^```(?:json)?\s*(.*?)\s*```$/s', $text, $m)) {
+        $text = trim($m[1]);
+    }
 
-$lines = json_decode($text, true);
-if (!is_array($lines)) {
-    // Fallback: split numbered/bulleted lines
-    $parts = preg_split('/\r?\n+/', $text);
-    $lines = [];
-    foreach ($parts as $part) {
-        $part = trim(preg_replace('/^[\-\*\d\.\)\]]+\s*/', '', $part));
-        $part = trim($part, " \t\"'");
-        if ($part !== '') {
-            $lines[] = $part;
+    $lines = json_decode($text, true);
+    if (!is_array($lines)) {
+        // Fallback: split numbered/bulleted lines
+        $parts = preg_split('/\r?\n+/', $text);
+        $lines = [];
+        foreach ($parts as $part) {
+            $part = trim(preg_replace('/^[\-\*\d\.\)\]]+\s*/', '', $part));
+            $part = trim($part, " \t\"'");
+            if ($part !== '') {
+                $lines[] = $part;
+            }
         }
     }
+
+    $clean = [];
+    foreach ($lines as $line) {
+        if (!is_string($line)) {
+            continue;
+        }
+        $line = trim($line);
+        $line = str_replace(["\u{2014}", "\u{2013}"], ', ', $line);
+        $line = preg_replace('/\bi\b/', 'I', $line);
+        if ($line !== '') {
+            $clean[] = $line;
+        }
+    }
+    $clean = array_values(array_unique($clean));
+    $clean = array_slice($clean, 0, $count);
+    return [$clean, 200, null];
 }
 
-$clean = [];
-foreach ($lines as $line) {
-    if (!is_string($line)) {
-        continue;
+/**
+ * Enforce the gag budget: retired in-jokes are dropped unless this batch rolled a callback
+ * (one line max), and the Serpents' Kiss is allowed in one line only when it rolled.
+ */
+function applyGagBudget(array $lines, bool $enforce, bool $allowOld, bool $allowKiss, string $oldPattern, string $kissPattern): array {
+    if (!$enforce) {
+        return $lines;
     }
-    $line = trim($line);
-    $line = str_replace(["\u{2014}", "\u{2013}"], ', ', $line);
-    $line = preg_replace('/\bi\b/', 'I', $line);
-    if ($line !== '') {
-        $clean[] = $line;
+    $kept = [];
+    $oldUsed = 0;
+    $kissUsed = 0;
+    foreach ($lines as $line) {
+        if (preg_match($oldPattern, $line)) {
+            if ($allowOld && $oldUsed < 1) {
+                $oldUsed++;
+                $kept[] = $line;
+            }
+            continue;
+        }
+        if (preg_match($kissPattern, $line)) {
+            if ($allowKiss && $kissUsed < 1) {
+                $kissUsed++;
+                $kept[] = $line;
+            }
+            continue;
+        }
+        $kept[] = $line;
+    }
+    return $kept;
+}
+
+// Parody smash is allowed to quote the Treasure Haul song, so the budget is skipped there.
+$enforceGagBudget = !$forceParody;
+
+[$clean, $genCode, $genErr] = generateCleanLines($payload, $anthropicKey, $count);
+if ($clean === null) {
+    jsonFail($genErr, $genCode);
+}
+$kept = applyGagBudget($clean, $enforceGagBudget, $allowOldCallback, $allowSerpentsKiss, $retiredGagPattern, $serpentsKissPattern);
+
+if (count($kept) < 1 && count($clean) > 0) {
+    // Every line was an old gag. Ask once more with a hard ban before giving up.
+    $retryPayload = $payload;
+    $retryPayload['messages'][0]['content'] .= "\n\nSTRICT RETRY: the previous batch reused retired in-jokes. Do not mention cock rings, staffs of sexual healing, staffs of the blue balls dragon, horns of ass blasting, or the Serpents' Kiss at all. Write every line about something else.";
+    [$retry, $retryCode, $retryErr] = generateCleanLines($retryPayload, $anthropicKey, $count);
+    if ($retry !== null) {
+        $kept = applyGagBudget($retry, true, false, false, $retiredGagPattern, $serpentsKissPattern);
+    }
+    if (count($kept) < 1) {
+        $kept = $clean;
     }
 }
-$clean = array_values(array_unique($clean));
-$clean = array_slice($clean, 0, $count);
+$clean = $kept;
 
 if (count($clean) < 1) {
     jsonFail('Could not parse lines from Claude response', 502);

@@ -784,6 +784,39 @@
     );
   }
 
+  // Short no-repeat memory: the last few lines shown for this speaker go back to the
+  // generator so it writes something different instead of recycling the same joke.
+  const RECENT_KEY_PREFIX = 'blingusRecentLinesV1:';
+  const RECENT_STORE_MAX = 30;
+  const RECENT_SEND_MAX = 10;
+  const RECENT_LINE_MAX = 200;
+
+  function recentStorageKey() {
+    const who = window.CharacterSheet?.getActiveId?.() || personalityId() || 'blingus';
+    return RECENT_KEY_PREFIX + who;
+  }
+
+  function getRecentLines() {
+    try {
+      const parsed = JSON.parse(localStorage.getItem(recentStorageKey()) || '[]');
+      return Array.isArray(parsed) ? parsed.filter((l) => typeof l === 'string' && l.trim()) : [];
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function rememberLines(lines) {
+    try {
+      const fresh = (lines || [])
+        .filter((l) => typeof l === 'string' && l.trim())
+        .map((l) => l.replace(/\s+/g, ' ').trim().slice(0, RECENT_LINE_MAX));
+      const merged = getRecentLines().concat(fresh).slice(-RECENT_STORE_MAX);
+      localStorage.setItem(recentStorageKey(), JSON.stringify(merged));
+    } catch (e) {
+      /* storage full or blocked; the generator still works without a memory */
+    }
+  }
+
   async function generate(selection) {
     const mood = getMoodMeta();
     const payload = {
@@ -818,6 +851,7 @@
       castResult: selection.castResult || '',
       spellKind: selection.spellKind || '',
       spellTargets: selection.spellTargets || '',
+      recent: getRecentLines().slice(-RECENT_SEND_MAX),
     };
 
     const response = await fetch(ENDPOINT, {
@@ -841,6 +875,8 @@
     if (!lines.length) {
       throw new Error('No lines returned');
     }
+
+    rememberLines(lines);
 
     lastResult = {
       key: selectionKey(payload),
