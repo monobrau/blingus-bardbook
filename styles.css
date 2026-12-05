@@ -4831,3 +4831,162 @@ body.dark-mode.book-puck::before {
     linear-gradient(180deg, rgba(26, 18, 36, 0.58) 0%, rgba(26, 18, 36, 0.4) 42%, rgba(26, 18, 36, 0.68) 100%),
     url("images/puck-bathhouse-night.webp");
 }
+
+/* Puck Surgebook: "Disable Puck Page Gay Mode?" (2026-12-04). Hidden on every other book. */
+.puck-gay-mode-btn {
+  display: none;
+}
+body.book-puck .puck-gay-mode-btn,
+body.puck-book .puck-gay-mode-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  white-space: normal;
+  line-height: 1.25;
+  text-align: center;
+  border-color: #c060b0;
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0)),
+    linear-gradient(90deg, #ff9de2, #ffe14d, #4dff88, #4dc3ff, #c060ff);
+  background-origin: border-box;
+  box-shadow: 0 0 0 1px rgba(255, 77, 204, 0.28), 0 0 12px rgba(179, 136, 255, 0.35);
+}
+body.dark-mode.book-puck .puck-gay-mode-btn,
+body.dark-mode.puck-book .puck-gay-mode-btn {
+  color: #f8eef8;
+  border-color: #ff4dcc;
+  background-image:
+    linear-gradient(180deg, #3d2a4d, #2a1c38),
+    linear-gradient(90deg, #ff4dcc, #ffe14d, #4dff88, #4dc3ff, #b388ff);
+  box-shadow: 0 0 0 1px rgba(255, 77, 204, 0.4), 0 0 14px rgba(255, 77, 204, 0.25);
+}
+.puck-gay-mode-settings {
+  margin-top: 10px;
+}
+.puck-gay-mode-modal {
+  z-index: 10050;
+}
+.puck-gay-mode-modal__content {
+  max-width: 520px;
+  border-image: linear-gradient(90deg, #ff4dcc, #ffe14d, #4dff88, #4dc3ff, #b388ff) 1;
+  border-width: 2px;
+  border-style: solid;
+}
+.puck-gay-mode__heading {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+.puck-gay-mode__heading h2 {
+  margin: 0;
+}
+.puck-gay-mode__sub {
+  margin: 4px 0 0;
+  font-size: 13px;
+  opacity: 0.75;
+}
+.puck-gay-mode__text {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.puck-gay-mode__hint {
+  margin: 0;
+  font-size: 13px;
+  opacity: 0.85;
+}
+.puck-gay-mode__field,
+.puck-gay-mode__check {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+.puck-gay-mode__check {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 8px;
+}
+.puck-gay-mode__field input[type="text"],
+.puck-gay-mode__field input[type="password"] {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid var(--burnt);
+  border-radius: 6px;
+  background: #fffaf0;
+  color: var(--ink);
+}
+body.dark-mode .puck-gay-mode__field input[type="text"],
+body.dark-mode .puck-gay-mode__field input[type="password"] {
+  background: #2d2244;
+  color: var(--ink);
+}
+.puck-gay-mode__tos {
+  margin: 0;
+  max-height: 10em;
+  overflow: auto;
+  padding: 10px 12px;
+  border: 1px solid var(--burnt);
+  border-radius: 8px;
+  background: rgba(179, 136, 255, 0.08);
+  font-size: 13px;
+  line-height: 1.45;
+  white-space: pre-wrap;
+}
+.puck-gay-mode__captcha {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.puck-gay-mode__square {
+  aspect-ratio: 1;
+  border: 2px solid rgba(0, 0, 0, 0.25);
+  border-radius: 8px;
+  color: rgba(0, 0, 0, 0.45);
+  font-size: 22px;
+  cursor: pointer;
+}
+.puck-gay-mode__square.is-on {
+  outline: 3px solid var(--accent);
+  outline-offset: 1px;
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+.puck-gay-mode__bar {
+  height: 14px;
+  border: 1px solid var(--burnt);
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.08);
+}
+.puck-gay-mode__bar-fill {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #ff4dcc, #ffe14d, #4dff88, #4dc3ff, #b388ff);
+  transition: width 0.12s linear;
+}
+.puck-gay-mode__footer--run {
+  position: relative;
+  min-height: 88px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.puck-gay-mode-yes--run {
+  position: relative;
+  transition: transform 0.12s ease;
+}
+.puck-gay-mode-modal .puck-gay-mode-yes {
+  background-image: linear-gradient(180deg, #f3d4ee, #e8b8e0);
+  border-color: #c060b0;
+}
+body.dark-mode .puck-gay-mode-modal .puck-gay-mode-yes {
+  background-image: linear-gradient(180deg, #4a2a4d, #3a1c40);
+  color: #f8eef8;
+  border-color: #ff4dcc;
+}
+@media (max-width: 430px) {
+  body.book-puck .toolbar__utilities .puck-gay-mode-btn,
+  body.puck-book .toolbar__utilities .puck-gay-mode-btn {
+    flex: 1 1 100%;
+  }
+}
