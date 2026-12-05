@@ -330,6 +330,14 @@
         'Puck\'s Surgebook has a "Disable Puck Page Gay Mode?" button. You can try. Gay Mode remains enabled.',
       ],
     },
+    {
+      id: '2026-12-05-a-unicorn-chase',
+      date: '2026-12-05',
+      who: ['vadania'],
+      lines: [
+        'Now and then a scrappy four-fairy unicorn costume clatters across the woods, with a real unicorn in close pursuit. Add ?unicorn=1 to the URL to see it right away.',
+      ],
+    },
   ];
 
   function currentWho() {
