@@ -386,6 +386,14 @@
         'Blingus filled his two open prepared slots with Blindness/Deafness and See Invisibility.',
       ],
     },
+    {
+      id: '2026-12-05-h-vadania-level7',
+      date: '2026-12-05',
+      who: ['vadania'],
+      lines: [
+        'Vadania is now a level 7 Hunter ranger, straight from her new sheet: 49 HP, AC 16, DEX 19, Expertise in Perception, the Dragon\'s Breath Long Bow, and a full 2024 ranger spell list.',
+      ],
+    },
   ];
 
   function currentWho() {
