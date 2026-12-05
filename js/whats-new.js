@@ -322,6 +322,14 @@
         'The Surgebook now opens onto a steamy fantasy bathhouse: sunlit through the skylights in light mode, lanterns and moonlight when you switch on Dark mode.',
       ],
     },
+    {
+      id: '2026-12-04-d-puck-gay-mode',
+      date: '2026-12-04',
+      who: ['puck'],
+      lines: [
+        'Puck\'s Surgebook has a "Disable Puck Page Gay Mode?" button. You can try. Gay Mode remains enabled.',
+      ],
+    },
   ];
 
   function currentWho() {

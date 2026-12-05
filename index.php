@@ -26,6 +26,7 @@ $moduleFiles = [
   'sheet-clips.js',
   'character-sheet.js',
   'puck-fx.js',
+  'puck-gay-mode.js',
   'vadania-fx.js',
   'brawn-fx.js',
   'ddb-sheet-import.js',
@@ -615,6 +616,7 @@ $defaultTab = $showKaraoke ? 'spells' : ($showSongbook ? 'songs' : ($showKit ? '
   <script src="js/sheet-clips.js?v=<?php echo $versions['sheet-clips.js']; ?>"></script>
   <script src="js/character-sheet.js?v=<?php echo $versions['character-sheet.js']; ?>"></script>
   <script src="js/puck-fx.js?v=<?php echo $versions['puck-fx.js']; ?>"></script>
+  <script src="js/puck-gay-mode.js?v=<?php echo $versions['puck-gay-mode.js']; ?>"></script>
   <script src="js/vadania-fx.js?v=<?php echo $versions['vadania-fx.js']; ?>"></script>
   <script src="js/brawn-fx.js?v=<?php echo $versions['brawn-fx.js']; ?>"></script>
   <script src="js/d20-roll.js?v=<?php echo $versions['d20-roll.js']; ?>"></script>
