@@ -297,6 +297,14 @@
         'The Trailbook now opens onto a woodland path: sunlit in light mode, moonlight and fireflies when you switch on Dark mode.',
       ],
     },
+    {
+      id: '2026-12-04-b-brawn-dojo',
+      date: '2026-12-04',
+      who: ['bruck'],
+      lines: [
+        'The Brawlbook now opens onto a dwarven dojo: sunlit in light mode, lanterns and braziers when you switch on Dark mode.',
+      ],
+    },
   ];
 
   function currentWho() {
