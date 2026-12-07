@@ -627,7 +627,6 @@
       ],
       gear: [
         item('Cloak of Protection', { notes: 'Attuned. +1 AC and +1 to saving throws (already in AC 14 and the save totals). Was on Brawn earlier.' }),
-        item('Amulet of Proof against Detection and Location', { notes: 'Attuned. While worn, you cannot be targeted by Divination spells or seen through scrying sensors unless you allow it.\nPlot note (Dec 6 summary and Feywild recap): Puck offered this amulet to Endelyn Moongrave as his part of the Fey bargain, in exchange for the Scissors of Shadow Snipping, Stagefright\'s scepter, and the Witch Queen play. The Dec 5 sheet still lists it. Confirm with Chris whether it should come off the sheet.' }),
         item('Pearl of Power', { notes: 'Wondrous item, uncommon, requires attunement by a spellcaster (attuned). While the pearl is on your person, you can use an action to speak its command word and regain one expended spell slot. If the slot was 4th level or higher, the new slot is 3rd level. Once used, it cannot be used again until the next dawn.' }),
         item('Bag of Holding', { notes: 'uncommon. 500 lb / 64 cu ft; bag itself 5 lb. Retrieving an item is a Utilize action. 10 minutes of air, split among creatures inside. Hag Eye is stashed in here. Do not put this inside another bag of holding (Astral rupture).' }),
         item('Blood-soaked Token', { notes: 'Listed twice on the sheet (probably two entries of the same item). Table identified as the Blood-Slick Token: Uncommon wondrous. Flat iron charm etched with tally marks. When you reduce a creature to 0 HP, gain Temporary HP equal to your proficiency bonus (Blingus +3). Once per turn. No attunement listed. Grows warm when violence pleases it. Table-found as the blood-soaked token after the cloaked assassin at Lamorna was KO\'d.' }),
@@ -669,6 +668,7 @@
         'Carnival: named Witchlight Monarch. Blingus pickpocketed Witch\'s watch while Puck held the spotlight. Dirlagraun kept it. Do not invent whether the watch was given back.',
         'Flew up with Blingus to the deflated airship and Sir Talavar. Do not invent that he cast the Loomlurch Scorching Ray.',
         'Session 3: intimidated the ragdoll by threatening to keep hitting Granny\'s unconscious head; two youths freed. Careful Spell Fireball on the flower mound (party safe). Witch Bolt sendoff as the green dragon fled. Unicorn costume head. Hovered at 30 feet when the mound tried to pull him down. Do not invent unpublished Witchlight.',
+        'OFF-SHEET / HISTORY: Gave the Amulet of Proof against Detection and Location to Endelyn Moongrave in December 2026, as part of negotiating her release peacefully. It is no longer in his gear.',
       ]),
     });
   }
@@ -860,6 +860,13 @@
       to: 'Identified: common wondrous. Once, before a Performance or Persuasion check, untie the knot to gain Advantage on that check. After use, the silk unravels into sparkling threads and disappears. One use. No attunement.',
     },
   };
+
+  function dropRetiredPuckGear(list) {
+    // Dec 2026: Puck gave the Amulet of Proof to Endelyn as part of a peaceful Fey bargain. Do not re-add it.
+    return (Array.isArray(list) ? list : []).filter((row) => {
+      return !/^amulet of proof against detection and location$/i.test(String((row && row.name) || '').trim());
+    });
+  }
 
   function upgradeGearNotes(list) {
     const rows = Array.isArray(list) ? list.slice() : [];
@@ -1161,7 +1168,7 @@
       features: useImportedLists ? (isBlingus ? upgradeFeatures(features) : features) : mergeKitFields(features, base.features),
       armor: useImportedLists ? normalizeList(raw.armor) : mergeKitFields(normalizeList(raw.armor), base.armor),
       weapons: useImportedLists ? weapons : normalizeList(mergeKitFields(weapons, base.weapons), { attackType: 'slash', withBonus: true }),
-      gear: useImportedLists ? (isBlingus ? upgradeGearNotes(gear) : gear) : mergeKitFields(gear, base.gear),
+      gear: (cid === 'puck' ? dropRetiredPuckGear : (x) => x)(useImportedLists ? (isBlingus ? upgradeGearNotes(gear) : gear) : mergeKitFields(gear, base.gear)),
       spells: useImportedLists
         ? (isBlingus ? splitCombinedEnlargeReduce(spells) : spells)
         : normalizeList(mergeKitFields(spells, base.spells), { spellKind: true }),
