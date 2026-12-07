@@ -450,6 +450,14 @@
         'Vadania\'s bow is now noted as the Dragon\'s Wrath Weapon (Stirring): +1 to hit and damage, an extra 1d6 radiant, and 5 radiant to creatures near the target on a natural 20. Bo\'s feather is on her gear list.',
       ],
     },
+    {
+      id: '2026-12-07-e-puck-amulet',
+      date: '2026-12-07',
+      who: ['puck'],
+      lines: [
+        'Puck gave his Amulet of Proof against Detection and Location to Endelyn in December 2026, as part of negotiating her release peacefully. It is off his gear list; the story is in his notes.',
+      ],
+    },
   ];
 
   function currentWho() {
