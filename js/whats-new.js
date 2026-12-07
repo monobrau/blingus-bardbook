@@ -418,6 +418,38 @@
         'Vadania has a spell points tracker: as a ranger her level is halved, so 14 points at level 7, spells up to 2nd level. Turn it on in the Character tab with Use spell points (optional 2014 DMG rule). It tracks points, a Cast button per spell level, +/- and Long Rest, and lets you set the level by hand. Your spell slots are untouched.',
       ],
     },
+    {
+      id: '2026-12-07-a-blingus-items',
+      date: '2026-12-07',
+      who: ['blingus'],
+      lines: [
+        'Blingus\'s level 7 sheet is back (an old copy had overwritten it). His Dragon-Touched Focus, Granny Nightshade\'s Iron Ring, and the new Stagefright\'s Fool\'s Scepter now show their full item text, and Bo\'s glass globe is on his gear list.',
+      ],
+    },
+    {
+      id: '2026-12-07-b-puck-items',
+      date: '2026-12-07',
+      who: ['puck'],
+      lines: [
+        'Puck\'s Pearl of Power now shows its full item text, and Bo\'s silver thimble is on his gear list. His Amulet of Proof is flagged: the recap says he gave it to Endelyn in the Fey bargain.',
+      ],
+    },
+    {
+      id: '2026-12-07-c-bruck-items',
+      date: '2026-12-07',
+      who: ['bruck'],
+      lines: [
+        'Brawn\'s Dragon Vessel now shows its full item text, and Bo\'s runestone is on his gear list.',
+      ],
+    },
+    {
+      id: '2026-12-07-d-vadania-items',
+      date: '2026-12-07',
+      who: ['vadania'],
+      lines: [
+        'Vadania\'s bow is now noted as the Dragon\'s Wrath Weapon (Stirring): +1 to hit and damage, an extra 1d6 radiant, and 5 radiant to creatures near the target on a natural 20. Bo\'s feather is on her gear list.',
+      ],
+    },
   ];
 
   function currentWho() {
