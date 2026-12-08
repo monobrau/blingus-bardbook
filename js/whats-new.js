@@ -458,6 +458,14 @@
         'Puck gave his Amulet of Proof against Detection and Location to Endelyn in December 2026, as part of negotiating her release peacefully. It is off his gear list; the story is in his notes.',
       ],
     },
+    {
+      id: '2026-12-07-f-puck-eldritch-staff',
+      date: '2026-12-07',
+      who: ['puck'],
+      lines: [
+        'Puck now carries the Eldritch Staff (very rare, attuned). It has 10 charges for Eldritch Attack and Eldritch Escape, and you can swing it as a +1 quarterstaff (+3 to hit, 1d6) from the Attacks list.',
+      ],
+    },
   ];
 
   function currentWho() {
